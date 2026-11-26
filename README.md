@@ -20,6 +20,22 @@ My approach to human-centered AI extends beyond response accuracy and productivi
 
 [Read my professional philosophy: Beyond Productivity](PROFESSIONAL_PHILOSOPHY.md)
 
+## Research Background & External Recognition
+
+### Delaware Division of Libraries — Adult Literacy Research (2023–2024)
+
+During my AmeriCorps VISTA service, I collaborated on research into adult reading instruction, educational materials, supplemental learning activities, learner motivation, and family involvement. This work helped inform the development of the Learning Circles adult literacy pilot.
+
+My contribution is acknowledged by name in the Delaware Division of Libraries' 2025 Pilot Project Final Report. This is documented research experience, not a claim of authorship of the final report or of AI-specific research.
+
+[Official Pilot Project Final Report (pp. 3–4; attachments 5–6)](https://libraries.delaware.gov/wp-content/uploads/sites/123/2025/07/PilotProjectFinalReport_2025-06-10.pdf)
+
+### Northstar Digital Literacy Platform Assessment (2023–2024)
+
+As a separate project during my VISTA service, I produced a five-page qualitative assessment of digital literacy learning materials, examining usability, clarity, pacing, accessibility considerations, and practical value.
+
+Together, these experiences provide a foundation for my current human-centered AI evaluation work: evidence synthesis, qualitative assessment, practical recommendations, and attention to learner and user needs.
+
 ## Evaluation Methodology
 
 Responses are reviewed using six criteria:
