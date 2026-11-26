@@ -14,6 +14,12 @@ The goal is to examine not only whether an AI response provides correct informat
 
 My evaluation approach draws on experience in human services, digital literacy assessment, documentation, and disability advocacy.
 
+## Professional Philosophy
+
+My approach to human-centered AI extends beyond response accuracy and productivity to intellectual accessibility, critical inquiry, creative autonomy and human agency. I consider both the benefits of AI-assisted reasoning and the risks of excessive agreement, misinformation and dependence.
+
+[Read my professional philosophy: Beyond Productivity](PROFESSIONAL_PHILOSOPHY.md)
+
 ## Evaluation Methodology
 
 Responses are reviewed using six criteria:
