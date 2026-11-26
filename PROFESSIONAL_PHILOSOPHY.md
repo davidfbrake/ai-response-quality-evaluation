@@ -1,0 +1,35 @@
+# Beyond Productivity: My Philosophy of Human–AI Collaboration
+
+**David F. Brake | Human-centered AI evaluation, accessibility and responsible innovation**
+
+> I believe the value of artificial intelligence should be measured not only by what it produces, but by what it enables human beings to understand, express, create and become.
+
+## Human agency and accessibility
+
+My experience as a disability advocate and a person living with cerebral palsy informs my approach to generative AI. I use AI not simply to produce content, but to interrogate ideas, challenge assumptions, explore philosophical questions and articulate thoughts that might otherwise remain unrealized.
+
+Some of my most meaningful interactions with AI have been deeply personal and life-affirming. They have helped me explore human dignity, personal identity, creativity and the complexity of human relationships. I view AI as a potential tool for intellectual accessibility and cognitive augmentation, rather than a substitute for independent judgment.
+
+## Critical engagement and responsible AI
+
+AI can be inaccurate, excessively agreeable and insensitive to context. I challenge its conclusions, examine shortcomings in its reasoning and question whether apparent insights represent genuine intellectual development or algorithmic affirmation.
+
+My guiding principles are:
+
+- **Human agency:** Preserve the user's ability to direct, question and reject AI outputs.
+- **Accessibility:** Evaluate whether guidance enables meaningful, independent action.
+- **Critical inquiry:** Test assumptions and distinguish persuasive language from sound reasoning.
+- **Accountability:** Document limitations, uncertainty and the respective contributions of humans and AI.
+- **Privacy and safety:** Respect confidentiality and consider risks alongside benefits.
+
+## Professional direction
+
+My background in human services, digital literacy, disability advocacy and technology evaluation informs my interest in AI quality assurance and responsible innovation. I want to help evaluate systems not merely according to what they produce, but according to what they enable people to accomplish.
+
+My personal experience is qualitative and does not establish causal effects or population-wide benefits. I welcome scrutiny of both the benefits and limitations of human–AI collaboration.
+
+## Transparency
+
+This statement was developed through human-led dialogue with ChatGPT, which assisted with drafting and organization. It represents a professional philosophy, not a completed empirical study.
+
+[Return to the evaluation portfolio](README.md)
