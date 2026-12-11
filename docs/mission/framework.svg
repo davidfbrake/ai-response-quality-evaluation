@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="374" viewBox="0 0 500 374" role="img" aria-labelledby="title desc">
+  <title id="title">Accessibility across all five dimensions</title>
+  <desc id="desc">Traditional literacy, digital literacy, AI literacy, human-centered AI evaluation and human agency are connected. The arrows do not prescribe a learning sequence.</desc>
+  <rect width="500" height="374" rx="12" fill="#FFFCF6"/>
+  <rect x="1" y="1" width="498" height="372" rx="11" fill="none" stroke="#9D702A" stroke-width="2"/>
+  <path fill="#6C172D" d="M12 0H488Q500 0 500 12V54H0V12Q0 0 12 0Z"/>
+  <g stroke="#9D702A" fill="none">
+    <path stroke-width="4" d="M0 54H500"/>
+    <path stroke-width="2" d="M24 54V334H44 M24 86H44 M24 148H44 M24 210H44 M24 272H44"/>
+    <path stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M256 103v16m-6-6 6 6 6-6 M256 165v16m-6-6 6 6 6-6 M256 227v16m-6-6 6 6 6-6 M256 289v16m-6-6 6 6 6-6"/>
+  </g>
+  <g fill="#9D702A">
+    <circle cx="44" cy="86" r="4"/><circle cx="44" cy="148" r="4"/>
+    <circle cx="44" cy="210" r="4"/><circle cx="44" cy="272" r="4"/>
+    <circle cx="44" cy="334" r="4"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="23" fill="#6C172D">
+    <text x="250" y="35" fill="#FFFFFF" font-size="21">Accessibility across all five dimensions</text>
+    <text x="256" y="93">Traditional literacy</text>
+    <text x="256" y="155">Digital literacy</text>
+    <text x="256" y="217">AI literacy</text>
+    <text x="256" y="279">Human-centered AI evaluation</text>
+    <text x="256" y="341">Human agency</text>
+  </g>
+</svg>

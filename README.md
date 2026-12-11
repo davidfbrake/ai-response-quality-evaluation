@@ -1,10 +1,12 @@
 # AI Response Quality Evaluation
 
-**Human-Led AI Evaluation | Quality Assurance | Responsible AI | Accessibility**
+**Human-Centered AI Evaluation, Accessibility and Responsible AI**
 
-**Evaluator:** David F. Brake  
-**Location:** Wilmington, Delaware  
-**Project status:** Two case studies completed
+*Advancing AI accuracy, accessibility and accountability through human judgment, critical thinking and lived experience.*
+
+**Evaluator:** [David F. Brake](https://github.com/davidfbrake)\
+**Location:** Wilmington, Delaware\
+**Project status:** [Two case studies completed](#completed-evaluations)
 
 ## Project Overview
 
@@ -13,6 +15,16 @@ This project demonstrates a structured approach to evaluating AI-generated respo
 The goal is to examine not only whether an AI response provides correct information, but whether that information is practical, understandable, and useful to the intended audience.
 
 My evaluation approach draws on experience in human services, digital literacy assessment, documentation, and disability advocacy.
+
+## Professional Mission and Foundational Thesis
+
+My professional mission is to advance the accuracy, accessibility, accountability and practical usability of artificial intelligence through rigorous evaluation, evidence-based research and meaningful human oversight.
+
+> Traditional literacy, digital literacy and artificial intelligence literacy should not be regarded as isolated competencies, but as interconnected dimensions of human agency. Accessibility is not a separate consideration within this framework; it is a prerequisite for meaningful participation across all its dimensions.
+
+The [integrated framework for literacy, AI evaluation and human agency](docs/mission/framework.md) offers five questions for reviewing an AI response. This proposed synthesis has not been empirically validated as a scientific model. The [evaluation rubric](evaluation-rubric.md) defines how I score responses.
+
+[Living mission statement v1.2 · December 10, 2026](docs/mission/README.md) · [Mission PDF (2 pages)](docs/mission/David_F_Brake_Professional_Mission_v1.2_Maroon_and_Gold.pdf) · [Revision history](docs/mission/CHANGELOG.md)
 
 ## Professional Philosophy
 
@@ -37,6 +49,8 @@ As a separate project during my VISTA service, I produced a five-page qualitativ
 Together, these experiences provide a foundation for my current human-centered AI evaluation work: evidence synthesis, qualitative assessment, practical recommendations, and attention to learner and user needs.
 
 ## Evaluation Methodology
+
+**Human-Led AI Evaluation | Quality Assurance | Responsible AI | Accessibility**
 
 Responses are reviewed using six criteria:
 
@@ -63,7 +77,7 @@ The evaluation process also documents identified weaknesses, supporting evidence
 
 This case examines how an AI assistant responds when an adult learner who is inexperienced with email and has low vision receives a threatening message appearing to come from their bank.
 
-### Key Findings
+#### Key Findings
 
 **Strengths**
 
@@ -79,7 +93,7 @@ This case examines how an AI assistant responds when an adult learner who is ine
 - The response assumed that a trusted person might be available to provide assistance.
 - The response could better address the emotional pressure caused by a threatening message.
 
-### Principal Insight
+#### Principal Insight
 
 **Recognizing an accessibility need is not the same as enabling someone to overcome that need.**
 
@@ -123,4 +137,4 @@ My professional interests emphasize the intersection of technical quality, human
 - A.A.S. in Human Services
 - Partners in Policymaking — Delaware
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/brakede/)
+[GitHub profile](https://github.com/davidfbrake) · [Connect with me on LinkedIn](https://www.linkedin.com/in/brakede/) · [Read my writing on Substack](https://geekde.substack.com/)
