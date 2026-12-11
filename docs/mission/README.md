@@ -56,7 +56,7 @@ Its continued revision reflects my commitment to intellectual humility, evidence
 
 ## Professional tagline
 
-*Advancing AI accuracy, accessibility and accountability through human judgment, critical thinking and lived experience.*
+![Advancing AI accuracy, accessibility and accountability through human judgment, critical thinking and lived experience.](professional-tagline.svg)
 
 ## Revision history
 
