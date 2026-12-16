@@ -16,6 +16,8 @@ The goal is to examine not only whether an AI response provides correct informat
 
 My evaluation approach draws on experience in human services, digital literacy assessment, documentation, and disability advocacy.
 
+**[Professional one-sheet (PDF)](docs/professional/David_F_Brake_Professional_One_Sheet.pdf)** · [Text version](docs/professional/README.md) · [Portfolio branding standard](docs/branding/README.md)
+
 ## Portfolio Navigation and Professional Outlook
 
 My professional direction integrates human services, disability advocacy, technology evaluation, regulatory literacy and responsible AI. I examine both individual AI responses and the workflows through which people use them, emphasizing human judgment, accessibility, evidence and accountability.
@@ -159,3 +161,5 @@ My professional interests emphasize the intersection of technical quality, human
 - Partners in Policymaking — Delaware
 
 [GitHub profile](https://github.com/davidfbrake) · [Connect with me on LinkedIn](https://www.linkedin.com/in/brakede/) · [Read my writing on Substack](https://geekde.substack.com/)
+
+![ ](docs/branding/portfolio-filigree.svg)
