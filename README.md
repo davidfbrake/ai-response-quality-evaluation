@@ -16,6 +16,14 @@ The goal is to examine not only whether an AI response provides correct informat
 
 My evaluation approach draws on experience in human services, digital literacy assessment, documentation, and disability advocacy.
 
+## Published Writing
+
+[A Polished Answer Still Needs Checking](docs/writing/a-polished-answer-still-needs-checking.md) · December 16, 2026
+
+A fictional workshop offers loaner laptops, but participants must reserve one during registration. I show how checking that condition changes the answer to a participant’s question about attending without a laptop.
+
+[Read or listen on Substack (15:21)](https://geekde.substack.com/p/a-polished-answer-still-needs-checking)
+
 ## Professional Mission and Foundational Thesis
 
 My professional mission is to advance the accuracy, accessibility, accountability and practical usability of artificial intelligence through rigorous evaluation, evidence-based research and meaningful human oversight.
