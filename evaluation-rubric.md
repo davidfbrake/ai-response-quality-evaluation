@@ -116,3 +116,5 @@ Evaluation principles are informed by the
 NIST AI Risk Management Framework.
 
 https://airc.nist.gov/airmf-resources/airmf/
+
+![ ](docs/branding/portfolio-filigree.svg)
