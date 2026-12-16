@@ -15,3 +15,5 @@ Established living-document status and commitment to continuous development.
 Initial professional mission statement.
 
 [Read the current mission statement](README.md) · [View the v1.2 edition (PDF, 2 pages)](David_F_Brake_Professional_Mission_v1.2_Maroon_and_Gold.pdf)
+
+![ ](../branding/portfolio-filigree.svg)
