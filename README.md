@@ -6,7 +6,7 @@
 
 **Evaluator:** [David F. Brake](https://github.com/davidfbrake)\
 **Location:** Wilmington, Delaware\
-**Project status:** [Two case studies completed](#completed-evaluations)
+**Project status:** [Two completed case studies](#completed-evaluations) · [Expanded portfolio and research in development](#portfolio-navigation-and-professional-outlook)
 
 ## Project Overview
 
@@ -15,6 +15,19 @@ This project demonstrates a structured approach to evaluating AI-generated respo
 The goal is to examine not only whether an AI response provides correct information, but whether that information is practical, understandable, and useful to the intended audience.
 
 My evaluation approach draws on experience in human services, digital literacy assessment, documentation, and disability advocacy.
+
+## Portfolio Navigation and Professional Outlook
+
+My professional direction integrates human services, disability advocacy, technology evaluation, regulatory literacy and responsible AI. I examine both individual AI responses and the workflows through which people use them, emphasizing human judgment, accessibility, evidence and accountability.
+
+| Portfolio area | Focus and maturity |
+|---|---|
+| [Formal AI evaluations](#completed-evaluations) | Two completed scored case studies; existing rubric and results retained |
+| [AI Quality Incident Register](docs/quality-incidents/README.md) | Observed defects, human corrective interventions and proposed preventive testing |
+| [Human–AI workflow engineering](docs/workflows/README.md) | Privacy-first documentation and browser-integrated publishing evaluation; design and exploratory work |
+| [Research and methodology: CAFÉ and CAFÉ BREW](docs/research/cafe.md) | Proposed contextual evaluation framework and operational procedure; validation pending |
+
+The expanded portfolio distinguishes completed evaluations from naturalistic observations, workflow designs and research proposals. It does not claim that proposed methods have been empirically validated or that documented interventions establish model-wide performance.
 
 ## Published Writing
 
