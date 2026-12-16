@@ -30,3 +30,5 @@ Use synthetic, matched scenarios varying gender disclosure (unspecified, male, f
 This is an evaluator-authored account of a conversational intervention, not a published source transcript or controlled experiment. Private correspondence and employer details are withheld. No prevalence estimate, legal conclusion or validated prevention claim is made.
 
 Related: [CAFÉ research notes](../research/cafe.md).
+
+![ ](../branding/portfolio-filigree.svg)
