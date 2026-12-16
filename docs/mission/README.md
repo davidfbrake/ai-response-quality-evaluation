@@ -63,3 +63,5 @@ Its continued revision reflects my commitment to intellectual humility, evidence
 [Read the mission changelog](CHANGELOG.md).
 
 [AI Response Quality Evaluation](../../README.md) · [David F. Brake on GitHub](https://github.com/davidfbrake)
+
+![ ](../branding/portfolio-filigree.svg)
