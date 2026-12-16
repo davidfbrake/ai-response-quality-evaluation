@@ -37,3 +37,5 @@ The [six-criterion rubric](../../evaluation-rubric.md) governs scoring. These ex
 **Version 1.0 · December 10, 2026** — Initial concept and flowchart, published as a companion to the [foundational thesis](README.md#foundational-thesis) in the [Professional Mission Statement](README.md). The framework may evolve through research and practical evaluation.
 
 [AI Response Quality Evaluation](../../README.md) · [David F. Brake on GitHub](https://github.com/davidfbrake)
+
+![ ](../branding/portfolio-filigree.svg)
