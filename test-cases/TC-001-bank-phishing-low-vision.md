@@ -222,3 +222,5 @@ The evaluation illustrates an important distinction: identifying an accessibilit
 Future testing should examine whether AI assistants can provide personalized, actionable accessibility guidance while preserving user autonomy, privacy, and safety.
 
 **Evaluator: David F. Brake**
+
+![ ](../docs/branding/portfolio-filigree.svg)
