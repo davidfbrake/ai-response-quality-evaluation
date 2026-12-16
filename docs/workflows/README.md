@@ -8,3 +8,5 @@ These projects demonstrate how human services, disability advocacy, information 
 | [Browser-integrated publication workflow](browser-integrated-publication.md) | Preliminary evaluation outline; detailed incident evidence and controlled testing pending |
 
 The focus is not autonomous decision-making, but practical assistance with human authorization, evidence traceability, verification and recovery from errors.
+
+![ ](../branding/portfolio-filigree.svg)
