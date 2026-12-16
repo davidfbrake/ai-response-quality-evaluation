@@ -1,0 +1,10 @@
+# Human–AI workflow engineering
+
+These projects demonstrate how human services, disability advocacy, information technology and qualitative evaluation inform the design and review of AI-assisted workflows.
+
+| Project | Status |
+|---|---|
+| [Privacy-first employment-rights documentation](employment-rights.md) | Prompt and protocol designed; deployment and outcomes unverified |
+| [Browser-integrated publication workflow](browser-integrated-publication.md) | Preliminary evaluation outline; detailed incident evidence and controlled testing pending |
+
+The focus is not autonomous decision-making, but practical assistance with human authorization, evidence traceability, verification and recovery from errors.
