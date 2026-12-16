@@ -23,3 +23,5 @@ For each operation, record expected and observed state, evidence, defect, recove
 ## Next steps
 
 Reconcile this outline with the evaluator's detailed workflow records, collect authorized screenshots or logs, define severity and test repeatable recovery procedures. No incident count, benchmark score or successful execution rate is asserted here.
+
+![ ](../branding/portfolio-filigree.svg)
