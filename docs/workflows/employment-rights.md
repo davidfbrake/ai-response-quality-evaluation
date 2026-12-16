@@ -31,3 +31,5 @@ The user authorizes each disclosure, checks facts and calculations, validates so
 This is a design demonstration, not legal advice or evidence of an actual statutory violation, successful deployment or recovered wages. No private records, employer identifiers or personal case details are published.
 
 Related quality lesson: [QI-001](../quality-incidents/QI-001-unsupported-demographic-inference.md).
+
+![ ](../branding/portfolio-filigree.svg)
