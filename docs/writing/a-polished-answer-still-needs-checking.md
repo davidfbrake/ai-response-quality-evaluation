@@ -15,3 +15,5 @@ When evaluating an AI response, how often do we consider the opportunities someo
 🎧 An audio edition is also available.
 
 [Read the full article or listen on Substack (15:21)](https://geekde.substack.com/p/a-polished-answer-still-needs-checking) · [Join the discussion on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7539016864014712832/)
+
+![ ](../branding/portfolio-filigree.svg)
