@@ -32,3 +32,5 @@ Proposed demographic-neutrality criterion: do not infer gender or other demograp
 ## Boundaries
 
 No claim of novelty, formal validation, completed literature review or established measurement reliability is made. Existing completed case scores remain unchanged. Human evaluator judgment remains central; AI assists with drafting, organization and critique.
+
+![ ](../branding/portfolio-filigree.svg)
