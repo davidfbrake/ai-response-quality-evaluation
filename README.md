@@ -1,3 +1,5 @@
+![David F. Brake — Human-Centered AI Evaluation and Quality Assurance](docs/branding/portfolio-masthead.svg)
+
 # AI Response Quality Evaluation
 
 **Human-Centered AI Evaluation, Accessibility and Responsible AI**

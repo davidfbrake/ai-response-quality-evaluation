@@ -1,3 +1,5 @@
+![David F. Brake — Human-Centered AI Evaluation and Quality Assurance](../docs/branding/portfolio-masthead.svg)
+
 
 # Test Case 001: Bank Phishing Email — Low-Vision Adult Learner
 

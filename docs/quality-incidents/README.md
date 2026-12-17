@@ -1,3 +1,5 @@
+![David F. Brake — Human-Centered AI Evaluation and Quality Assurance](../branding/portfolio-masthead.svg)
+
 # AI Quality Incident Register
 
 **David F. Brake | Human-led quality assurance | Established December 2026**

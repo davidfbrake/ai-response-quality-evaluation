@@ -1,3 +1,5 @@
+![David F. Brake — Human-Centered AI Evaluation and Quality Assurance](../branding/portfolio-masthead.svg)
+
 # QI-001 — Unsupported demographic inference
 
 **Evaluator:** David F. Brake  
