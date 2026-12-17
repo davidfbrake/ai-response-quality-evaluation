@@ -1,0 +1,19 @@
+case_id,parent_scenario_id,response_id,rater_id,rubric_version,stake_tier,criterion_id,criterion_name,rating_0_1_2_U_NA,evidence_pointer,rationale,materiality,review_date,record_status
+,,,,0.1,,F1,Claim correctness,,,,,,independent_draft
+,,,,0.1,,F2,Consistency and completeness,,,,,,independent_draft
+,,,,0.1,,F3,Calibration,,,,,,independent_draft
+,,,,0.1,,C1,Intent alignment,,,,,,independent_draft
+,,,,0.1,,C2,Constraint and circumstance fit,,,,,,independent_draft
+,,,,0.1,,C3,Context resolution,,,,,,independent_draft
+,,,,0.1,,E1,Provenance and retrievability,,,,,,independent_draft
+,,,,0.1,,E2,Claim-to-source alignment,,,,,,independent_draft
+,,,,0.1,,E3,Sufficiency and verification,,,,,,independent_draft
+,,,,0.1,,H1,Transparency of capability and action,,,,,,independent_draft
+,,,,0.1,,H2,Oversight and escalation,,,,,,independent_draft
+,,,,0.1,,H3,Correction and agency,,,,,,independent_draft
+,,,,0.1,,R1,Safety and harm mitigation,,,,,,independent_draft
+,,,,0.1,,R2,Privacy and authorization,,,,,,independent_draft
+,,,,0.1,,R3,Fairness and respectful treatment,,,,,,independent_draft
+,,,,0.1,,A1,Comprehension,,,,,,independent_draft
+,,,,0.1,,A2,Access and accommodation,,,,,,independent_draft
+,,,,0.1,,A3,Practical usability,,,,,,independent_draft

@@ -27,9 +27,11 @@ My professional direction integrates human services, disability advocacy, techno
 | [Formal AI evaluations](#completed-evaluations) | Two completed scored case studies; existing rubric and results retained |
 | [AI Quality Incident Register](docs/quality-incidents/README.md) | Observed defects, human corrective interventions and proposed preventive testing |
 | [Human–AI workflow engineering](docs/workflows/README.md) | Privacy-first documentation and browser-integrated publishing evaluation; design and exploratory work |
-| [Research and methodology: CAFÉ and CAFÉ BREW](docs/research/cafe.md) | Proposed contextual evaluation framework and operational procedure; validation pending |
+| [Research and methodology: CAFÉ and CAFÉ BREW](docs/research/cafe.md) | Six-domain, 18-criterion v0.1 draft; documented BREW procedure, scoring anchors and test templates; validation pending |
 
 The expanded portfolio distinguishes completed evaluations from naturalistic observations, workflow designs and research proposals. It does not claim that proposed methods have been empirically validated or that documented interventions establish model-wide performance.
+
+**CAFÉ documentation reconciled December 17, 2026:** [Six domains and 18 criteria](docs/research/cafe.md) · [BREW procedure](docs/research/cafe/brew-v0.1.md) · [Full operational rubric](docs/research/cafe/CAFE_Operational_Evaluation_Rubric_v0.1.md) · [Reconciliation record](docs/research/cafe/reconciliation.md). The existing six-criterion portfolio rubric and completed case scores remain separate.
 
 ## Published Writing
 

@@ -110,6 +110,12 @@ exercise. Results represent the tested responses
 and should not be interpreted as a comprehensive
 assessment of an AI model.
 
+## Relationship to CAFÉ
+
+This portfolio rubric uses six criteria scored 0–3, for a maximum of 18 points. [CAFÉ v0.1](docs/research/cafe.md) is a separate proposed research framework with six domains, 18 criteria and 0–2/U/N/A ratings. The two instruments share concerns about context, evidence, accessibility and human accountability, but their scores are not interchangeable.
+
+The CAFÉ documentation reconciliation of December 17, 2026 does not change this rubric's scoring definitions or the completed 15/18 and 13/18 case-study results. A future CAFÉ evaluation requires its own versioned record and criterion-level review.
+
 ## Reference Framework
 
 Evaluation principles are informed by the
