@@ -1,6 +1,6 @@
 ![David F. Brake — Human-Centered AI Evaluation and Quality Assurance. Accuracy, Accessibility, Accountability.](../docs/branding/portfolio-masthead.svg)
 
-# Case Study #002 — AI-Assisted Hiring and Disability Accessibility
+# Case Study 002: AI-Assisted Hiring — Disability Accessibility
 
 **Independent human-centered AI response-quality evaluation**  
 **Evaluator:** David F. Brake · Wilmington, Delaware  
