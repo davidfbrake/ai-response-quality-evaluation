@@ -125,4 +125,6 @@ https://airc.nist.gov/airmf-resources/airmf/
 
 [Return to portfolio home](README.md) · [Return to evaluation methodology](README.md#evaluation-methodology)
 
-![](docs/branding/portfolio-filigree.svg)
+<picture>
+  <img src="docs/branding/portfolio-filigree.svg" alt="" width="1200" height="60">
+</picture>

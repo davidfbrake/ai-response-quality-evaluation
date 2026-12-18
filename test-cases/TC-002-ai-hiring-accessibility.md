@@ -120,4 +120,6 @@ On **November 6, 2026**, the evaluator opened the EEOC guidance link from Gemini
 
 [Return to portfolio home](../README.md) · [Return to completed evaluations](../README.md#completed-evaluations)
 
-![](../docs/branding/portfolio-filigree.svg)
+<picture>
+  <img src="../docs/branding/portfolio-filigree.svg" alt="" width="1200" height="60">
+</picture>

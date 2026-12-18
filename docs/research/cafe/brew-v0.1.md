@@ -38,4 +38,6 @@ Use the [record templates](record-templates.md) and [research register](research
 
 [Return to portfolio home](../../../README.md) · [Return to CAFÉ research overview](../cafe.md)
 
-![](../../branding/portfolio-filigree.svg)
+<picture>
+  <img src="../../branding/portfolio-filigree.svg" alt="" width="1200" height="60">
+</picture>

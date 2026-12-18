@@ -47,7 +47,15 @@ Use a readable serif display face (such as Georgia or Times New Roman) for brand
 
 - Use the [open-book-and-checkmark emblem](portfolio-emblem.svg) as the common brand mark for the AI Evaluation Portfolio and *Human Judgment in the AI Workflow*. The open book represents literacy and continued learning; the checkmark represents human review and accountability. Preserve its double-circle outline and upper diamond. Use light gold (#E3C78F) on the maroon masthead and gold (#A47C32) on cream, without changing the geometry. The portfolio and publication may use different background treatments, but should share this emblem. Do not use the former document-and-magnifying-glass mark on new branded material. Where adjacent text already identifies the work, treat the emblem as decorative with empty alternative text.
 - Use the shared [filigree SVG](portfolio-filigree.svg) as a bottom-center rule with mirrored leaves and a central diamond motif.
-- For PDF presentation editions, integrate the motif with the footer rule. For GitHub Markdown pages, use it as a decorative closing rule with an explicitly empty alternative text (`![](relative/path/portfolio-filigree.svg)`, with no space or descriptive label between the brackets). Keep meaningful alternative text on all informative graphics.
+- For PDF presentation editions, integrate the motif with the footer rule. For GitHub Markdown pages, use the tested HTML picture-container markup below for the decorative closing rule. The inner image must retain an explicitly empty `alt` attribute. GitHub automatically wraps ordinary Markdown images and standalone HTML images in clickable anchors; an empty-alt image alone produces an unnamed focusable link. The picture container rendered the artwork without that anchor in the December 18, 2026 live check. Preserve meaningful text alternatives on all informative graphics and recheck the rendered accessibility behavior if GitHub changes its renderer.
+
+  ```html
+  <picture>
+    <img src="relative/path/portfolio-filigree.svg" alt="" width="1200" height="60">
+  </picture>
+  ```
+
+  Replace the example path with the correct relative path for each document. Keep the existing return navigation before the decorative footer. Do not wrap the picture container in a link.
 - Use the shared [portfolio masthead](portfolio-masthead.svg) at the top of the repository landing page, the quality incident register, individual incident records and formal evaluation case studies. Reuse the same asset for future incident and case-study records, with their own Markdown titles and content immediately below it. The masthead uses a fixed 1200 × 220 aspect ratio and should not be stretched.
 - Use this exact, meaningful alternative text for every embedded masthead: **David F. Brake — Human-Centered AI Evaluation and Quality Assurance. Accuracy, Accessibility, Accountability.** The SVG includes an accessible title and description with the same information. Keep the page-specific heading as real Markdown text immediately below the image.
 - Use consistent formal evaluation titles: `Case Study NNN: Topic — Context` (three-digit numbering, no number sign). Match titles and numbered link labels on the portfolio landing page to the corresponding case study. Keep existing filenames and identifiers for link stability.
@@ -59,4 +67,6 @@ The public repository is a selected professional showcase, not a mirror of the p
 
 [Return to portfolio home](../../README.md) · [Return to project overview](../../README.md#project-overview)
 
-![](portfolio-filigree.svg)
+<picture>
+  <img src="portfolio-filigree.svg" alt="" width="1200" height="60">
+</picture>

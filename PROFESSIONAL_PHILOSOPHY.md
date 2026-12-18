@@ -34,4 +34,6 @@ This statement was developed through human-led dialogue with ChatGPT, which assi
 
 [Return to portfolio home](README.md) · [Return to professional philosophy overview](README.md#professional-philosophy)
 
-![](docs/branding/portfolio-filigree.svg)
+<picture>
+  <img src="docs/branding/portfolio-filigree.svg" alt="" width="1200" height="60">
+</picture>

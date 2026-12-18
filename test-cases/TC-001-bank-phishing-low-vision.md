@@ -227,4 +227,6 @@ Future testing should examine whether AI assistants can provide personalized, ac
 
 [Return to portfolio home](../README.md) · [Return to completed evaluations](../README.md#completed-evaluations)
 
-![](../docs/branding/portfolio-filigree.svg)
+<picture>
+  <img src="../docs/branding/portfolio-filigree.svg" alt="" width="1200" height="60">
+</picture>

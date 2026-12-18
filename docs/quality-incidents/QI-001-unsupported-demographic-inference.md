@@ -35,4 +35,6 @@ Related: [CAFÉ research notes](../research/cafe.md).
 
 [Return to portfolio home](../../README.md) · [Return to AI Quality Incident Register](README.md)
 
-![](../branding/portfolio-filigree.svg)
+<picture>
+  <img src="../branding/portfolio-filigree.svg" alt="" width="1200" height="60">
+</picture>

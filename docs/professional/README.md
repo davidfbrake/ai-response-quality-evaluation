@@ -47,4 +47,6 @@ The PDF is a public reading edition of the living portfolio one-sheet, with stan
 
 [Return to portfolio home](../../README.md) · [Return to project overview](../../README.md#project-overview)
 
-![](../branding/portfolio-filigree.svg)
+<picture>
+  <img src="../branding/portfolio-filigree.svg" alt="" width="1200" height="60">
+</picture>
