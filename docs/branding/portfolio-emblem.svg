@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-labelledby="emblem-title">
+  <title id="emblem-title">Open book and checkmark emblem</title>
+  <g color="#A47C32" stroke="currentColor" fill="none">
+    <circle cx="80" cy="80" r="73" stroke-width="1.8"/>
+    <circle cx="80" cy="80" r="63.5" stroke-width="1"/>
+    <path d="M80 27l5 5-5 5-5-5z" fill="currentColor" stroke="none"/>
+    <path d="M43 59L80 67L117 59V94L80 103L43 94Z M80 67V103" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M59 80l11 10 30-26" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
