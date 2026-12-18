@@ -2,6 +2,8 @@
 
 These text equivalents reproduce the meaningful text on the two Instagram graphics. Use the suggested alternative text when uploading the images to social media; the complete text and clickable destinations below are also available without viewing the images.
 
+For naming purposes, **AI Evaluation Portfolio** is the short public name of David F. Brake's GitHub portfolio (repository slug `ai-response-quality-evaluation`). **Human Judgment in the AI Workflow** is the related but separate Substack publication. The graphics retain their exact original wording.
+
 ## AI Evaluation Portfolio
 
 [Portfolio graphic (PNG)](Instagram_AI_Evaluation_Portfolio.png)

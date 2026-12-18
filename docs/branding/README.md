@@ -4,6 +4,16 @@
 
 The living portfolio v1.1 establishes a consistent maroon-and-gold visual identity.
 
+## Naming convention
+
+- Full public name: **David F. Brake — AI Evaluation Portfolio**.
+- Short public name: **AI Evaluation Portfolio** (for compact graphics, link labels and social profiles).
+- Original project and repository: **AI Response Quality Evaluation**; retain the existing repository slug `ai-response-quality-evaluation` and [canonical GitHub address](https://github.com/davidfbrake/ai-response-quality-evaluation). The original project is the foundation of the expanded portfolio, not a competing public brand.
+- Related publication: **Human Judgment in the AI Workflow**, a separate Substack publication sharing the same visual identity.
+- Professional descriptors such as “Human-Centered AI Evaluation and Quality Assurance” describe the focus of the portfolio rather than serve as alternate titles. Preserve original titles and filenames of archived artifacts.
+
+## Visual standards
+
 - Maroon: #641E36
 - Gold: #A47C32
 - Cream: #F7F2E8

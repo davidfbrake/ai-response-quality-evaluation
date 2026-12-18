@@ -30,18 +30,18 @@ Human services professional, disability advocate and technology evaluator applyi
 
 ## Selected professional work
 
-- [AI evaluation portfolio](../../README.md#completed-evaluations): two completed scored evaluations.
+- [AI Evaluation Portfolio](../../README.md): includes [two completed scored evaluations](../../README.md#completed-evaluations), quality incidents, workflows and developing research.
 - [AI Quality Incident Register](../quality-incidents/README.md): QI-001 records human-directed correction of unsupported demographic inference.
 - [Human–AI workflow engineering](../workflows/README.md): privacy-first employment-rights workflow design and exploratory browser-integrated publishing evaluation.
 - [CAFÉ and CAFÉ BREW](../research/cafe.md): proposed framework and operating procedure; research and validation in development.
 
 ## Research and public writing
 
-Recognized contributor to Delaware Division of Libraries' adult literacy pilot research (2025 final report). Publishes practical analysis of human judgment and AI quality on Substack.
+Recognized contributor to Delaware Division of Libraries' adult literacy pilot research (2025 final report). Publishes practical analysis of human judgment and AI quality in the separate Substack publication *Human Judgment in the AI Workflow*.
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/brakede/) · [GitHub portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation) · [Substack](https://geekde.substack.com/)
+[LinkedIn](https://www.linkedin.com/in/brakede/) · [AI Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation) · [Human Judgment in the AI Workflow](https://geekde.substack.com/)
 
 The PDF is a public reading edition of the living portfolio one-sheet, with standard PDF fonts, selectable text, the integrated maroon-and-gold border, professional links and a portfolio QR code. This Markdown page provides its text equivalent.
 

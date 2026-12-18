@@ -1,6 +1,8 @@
 ![David F. Brake — Human-Centered AI Evaluation and Quality Assurance. Accuracy, Accessibility, Accountability.](docs/branding/portfolio-masthead.svg)
 
-# AI Response Quality Evaluation
+<a name="ai-response-quality-evaluation"></a>
+
+# David F. Brake — AI Evaluation Portfolio
 
 **Human-Centered AI Evaluation, Accessibility and Responsible AI**
 
@@ -12,7 +14,9 @@
 
 ## Project Overview
 
-This project demonstrates a structured approach to evaluating AI-generated responses for factual accuracy, instruction following, clarity, completeness, accessibility, and safety.
+The **AI Evaluation Portfolio** is my public showcase of human-centered AI evaluation, quality assurance, accessibility, workflow review and responsible-AI research. It grew from the original **AI Response Quality Evaluation** project; the GitHub repository name and address remain `ai-response-quality-evaluation` for continuity.
+
+The original project demonstrates a structured approach to evaluating AI-generated responses for factual accuracy, instruction following, clarity, completeness, accessibility, and safety.
 
 The goal is to examine not only whether an AI response provides correct information, but whether that information is practical, understandable, and useful to the intended audience.
 
@@ -36,6 +40,8 @@ The expanded portfolio distinguishes completed evaluations from naturalistic obs
 **CAFÉ documentation reconciled December 17, 2026:** [Six domains and 18 criteria](docs/research/cafe.md) · [BREW procedure](docs/research/cafe/brew-v0.1.md) · [Full operational rubric](docs/research/cafe/CAFE_Operational_Evaluation_Rubric_v0.1.md) · [Reconciliation record](docs/research/cafe/reconciliation.md). The existing six-criterion portfolio rubric and completed case scores remain separate.
 
 ## Published Writing
+
+*Human Judgment in the AI Workflow* is my separate Substack publication, sharing practical research and commentary related to the portfolio.
 
 [A Polished Answer Still Needs Checking](docs/writing/a-polished-answer-still-needs-checking.md) · December 16, 2026
 
