@@ -16,7 +16,7 @@ Literacy competencies and human-centered evaluation are interconnected dimension
 
 **Accessibility must operate across every level.** The arrows show conceptual relationships. People can start with any of the five questions.
 
-![The five dimensions are connected, with accessibility spanning all five.](framework.svg)
+![Accessibility spans traditional literacy, digital literacy, AI literacy, human-centered AI evaluation and human agency. Arrows connect the dimensions without prescribing a learning sequence.](framework.svg)
 
 ## How the questions apply to the portfolio
 
