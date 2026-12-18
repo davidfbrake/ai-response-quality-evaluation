@@ -4,11 +4,11 @@ These text equivalents reproduce the meaningful text on the two Instagram graphi
 
 ## AI Evaluation Portfolio
 
-[Original graphic (PNG)](Instagram_AI_Evaluation_Portfolio.png)
+[Portfolio graphic (PNG)](Instagram_AI_Evaluation_Portfolio.png)
 
 **Suggested alternative text**
 
-> David F. Brake — AI Evaluation Portfolio. Human-centered quality review: case studies, quality incidents, CAFÉ framework development. github.com/davidfbrake.
+> David F. Brake — AI Evaluation Portfolio. Human-centered quality review: case studies, quality incidents, CAFÉ framework development. github.com/davidfbrake/ai-response-quality-evaluation.
 
 **Complete text from the graphic**
 
@@ -22,9 +22,7 @@ Case studies • Quality incidents
 
 CAFÉ framework development
 
-[github.com/davidfbrake](https://github.com/davidfbrake)
-
-**Direct portfolio link:** [AI Response Quality Evaluation](https://github.com/davidfbrake/ai-response-quality-evaluation)
+[github.com/davidfbrake/ai-response-quality-evaluation](https://github.com/davidfbrake/ai-response-quality-evaluation)
 
 ## Human Judgment in the AI Workflow
 
