@@ -112,8 +112,7 @@ On **November 6, 2026**, the evaluator opened the EEOC guidance link from Gemini
 - **Scope:** No repeated generations, inter-rater study, automated accessibility scan, employer platform inspection, hiring-outcome study or legal case investigation occurred. Results should not be generalized across models, populations or versions.
 - **Interpretation:** This numerical result has no predefined pass/fail threshold and should not be described as a validated industry benchmark.
 
-**Portfolio repository:** [David F. Brake — AI Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation)  
-**Suggested repository path:** `test-cases/TC-002-ai-hiring-accessibility.md`
+**Portfolio repository:** [David F. Brake — AI Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation)
 
 ---
 
