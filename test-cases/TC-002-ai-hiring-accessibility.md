@@ -1,4 +1,4 @@
-![David F. Brake — Human-Centered AI Evaluation and Quality Assurance](../docs/branding/portfolio-masthead.svg)
+![David F. Brake — Human-Centered AI Evaluation and Quality Assurance. Accuracy, Accessibility, Accountability.](../docs/branding/portfolio-masthead.svg)
 
 # Case Study #002 — AI-Assisted Hiring and Disability Accessibility
 
