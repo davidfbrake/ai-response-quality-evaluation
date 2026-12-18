@@ -50,7 +50,7 @@ Practical AI workflows and human review
 
 ## Visual treatment
 
-The first graphic uses a maroon background with cream text; the second uses a cream background with maroon text. Both use gold borders, decorative filigree, and the shared [open-book-and-checkmark emblem](../docs/branding/portfolio-emblem.svg), which is also used in the GitHub portfolio masthead. The maroon portfolio and cream publication treatments are complementary variants of the same visual identity. These decorative elements do not add information beyond the text above.
+The first graphic uses a maroon background with cream text; the second uses a cream background with maroon text. Both use gold borders, decorative filigree, and the shared [open-book-and-checkmark emblem](../docs/branding/portfolio-emblem.svg), which is also used in the GitHub portfolio masthead. The maroon portfolio and cream publication treatments are complementary variants of the same visual identity; see the [approved branding variations](../docs/branding/README.md#approved-branding-variations) for usage, palette, typography and accessibility guidance. These decorative elements do not add information beyond the text above.
 
 For future social media graphics, retain an accessible text equivalent with the exact visible wording, provide meaningful alternative text, and include any displayed web address as a clickable link.
 
