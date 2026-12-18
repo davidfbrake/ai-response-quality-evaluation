@@ -1,6 +1,6 @@
 # David F. Brake — Professional one-sheet
 
-[Download the print-ready professional introduction (PDF)](David_F_Brake_Professional_One_Sheet.pdf)
+[Download the tagged professional introduction (PDF)](David_F_Brake_Professional_One_Sheet.pdf)
 
 **Human-Centered AI Evaluation | LLM Quality Assurance | Responsible AI**
 
@@ -43,7 +43,7 @@ Recognized contributor to Delaware Division of Libraries' adult literacy pilot r
 
 [LinkedIn](https://www.linkedin.com/in/brakede/) · [AI Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation) · [Human Judgment in the AI Workflow](https://geekde.substack.com/)
 
-The PDF is a public reading edition of the living portfolio one-sheet, with standard PDF fonts, selectable text, the integrated maroon-and-gold border, professional links and a portfolio QR code. This Markdown page provides its text equivalent.
+The PDF is the tagged public reading edition of the living portfolio one-sheet. The December 18, 2026 accessibility revision adds semantic headings, lists, a logical reading order, labeled link annotations, document language, Unicode text mappings and a text alternative for the portfolio QR code; decorative rules and filigree are marked as artifacts. The wording, selectable text, maroon-and-gold design, three link destinations and QR artwork are preserved. Programmatic checks confirmed the tags, reading order and link associations, and rendered-page comparison found no visual change. Full assistive-technology testing and PDF/UA conformance have not been established. This Markdown page remains a text companion and alternative access route. The public PDF is a static reading edition, not the separate fillable master.
 
 [Return to portfolio home](../../README.md) · [Return to project overview](../../README.md#project-overview)
 
