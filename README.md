@@ -18,7 +18,7 @@ The goal is to examine not only whether an AI response provides correct informat
 
 My evaluation approach draws on experience in human services, digital literacy assessment, documentation, and disability advocacy.
 
-**[Professional one-sheet (PDF)](docs/professional/David_F_Brake_Professional_One_Sheet.pdf)** · [Text version](docs/professional/README.md) · [Portfolio branding standard](docs/branding/README.md)
+**[Professional one-sheet (PDF)](docs/professional/David_F_Brake_Professional_One_Sheet.pdf)** · [Text version](docs/professional/README.md) · [Portfolio branding standard](docs/branding/README.md) · [Social media graphics and text equivalents](social-media-assets/README.md)
 
 ## Portfolio Navigation and Professional Outlook
 
