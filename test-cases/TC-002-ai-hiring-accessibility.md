@@ -119,4 +119,6 @@ On **November 6, 2026**, the evaluator opened the EEOC guidance link from Gemini
 
 *Prepared for an independent, human-centered AI quality-evaluation portfolio. November 2026.*
 
+[Return to portfolio home](../README.md) · [Return to completed evaluations](../README.md#completed-evaluations)
+
 ![ ](../docs/branding/portfolio-filigree.svg)

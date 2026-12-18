@@ -45,4 +45,6 @@ Recognized contributor to Delaware Division of Libraries' adult literacy pilot r
 
 The PDF is a public reading edition of the living portfolio one-sheet, with standard PDF fonts, selectable text, the integrated maroon-and-gold border, professional links and a portfolio QR code. This Markdown page provides its text equivalent.
 
+[Return to portfolio home](../../README.md) · [Return to project overview](../../README.md#project-overview)
+
 ![ ](../branding/portfolio-filigree.svg)

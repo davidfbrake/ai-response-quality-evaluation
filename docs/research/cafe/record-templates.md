@@ -89,5 +89,6 @@ Changing both the rubric and response prevents attributing differences to either
 
 No summary is ready to call a method validated without supporting data. Keep illustrative arithmetic and synthetic scenarios labeled as such. Human review and channel publication are separate actions.
 
+[Return to portfolio home](../../../README.md) · [Return to CAFÉ research overview](../cafe.md)
 
 ![ ](../../branding/portfolio-filigree.svg)

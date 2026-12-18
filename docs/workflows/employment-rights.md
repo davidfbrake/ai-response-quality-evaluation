@@ -32,4 +32,6 @@ This is a design demonstration, not legal advice or evidence of an actual statut
 
 Related quality lesson: [QI-001](../quality-incidents/QI-001-unsupported-demographic-inference.md).
 
+[Return to portfolio home](../../README.md) · [Return to human–AI workflow engineering](README.md)
+
 ![ ](../branding/portfolio-filigree.svg)

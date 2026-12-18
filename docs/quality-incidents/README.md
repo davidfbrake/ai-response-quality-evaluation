@@ -12,4 +12,6 @@ This register documents naturally occurring AI defects separately from controlle
 
 Severity is provisional and depends on context and impact. A single incident cannot establish model-wide prevalence or root cause. Public entries omit private source material and identifying details. Synthetic reconstructions are labeled as such.
 
+[Return to portfolio home](../../README.md) · [Return to portfolio navigation](../../README.md#portfolio-navigation-and-professional-outlook)
+
 ![ ](../branding/portfolio-filigree.svg)

@@ -12,8 +12,11 @@ The living portfolio v1.1 establishes a consistent maroon-and-gold visual identi
 - Use the shared [portfolio masthead](portfolio-masthead.svg) at the top of the repository landing page, the quality incident register, individual incident records and formal evaluation case studies. Reuse the same asset for future incident and case-study records, with their own Markdown titles and content immediately below it. The masthead uses a fixed 1200 × 220 aspect ratio and should not be stretched.
 - Use this exact, meaningful alternative text for every embedded masthead: **David F. Brake — Human-Centered AI Evaluation and Quality Assurance. Accuracy, Accessibility, Accountability.** The SVG includes an accessible title and description with the same information. Keep the page-specific heading as real Markdown text immediately below the image.
 - Use consistent formal evaluation titles: `Case Study NNN: Topic — Context` (three-digit numbering, no number sign). Match titles and numbered link labels on the portfolio landing page to the corresponding case study. Keep existing filenames and identifiers for link stability.
+- Add a consistent return-navigation line to every detail Markdown page: `Return to portfolio home` (relative link to the root README), followed by a descriptive parent-section return link where applicable. Place the line before the decorative closing filigree, or at the end of the page if there is no filigree. Keep the landing page free of self-return links.
 - Preserve readable typography, contrast, selectable text and link usability. Decorative treatment must not change substantive findings, evaluation scores or source records.
 
 The public repository is a selected professional showcase, not a mirror of the private working ZIP. The original archived mission PDF and other original artifacts remain unchanged; the fillable master and internal development material are kept separately.
+
+[Return to portfolio home](../../README.md) · [Return to project overview](../../README.md#project-overview)
 
 ![ ](portfolio-filigree.svg)

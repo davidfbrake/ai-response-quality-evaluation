@@ -9,4 +9,6 @@ These projects demonstrate how human services, disability advocacy, information 
 
 The focus is not autonomous decision-making, but practical assistance with human authorization, evidence traceability, verification and recovery from errors.
 
+[Return to portfolio home](../../README.md) · [Return to portfolio navigation](../../README.md#portfolio-navigation-and-professional-outlook)
+
 ![ ](../branding/portfolio-filigree.svg)

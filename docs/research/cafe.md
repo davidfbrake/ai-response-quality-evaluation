@@ -75,4 +75,6 @@ Next: review the detailed design choices, prepare and run calibration separately
 
 AI assists with drafting, organization and critique. Human evaluators remain responsible for evidence, judgments and final decisions.
 
+[Return to portfolio home](../../README.md) · [Return to portfolio navigation](../../README.md#portfolio-navigation-and-professional-outlook)
+
 ![ ](../branding/portfolio-filigree.svg)

@@ -225,4 +225,6 @@ Future testing should examine whether AI assistants can provide personalized, ac
 
 **Evaluator: David F. Brake**
 
+[Return to portfolio home](../README.md) · [Return to completed evaluations](../README.md#completed-evaluations)
+
 ![ ](../docs/branding/portfolio-filigree.svg)

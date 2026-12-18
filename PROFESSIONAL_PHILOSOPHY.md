@@ -32,6 +32,6 @@ My personal experience is qualitative and does not establish causal effects or p
 
 This statement was developed through human-led dialogue with ChatGPT, which assisted with drafting and organization. It represents a professional philosophy, not a completed empirical study.
 
-[Return to the evaluation portfolio](README.md)
+[Return to portfolio home](README.md) · [Return to professional philosophy overview](README.md#professional-philosophy)
 
 ![ ](docs/branding/portfolio-filigree.svg)

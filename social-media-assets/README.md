@@ -54,4 +54,4 @@ The first graphic uses a maroon background with cream text; the second uses a cr
 
 For future social media graphics, retain an accessible text equivalent with the exact visible wording, provide meaningful alternative text, and include any displayed web address as a clickable link.
 
-[Return to the portfolio](../README.md)
+[Return to portfolio home](../README.md) · [Return to project overview](../README.md#project-overview)

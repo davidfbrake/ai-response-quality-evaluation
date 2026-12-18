@@ -121,5 +121,6 @@ Use the [summary template](record-templates.md) to prepare a concise GitHub, Lin
 
 For each method change, record the date, changed criteria, rationale, evidence, approval status and effect on prior ratings in the [decision record](reconciliation.md) or a linked future changelog entry. Preserve original ratings; a new response or method version needs an explicitly linked assessment.
 
+[Return to portfolio home](../../../README.md) · [Return to CAFÉ research overview](../cafe.md)
 
 ![ ](../../branding/portfolio-filigree.svg)

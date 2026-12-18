@@ -33,4 +33,6 @@ This is an evaluator-authored account of a conversational intervention, not a pu
 
 Related: [CAFÉ research notes](../research/cafe.md).
 
+[Return to portfolio home](../../README.md) · [Return to AI Quality Incident Register](README.md)
+
 ![ ](../branding/portfolio-filigree.svg)

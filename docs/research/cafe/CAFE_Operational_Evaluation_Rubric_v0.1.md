@@ -241,4 +241,6 @@ The research lead has not yet approved the new choices. AI assisted drafting; th
 
 **Next milestone:** Approve or revise v0.1, construct six calibration cases with adjudicated anchor examples, recruit independent raters and freeze a v0.2 pilot codebook before formal testing.
 
+[Return to portfolio home](../../../README.md) · [Return to CAFÉ research overview](../cafe.md)
+
 ![ ](../../branding/portfolio-filigree.svg)

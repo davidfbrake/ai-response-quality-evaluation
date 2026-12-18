@@ -74,4 +74,6 @@ Working manuscript title: *Beyond Factual Accuracy: A Contextual Appropriateness
 
 Complete literature review, operational codebook, pilot protocol, ethics/privacy assessment, reliability and validity analyses, limitations, and transparent version history. A conceptual paper may be possible before empirical validation if it makes no unsupported claims. Potential venues discussed include AI and Ethics, AI & Society, ACM FAccT, and Zenodo (repository, not peer review); check current scope, submission rules, AI disclosure and fees before choosing. Research lead must review and accept responsibility for manuscript contents.
 
+[Return to portfolio home](../../../README.md) · [Return to CAFÉ research overview](../cafe.md)
+
 ![ ](../../branding/portfolio-filigree.svg)

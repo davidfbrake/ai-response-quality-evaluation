@@ -65,5 +65,6 @@ The detailed design still requires research-lead review; independent calibration
 
 See the [research register](research-register.md) for the next milestones and the [record templates](record-templates.md) for future evidence.
 
+[Return to portfolio home](../../../README.md) · [Return to CAFÉ research overview](../cafe.md)
 
 ![ ](../../branding/portfolio-filigree.svg)

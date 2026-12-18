@@ -123,4 +123,6 @@ NIST AI Risk Management Framework.
 
 https://airc.nist.gov/airmf-resources/airmf/
 
+[Return to portfolio home](README.md) · [Return to evaluation methodology](README.md#evaluation-methodology)
+
 ![ ](docs/branding/portfolio-filigree.svg)
