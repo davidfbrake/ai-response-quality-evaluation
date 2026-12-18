@@ -34,4 +34,4 @@ Related quality lesson: [QI-001](../quality-incidents/QI-001-unsupported-demogra
 
 [Return to portfolio home](../../README.md) · [Return to human–AI workflow engineering](README.md)
 
-![ ](../branding/portfolio-filigree.svg)
+![](../branding/portfolio-filigree.svg)

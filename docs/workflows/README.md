@@ -11,4 +11,4 @@ The focus is not autonomous decision-making, but practical assistance with human
 
 [Return to portfolio home](../../README.md) · [Return to portfolio navigation](../../README.md#portfolio-navigation-and-professional-outlook)
 
-![ ](../branding/portfolio-filigree.svg)
+![](../branding/portfolio-filigree.svg)

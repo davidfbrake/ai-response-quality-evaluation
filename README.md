@@ -166,4 +166,4 @@ My professional interests emphasize the intersection of technical quality, human
 
 [GitHub profile](https://github.com/davidfbrake) · [Connect with me on LinkedIn](https://www.linkedin.com/in/brakede/) · [Read my writing on Substack](https://geekde.substack.com/)
 
-![ ](docs/branding/portfolio-filigree.svg)
+![](docs/branding/portfolio-filigree.svg)

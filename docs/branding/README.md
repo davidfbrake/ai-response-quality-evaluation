@@ -8,7 +8,7 @@ The living portfolio v1.1 establishes a consistent maroon-and-gold visual identi
 - Gold: #A47C32
 - Cream: #F7F2E8
 - Use the shared [filigree SVG](portfolio-filigree.svg) as a bottom-center rule with mirrored leaves and a central diamond motif.
-- For PDF presentation editions, integrate the motif with the footer rule. For GitHub Markdown pages, use it as a decorative closing rule with noninformational alternative text.
+- For PDF presentation editions, integrate the motif with the footer rule. For GitHub Markdown pages, use it as a decorative closing rule with an explicitly empty alternative text (`![](relative/path/portfolio-filigree.svg)`, with no space or descriptive label between the brackets). Keep meaningful alternative text on all informative graphics.
 - Use the shared [portfolio masthead](portfolio-masthead.svg) at the top of the repository landing page, the quality incident register, individual incident records and formal evaluation case studies. Reuse the same asset for future incident and case-study records, with their own Markdown titles and content immediately below it. The masthead uses a fixed 1200 × 220 aspect ratio and should not be stretched.
 - Use this exact, meaningful alternative text for every embedded masthead: **David F. Brake — Human-Centered AI Evaluation and Quality Assurance. Accuracy, Accessibility, Accountability.** The SVG includes an accessible title and description with the same information. Keep the page-specific heading as real Markdown text immediately below the image.
 - Use consistent formal evaluation titles: `Case Study NNN: Topic — Context` (three-digit numbering, no number sign). Match titles and numbered link labels on the portfolio landing page to the corresponding case study. Keep existing filenames and identifiers for link stability.
@@ -20,4 +20,4 @@ The public repository is a selected professional showcase, not a mirror of the p
 
 [Return to portfolio home](../../README.md) · [Return to project overview](../../README.md#project-overview)
 
-![ ](portfolio-filigree.svg)
+![](portfolio-filigree.svg)

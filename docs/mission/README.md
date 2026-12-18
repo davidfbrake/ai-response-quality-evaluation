@@ -66,4 +66,4 @@ Its continued revision reflects my commitment to intellectual humility, evidence
 
 [Return to portfolio home](../../README.md) · [Return to professional mission overview](../../README.md#professional-mission-and-foundational-thesis)
 
-![ ](../branding/portfolio-filigree.svg)
+![](../branding/portfolio-filigree.svg)

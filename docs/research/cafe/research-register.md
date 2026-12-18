@@ -123,4 +123,4 @@ For each method change, record the date, changed criteria, rationale, evidence, 
 
 [Return to portfolio home](../../../README.md) · [Return to CAFÉ research overview](../cafe.md)
 
-![ ](../../branding/portfolio-filigree.svg)
+![](../../branding/portfolio-filigree.svg)

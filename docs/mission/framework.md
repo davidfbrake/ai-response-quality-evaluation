@@ -40,4 +40,4 @@ The [six-criterion rubric](../../evaluation-rubric.md) governs scoring. These ex
 
 [Return to portfolio home](../../README.md) · [Return to professional mission statement](README.md)
 
-![ ](../branding/portfolio-filigree.svg)
+![](../branding/portfolio-filigree.svg)

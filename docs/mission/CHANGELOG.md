@@ -18,4 +18,4 @@ Initial professional mission statement.
 
 [Return to portfolio home](../../README.md) · [Return to professional mission statement](README.md)
 
-![ ](../branding/portfolio-filigree.svg)
+![](../branding/portfolio-filigree.svg)

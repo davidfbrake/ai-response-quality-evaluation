@@ -18,4 +18,4 @@ When evaluating an AI response, how often do we consider the opportunities someo
 
 [Return to portfolio home](../../README.md) · [Return to published writing](../../README.md#published-writing)
 
-![ ](../branding/portfolio-filigree.svg)
+![](../branding/portfolio-filigree.svg)

@@ -91,4 +91,4 @@ No summary is ready to call a method validated without supporting data. Keep ill
 
 [Return to portfolio home](../../../README.md) · [Return to CAFÉ research overview](../cafe.md)
 
-![ ](../../branding/portfolio-filigree.svg)
+![](../../branding/portfolio-filigree.svg)

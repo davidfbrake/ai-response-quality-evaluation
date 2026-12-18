@@ -67,4 +67,4 @@ See the [research register](research-register.md) for the next milestones and th
 
 [Return to portfolio home](../../../README.md) · [Return to CAFÉ research overview](../cafe.md)
 
-![ ](../../branding/portfolio-filigree.svg)
+![](../../branding/portfolio-filigree.svg)

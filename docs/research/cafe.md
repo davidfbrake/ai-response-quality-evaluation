@@ -77,4 +77,4 @@ AI assists with drafting, organization and critique. Human evaluators remain res
 
 [Return to portfolio home](../../README.md) · [Return to portfolio navigation](../../README.md#portfolio-navigation-and-professional-outlook)
 
-![ ](../branding/portfolio-filigree.svg)
+![](../branding/portfolio-filigree.svg)

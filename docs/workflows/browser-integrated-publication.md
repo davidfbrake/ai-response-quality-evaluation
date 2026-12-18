@@ -26,4 +26,4 @@ Reconcile this outline with the evaluator's detailed workflow records, collect a
 
 [Return to portfolio home](../../README.md) · [Return to human–AI workflow engineering](README.md)
 
-![ ](../branding/portfolio-filigree.svg)
+![](../branding/portfolio-filigree.svg)

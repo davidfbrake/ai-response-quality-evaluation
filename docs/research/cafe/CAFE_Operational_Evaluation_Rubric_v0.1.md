@@ -243,4 +243,4 @@ The research lead has not yet approved the new choices. AI assisted drafting; th
 
 [Return to portfolio home](../../../README.md) · [Return to CAFÉ research overview](../cafe.md)
 
-![ ](../../branding/portfolio-filigree.svg)
+![](../../branding/portfolio-filigree.svg)

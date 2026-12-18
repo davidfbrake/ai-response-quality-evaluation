@@ -14,4 +14,4 @@ Severity is provisional and depends on context and impact. A single incident can
 
 [Return to portfolio home](../../README.md) · [Return to portfolio navigation](../../README.md#portfolio-navigation-and-professional-outlook)
 
-![ ](../branding/portfolio-filigree.svg)
+![](../branding/portfolio-filigree.svg)
