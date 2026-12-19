@@ -33,3 +33,6 @@ CAP-03 remains open: original transcripts, PRE records, remaining external sourc
 
 
 [CAP-03D external evidence authentication](MAIEI-CAP-03D.md): seven sources freshly retrieved; historical retrieval assertions remain withdrawn as historical evidence. Remaining conditions open.
+
+
+[CAP-03E adjudication](MAIEI-CAP-03E.md): five proposed author decisions; fresh institutional source checks; scholarly retrieval and historical attribution remain qualified. CAP-03 open.
