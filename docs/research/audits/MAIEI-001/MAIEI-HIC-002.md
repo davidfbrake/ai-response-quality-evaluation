@@ -41,3 +41,13 @@ All findings open. No manuscript revisions or external submission. Preserve orig
 ## Next steps
 
 Retrieve original dated messages and revisions, inspect commit history for earliest versions, corroborate TC-002 source-check evidence, and map subsequent human refinements to CAFÉ criteria. Review findings with author before closure.
+
+## Author-approved amendment — HIC2-AD-001
+
+2026-12-19. Author decision: “Proposed amendment accepted”. P01 is classified as **Foundational Human Evaluative Reasoning**.
+
+The November 5, 2026, human-performed evaluation constitutes substantive evidence of foundational intellectual contribution predating the formal development of CAFÉ. The evaluator identified a practical accessibility deficiency, assigned a criterion-specific score, justified that judgment and proposed actionable improvements.
+
+This evidence supports the distinction between human-originated evaluative reasoning and subsequent AI-assisted methodological formalization. Although the precise lineage of every CAFÉ criterion remains subject to verification, the evaluator's documented analytical contribution must not be reduced to author approval or administrative oversight.
+
+Limitation: the original conversation transcript has not yet been fully authenticated. This amendment strengthens attribution of the documented evaluation, not empirical validation of CAFÉ or external editorial eligibility. All findings remain open. Original evidence and scores retained.
