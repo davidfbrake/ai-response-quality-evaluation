@@ -26,6 +26,10 @@ A prior comparison report stated that the original ten pages matched the local e
 Outstanding checks: independently reproduce the file comparison, review the published Markdown alternative for fidelity, and perform live screen-reader testing. No accessibility conformance certification is claimed.
 
 
+## Current development
+
+[Version 0.3 working draft](Human_Judgment_in_AI_Evaluation_v0.3_Working_Draft.md) documents CAFÉ BREW as the integrated methodology: CAFÉ is the evaluation framework and BREW is the procedure. [Methodology diagram and text alternative](CAFE_BREW_Methodology_Flowchart.md). Version 0.2 remains the historical qualified release; v0.3 is not authorized for release and CAP-03 remains active.
+
 ## CAFÉ BREW copyright notice
 
 © 2026 David F. Brake. All rights reserved in protectable human-authored material.
