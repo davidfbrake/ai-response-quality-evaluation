@@ -12,3 +12,6 @@ Earlier CAP-03 claims of fresh retrieval of external policies and Dagstuhl metad
 
 ## Next
 Recover full original dialogue, earlier drafts and decision records, verify external sources and compare full stored artifacts against published summary. Author review pending. CAP-03 and CAP-03A remain open. Baseline v0.2 unchanged; no external correspondence.
+
+## Follow-up
+[CAP-03B](MAIEI-CAP-03B.md) reconciles PRE working records and published section 6; historical dialogue and external verification remain open.
