@@ -6,7 +6,7 @@
 
 A proposed framework for accuracy, accessibility, contextual appropriateness and human accountability David F. Brake | Independent AI evaluation researcher Wilmington, Delaware Living professional white paper • Version 0.2 • December 18, 2026 Status: Author-approved qualified portfolio release. Structural accessibility checks passed; live assistive-technology testing remains pending. A tagged PDF and text alternative are provided.
 
-This is a conceptual and practice-oriented white paper, not a peer-reviewed empirical paper. It proposes a method and identifies the evidence needed to test it. Existing portfolio observations are presented with their original limitations. CAFÉ and CAFÉ BREW remain pre-validation research. The working names are subject to naming review. This white paper was developed through a human-directed, AI-assisted research and editorial workflow. Artificial intelligence supported drafting, organization, evidence review and editorial refinement. The author retains responsibility for the intellectual direction, critical evaluation, verification and final approval of the published material.
+This is a conceptual and practice-oriented white paper, not a peer-reviewed empirical paper. It proposes a method and identifies the evidence needed to test it. Existing portfolio observations are presented with their original limitations. CAFÉ BREW integrates the CAFÉ evaluation framework and BREW procedure and remains pre-validation research. Naming review remains open. This white paper was developed through a human-directed, AI-assisted research and editorial workflow. Artificial intelligence supported drafting, organization, evidence review and editorial refinement. The author retains responsibility for the intellectual direction, critical evaluation, verification and final approval of the published material.
 
 ## 1. Executive summary
 
@@ -42,7 +42,7 @@ November 6, 2026 • 13/18 (72.2%) The recorded Google Gemini response provided 
 
 They are documented examples of the evaluator's reasoning about individual responses and consequences. The cases motivate a more structured approach to contextual suitability and evidentiary checks. They are not a controlled comparison of systems, do not establish prevalence, and do not show that CAFÉ outperforms the original rubric.
 
-## 4. Proposed method: CAFÉ
+## 4. CAFÉ BREW: CAFÉ evaluation framework
 
 The Contextual Appropriateness Framework of Evaluation (CAFÉ) defines the unit of review as a response-context pair: a particular prompt, relevant interaction, available tools and evidence, response, intended audience, constraints and intended use. The method is not a certification instrument for an entire AI system. [4–6]
 
@@ -64,7 +64,7 @@ The Contextual Appropriateness Framework of Evaluation (CAFÉ) defines the unit 
 
 Each criterion is rated 0 (fails), 1 (partial), 2 (meets), U (unknown) or N/A (not applicable), with evidence and rationale. Let S represent the numeric sum, r the number of numeric ratings, and u the number of unknowns. Descriptive score = 100 × S / (2 × r), if r is greater than zero. Coverage = 100 × r / (r + u), if r + u is greater than zero. Exclude N/A from both denominators; report counts separately. The theoretical maximum is 36 only when all 18 criteria receive numeric ratings. A descriptive score is not a pass mark or proof of fitness. A critical failure or missing required review cannot be offset by stronger scores elsewhere. The draft anchors, applicability rules and threshold choices require human review and testing. [5]
 
-## 5. Proposed procedure: CAFÉ BREW
+## 5. CAFÉ BREW: BREW evaluation procedure
 
 BREW describes a repeatable human-review process for applying the criteria. The sequence is iterative rather than rigid: new evidence can require revisiting context or provisional ratings. It is a proposed instructional method, not yet a validated workflow. [6]
 
