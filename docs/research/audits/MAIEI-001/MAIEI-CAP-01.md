@@ -34,3 +34,15 @@ Record task ID, date, track, tool/model label if known, exact prompt or authoriz
 
 ## Disposition
 AIP-F01–06 remain open/partial. Draft disclosures are candidates for author review, not replacements for v0.2. CAP-01 does not certify publisher compliance. No manuscript edit, private disclosure, licensing change or external contact.
+
+## Formal author decision — 2026-12-19
+
+David F. Brake explicitly approved 01-AD-001 through 01-AD-005 in the current conversation, preserving all limitations.
+
+- 01-AD-001: Approved bounded AI tool inventory; historical model metadata and attribution limitations retained.
+- 01-AD-002: Approved Track A expanded disclosure for prospective manuscript revision only; v0.2 unchanged.
+- 01-AD-003: Approved Track B prospective disclosure as a starting point, subject to actual manuscript development and updated provenance.
+- 01-AD-004: Adopted prospective provenance documentation fields specified above.
+- 01-AD-005: Approved preservation of unresolved provenance findings; no invented percentages, reconstructed evidence presented as originals, or unsupported attribution.
+
+This decision supersedes pending approval status only. CAP-01 and AIP-F01–06 remain open/partial; CAP-03 integrity hold remains active. Approval does not authenticate historical evidence or certify editorial compliance. No manuscript modification, private disclosure, licensing change, external submission or contact authorized.
