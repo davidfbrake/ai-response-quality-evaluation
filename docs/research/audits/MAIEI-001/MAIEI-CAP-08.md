@@ -22,3 +22,16 @@ Local baseline PDF David_F_Brake_Living_White_Paper_v0.2.pdf SHA256 c13384eee681
 08-AD-005 authorize progression to CAP-09 rights and licensing while CAP-08 remains open.
 
 All pending. No baseline PDF or Markdown edit, external contact or release authorization. CAP-03 hold active.
+
+## Formal author decision — 2026-12-19
+
+David F. Brake explicitly stated: “I formally approve 08-AD-001, 08-AD-002, 08-AD-003, 08-AD-004, 08-AD-005. Record these decisions in GitHub under RIP-001, preserving all limitations.”
+
+- 08-AD-001: Approved bounded structural assessment, subject to evidence qualification below.
+- 08-AD-002: Approved prioritization of reference hyperlink restoration in a future version.
+- 08-AD-003: Approved corrective planning for metadata, table semantics and full manuscript fidelity.
+- 08-AD-004: Approved preservation of live assistive technology and conformance limitations; documented testing required before closure.
+- 08-AD-005: Authorized progression to CAP-09 rights and licensing assessment.
+
+### Evidence qualification
+The available execution record directly supports the GitHub Markdown inspection (blob ad17fd8b79a1a0e770faf4516d2c0e04d477918f), its heading sequence, score table and absence of explicit HTTP Markdown links. Prior PDF command outputs and hash computation are not inspectable in this record; PDF-specific structural counts, fingerprint match and cross-format fidelity assertions remain reported findings pending reproducible inspection. A page-six image was surfaced, but it does not authenticate PDF structural claims. Author approval does not establish verification or conformance. CAP-08 remains open and CAP-03 integrity hold remains active. No baseline edit, external contact or release authorization.
