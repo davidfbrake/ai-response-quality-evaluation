@@ -1,0 +1,22 @@
+# CAP-07 — Naming and methodological identity
+2026-12-19 | RIP-001 | Internal AI-assisted assessment | Author review pending
+
+## Search evidence
+Actual web search results returned on 2026-12-19. Queries: '"CAFE" AI evaluation framework Dagstuhl factorial evaluation'; '"CAFE BREW" "AI" evaluation framework'; 'USPTO trademark search likelihood confusion similar marks'; '"CAFÉ BREW" AI evaluation'; '"CAFE BREW" methodology evaluation AI trademark'; '"CAFE BREW" trademark'; '"CAFÉ" "Contextual Appropriateness Framework of Evaluation"'. Combined result sets, not exhaustive per-query inventories. No full-text or official trademark register search completed.
+
+NC-001: Dagstuhl publisher abstract, https://drops.dagstuhl.de/entities/document/10.4230/DagMan.11.1.19 (2025-12-19), and workshop report https://drops.dagstuhl.de/entities/document/10.4230/DagRep.14.8.53. Conversational Agents Framework for Evaluation covers stakeholder goals, tasks, user aspects, criteria, methods and measures. High acronym and conceptual overlap; not proof of identical methods.
+NC-002: ACL publisher abstract https://aclanthology.org/2026.emnlp-demos.50/ (October 2026), Lukassen et al., Compound-AI Factorial Evaluation; factorial experiments over pipeline components, rubric judgments and statistical attribution. Author repository https://github.com/fabian-lu/Cafe corroborates software identity. High acronym overlap, distinct primary purpose.
+NC-003: Exact compound wording commercial use confirmed by owner's site https://cafe-brew.com/about-medelco/ (coffee equipment). Third-party trademark records https://trademarks.justia.com/876/66/cafe-87666232.html and https://uspto.report/TM/87666232 identify Medelco, serial 87666232, registration 5440259, class 021, registration April 3 2018. Current official status not verified. Related collection mark serial 87666233 has conflicting third-party status reports; no conclusion.
+Legal guidance: official USPTO https://www.uspto.gov/trademarks/search/likelihood-confusion and https://www.uspto.gov/trademarks/search/comprehensive-clearance-search-similar-trademarks explain similarity and related goods/services, comprehensive clearance. Academic collision is distinct from legal confusion. No legal clearance or infringement conclusion.
+
+## Variant assessment
+CAFÉ and CAFE: high academic ambiguity; accent not reliable differentiator. CAFÉ BREW and CAFE BREW: no independent exact compound AI methodology identified in returned results, but commercial exact-name overlap confirmed; no absence or availability claim. Coffee search noise remains. Recommend provisional canonical scholarly title 'CAFÉ BREW — A Human-Centered AI Evaluation Methodology'; ASCII alias CAFE BREW for search metadata, expanded Contextual Appropriateness Framework of Evaluation on first use. CAFÉ defines what to evaluate; BREW (Bound the Context, Review the Response, Examine the Evidence, Weigh the Outcome) defines how. Preserve existing branding and baseline. Use author/version and descriptive keywords in future metadata only after approval. No trademark symbols or claim of exclusive rights. No domain availability claim.
+
+## Findings and proposed decisions
+07-F01 two academic collisions supported by publisher abstracts. 07-F02 exact commercial overlap supported by owner website; registration status pending official check. 07-F03 discoverability recommendation qualitative, no search ranking experiment. 07-F04 official federal, state, common-law and relevant international clearance pending; consult qualified trademark counsel before commercial adoption. 07-F05 broader academic database search and full-text comparison pending. Earlier unsupported retrieval assertions remain qualified; current results do not authenticate past searches.
+07-AD-001 accept bounded academic collision findings.
+07-AD-002 retain CAFÉ BREW as provisional overarching scholarly identity.
+07-AD-003 adopt descriptive subtitle and ASCII alias as prospective metadata convention, not branding change.
+07-AD-004 retain trademark clearance hold and separate academic/legal assessments.
+07-AD-005 authorize CAP-08 accessibility and fidelity review.
+All pending. CAP-07 open, CAP-03 hold active. No branding, manuscript, licensing, trademark filing or external contact authorized.
