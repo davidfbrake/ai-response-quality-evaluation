@@ -1,3 +1,5 @@
+> **ERR-013 historical containment — 2026-12-19 (controlling):** Tool inventory and prospective disclosures: TC-001/002 model labels remain reported only; broad ChatGPT assistance supported at report level. CAP-03C and B are documentary reports, not fresh primary verification. No reconstructed prompt, exact model or percentage claim. Earlier inconsistent assertions are withdrawn as authenticated evidence; original text retained. [ERR-013](MAIEI-ERR-013.md). No finding closed.
+
 # CAP-01 — AI assistance provenance and disclosure
 2026-12-19 | RIP-001 | Internal AI-assisted assessment | Author review pending
 
