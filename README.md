@@ -35,6 +35,8 @@ My professional direction integrates human services, disability advocacy, techno
 | [Human–AI workflow engineering](docs/workflows/README.md) | Privacy-first documentation and browser-integrated publishing evaluation; design and exploratory work |
 | [Research and methodology: CAFÉ and CAFÉ BREW](docs/research/cafe.md) | Six-domain, 18-criterion v0.1 draft; documented BREW procedure, scoring anchors and test templates; validation pending |
 
+| [Research integrity protocol — RIP-001 v1.0](docs/research/integrity/RIP-001.md) | Adopted December 19, 2026; five governing safeguards for AI-assisted research and evaluation |
+
 The expanded portfolio distinguishes completed evaluations from naturalistic observations, workflow designs and research proposals. It does not claim that proposed methods have been empirically validated or that documented interventions establish model-wide performance.
 
 **CAFÉ documentation reconciled December 17, 2026:** [Six domains and 18 criteria](docs/research/cafe.md) · [BREW procedure](docs/research/cafe/brew-v0.1.md) · [Full operational rubric](docs/research/cafe/CAFE_Operational_Evaluation_Rubric_v0.1.md) · [Reconciliation record](docs/research/cafe/reconciliation.md). The existing six-criterion portfolio rubric and completed case scores remain separate.
