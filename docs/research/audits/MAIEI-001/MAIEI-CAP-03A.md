@@ -1,3 +1,5 @@
+> **ERR-01–04 controlling correction — 2026-12-19:** Withdraw historical context retrieval assertions in first evidence bullet as authenticated evidence. Preserve prior recorded Library artifact recovery as documentary evidence; not re-performed here. Original record preserved below. [ERR-001](MAIEI-ERR-001.md). No original historical transcript recovered in this pass; no finding closed.
+
 # CAP-03A — Primary evidence recovery
 2026-12-19 | RIP-001 | In progress | Internal AI-assisted review
 
