@@ -53,3 +53,8 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 ## CAP-03 progress — 2026-12-19
 
 [Correction register](MAIEI-CAP-03.md): ten workstream correction notices issued; fresh MAIEI policy and Dagstuhl abstract retrieval confirmed; historical context summaries partially corroborate scores, not exact original dialogue. CAP-03 in progress, not closed. Earlier unsupported verification assertions superseded. Author review and further evidence outstanding.
+
+
+## Author decision update — 2026-12-19
+
+[E-AD-001 through E-AD-005 approved](MAIEI-CAP-03E.md#formal-author-decision--2026-12-19). CAP-04 progression authorized; CAP-03 remains open with integrity hold and all evidence limitations retained. No closure or submission authorization.
