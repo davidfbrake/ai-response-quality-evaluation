@@ -26,3 +26,5 @@ B03: intellectual contribution evidence strengthened; original dialogue and inde
 B04: AI draft's closing recommendation for independent human rating was not fulfilled by unblinded author review; manuscript accurately distinguishes them.
 B05: full editorial decision-to-manuscript mapping, PDF fidelity and external evidence authentication outstanding. Published Markdown has a paragraph break within the primary disposition sentence; minor formatting issue for CAP-08.
 No CAP action closed. Baseline unchanged. No private records published.
+
+[CAP-03C editorial traceability](MAIEI-CAP-03C.md): 44 decisions mapped; conditions and attribution limitations remain open.
