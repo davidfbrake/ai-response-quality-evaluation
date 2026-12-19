@@ -43,3 +43,7 @@ CAP-03 remains open: original transcripts, PRE records, remaining external sourc
 ## Controlling evidence qualification — ERR-001 (2026-12-19)
 
 [ERR-001 Evidence Remediation Register](MAIEI-ERR-001.md) supersedes reliance on unsupported historical and external verification assertions, including fresh-retrieval claims in CAP-03 and its follow-ups and subsequent assessments. Preserve original records; candidate propositions are not authenticated by repository presence or author approval. All remediation groups open; CAP-03 integrity hold active. No baseline changes or external release authorized.
+
+
+## ERR-11/12 controlling qualification — 2026-12-19
+See [ERR-001 bounded implementation](MAIEI-ERR-001.md#err-1112-bounded-implementation--2026-12-19). Prior ERR-05–10 external/PDF retrieval assertions are report-level only pending inspectable underlying outputs; no authenticated retrieval claim may be inferred from them. Bounded PRE comparison supports recorded totals, not independent original-draft authentication or full editorial fulfillment. All groups open, hold active.
