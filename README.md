@@ -41,6 +41,14 @@ The expanded portfolio distinguishes completed evaluations from naturalistic obs
 
 ## Published Writing
 
+### Human Judgment in AI Evaluation — Living White Paper v0.2
+
+**December 18, 2026 · Author-approved qualified portfolio release**
+
+A conceptual professional white paper proposing CAFÉ and CAFÉ BREW for human-centered AI evaluation. The methods remain pre-validation; this is not a peer-reviewed empirical study. Live assistive-technology testing remains pending.
+
+[Read the white paper (PDF)](David_F_Brake_Living_White_Paper_v0.2.pdf) · [Publication notes](docs/research/white-paper/README.md) · [LinkedIn document edition](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539985415252926464/)
+
 *Human Judgment in the AI Workflow* is my separate Substack publication, sharing practical research and commentary related to the portfolio.
 
 [A Polished Answer Still Needs Checking](docs/writing/a-polished-answer-still-needs-checking.md) · December 16, 2026
