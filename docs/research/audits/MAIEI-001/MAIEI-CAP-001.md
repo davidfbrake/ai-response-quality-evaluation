@@ -127,3 +127,8 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 ## CAP-10 consolidation — 2026-12-19
 
 [Publication and release governance assessment](MAIEI-CAP-10.md) consolidates bounded repository evidence. All ten action groups and five release gates remain open. Earlier unsupported external retrieval and PDF verification assertions remain qualified, including CAP-03 follow-ups; repository presence does not authenticate them. CAP-03 remediation first. Track A v0.3 and Track B exploratory audit case study are prospective plans only; author review pending. No baseline modification or external publication authorized.
+
+
+## CAP-10 author decision update — 2026-12-19
+
+[10-AD-001 through 10-AD-005 approved](MAIEI-CAP-10.md#formal-author-decisions--2026-12-19). Bounded consolidation accepted; evidence-based closure criteria and five open release gates adopted; Track A revision roadmap and Track B separate prospective case study approved for planning only. CAP-03 remediation first; separate authorization required for manuscript revisions, experiments, external contact and release. All ten action groups open; zero of five gates passed. Assessment coverage is not closure or publication readiness. All evidence qualifications preserved. No baseline, branding, licensing or scoring changes authorized.
