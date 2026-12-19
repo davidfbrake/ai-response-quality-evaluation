@@ -1,3 +1,5 @@
+> **ERR-013 historical containment — 2026-12-19 (controlling):** Correction-register summary claiming historical context corroboration is superseded; case reports, not historical retrieval, support recorded scores. No exact metadata or origin established. Earlier inconsistent assertions are withdrawn as authenticated evidence; original text retained. [ERR-013](MAIEI-ERR-013.md). No finding closed.
+
 # MAIEI-CAP-001 — Corrective action and publication readiness register
 
 Initiated 2026-12-19 | RIP-001 v1.0 | Author David F. Brake | Internal AI-assisted audit | All actions open
