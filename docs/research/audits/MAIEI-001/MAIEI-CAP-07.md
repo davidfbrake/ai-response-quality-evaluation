@@ -40,3 +40,16 @@ Author explicitly authorized committing this proposed naming standard. This reco
 ### Evidence qualification under RIP-001
 
 The preceding claims of returned external search results are not supported by inspectable web tool outputs in the available execution record. NC-001–003 and the trademark details remain candidate leads pending authentication; neither confirmed collisions nor absence of other uses can be asserted on this record alone. The proposed naming standard is provisional. CAP-03 and CAP-07 remain open.
+
+
+## Formal author decision — 2026-12-19
+
+David F. Brake explicitly stated: “I formally approve 07-AD-001, 07-AD-002, 07-AD-003, 07-AD-004, 07-AD-005. Record these decisions in GitHub under RIP-001, preserving all limitations.”
+
+- 07-AD-001: Approved bounded academic naming assessment subject to the preceding evidence qualification; candidate collisions remain unauthenticated.
+- 07-AD-002: Approved CAFÉ BREW as provisional overarching scholarly identity, with CAFÉ as underlying framework.
+- 07-AD-003: Approved prospective descriptive subtitle and ASCII indexing alias CAFE BREW; no existing branding change authorized.
+- 07-AD-004: Approved separation of academic naming and legal clearance; trademark leads and current registration status remain unverified, comprehensive clearance outstanding.
+- 07-AD-005: Authorized progression to CAP-08 accessibility and manuscript fidelity assessment.
+
+Author approval does not authenticate external retrieval or establish name availability, exclusive rights or legal clearance. CAP-07 remains open and CAP-03 integrity hold remains active. No baseline, branding, licensing or trademark filing change or external contact authorized.
