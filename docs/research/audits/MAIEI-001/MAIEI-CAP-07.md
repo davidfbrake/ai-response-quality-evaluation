@@ -20,3 +20,23 @@ CAFÉ and CAFE: high academic ambiguity; accent not reliable differentiator. CAF
 07-AD-004 retain trademark clearance hold and separate academic/legal assessments.
 07-AD-005 authorize CAP-08 accessibility and fidelity review.
 All pending. CAP-07 open, CAP-03 hold active. No branding, manuscript, licensing, trademark filing or external contact authorized.
+
+## Proposed academic naming standard — 2026-12-19
+
+**CAFÉ BREW — A Human-Centered AI Evaluation Methodology**
+
+Developed by David F. Brake.
+
+CAFÉ BREW integrates the Contextual Appropriateness Framework of Evaluation (CAFÉ) with the BREW procedure: Bound the Context, Review the Response, Examine the Evidence and Weigh the Outcome.
+
+The methodology examines the contextual suitability, evidentiary integrity, accessibility and responsible use of AI-generated responses.
+
+Research status: Proposed, pre-validation methodology.
+
+Alternative indexing term: CAFE BREW.
+
+Author explicitly authorized committing this proposed naming standard. This records the proposed wording, not final naming clearance, approval of all CAP-07 decisions, or authorization to change branding or the baseline manuscript. Trademark clearance remains outstanding.
+
+### Evidence qualification under RIP-001
+
+The preceding claims of returned external search results are not supported by inspectable web tool outputs in the available execution record. NC-001–003 and the trademark details remain candidate leads pending authentication; neither confirmed collisions nor absence of other uses can be asserted on this record alone. The proposed naming standard is provisional. CAP-03 and CAP-07 remain open.
