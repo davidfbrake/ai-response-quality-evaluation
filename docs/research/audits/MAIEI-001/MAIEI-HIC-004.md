@@ -1,3 +1,5 @@
+> **ERR-01–04 controlling correction — 2026-12-19:** All ten F/C/E/H/R/A and B/R/E/W mappings: withdraw reliance on H01–07, P01–04 and D01–06/D09–12 as authenticated origin evidence. Retain documented framework structure and report-level conceptual associations only; no causal lineage or exclusive authorship established. Original record preserved below. [ERR-001](MAIEI-ERR-001.md). No original historical transcript recovered in this pass; no finding closed.
+
 # MAIEI-HIC-004 — Intellectual contribution traceability matrix
 
 > **CAP-03 correction — 2026-12-19:** Suspend reliance on historical H/P/D mappings affected by CAP-03. All ten component mappings remain hypotheses or report-level associations; no individual design origin established. Current author decisions and documented framework structure remain usable within their scope. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text below is retained for traceability and superseded where inconsistent with this notice.
