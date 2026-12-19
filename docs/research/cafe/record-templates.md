@@ -1,6 +1,6 @@
-# CAFÉ — Test, evidence and reporting templates
+# CAFÉ BREW — Test, evidence and reporting templates
 
-**Documented design:** CAFÉ v0.1 / BREW v0.1  
+**Documented design:** CAFÉ evaluation framework v0.1 / BREW procedure v0.1  
 **Added to GitHub:** December 17, 2026  
 **Status:** Blank working templates derived from the saved codebook. No ratings or results are implied.
 
