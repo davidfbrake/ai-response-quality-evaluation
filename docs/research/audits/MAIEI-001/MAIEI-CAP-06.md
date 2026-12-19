@@ -67,3 +67,7 @@ David F. Brake explicitly stated: “I formally approve 06-AD-001, 06-AD-002, 06
 - 06-AD-005: Authorized progression to CAP-07 naming and methodological identity review.
 
 CAP-06 remains open; CAP-03 integrity hold remains active. No baseline, rubric, scoring, branding or licensing change, external submission or contact authorized. No originality, validation or endorsement established.
+
+
+## ERR-07/08 controlling update — 2026-12-19
+[New primary-source evidence and precise locators](MAIEI-ERR-001.md#err-0708-implementation--2026-12-19): three methodological abstracts and two academic naming collisions authenticated within returned scope. USPTO returned generic interface only; trademark candidate details remain unverified. Earlier retrieval assertions remain withdrawn. No full-text comparison, novelty, validation or clearance conclusion. Provisional naming and all open findings preserved.
