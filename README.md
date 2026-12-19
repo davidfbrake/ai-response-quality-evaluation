@@ -182,6 +182,17 @@ My professional interests emphasize the intersection of technical quality, human
 
 [GitHub profile](https://github.com/davidfbrake) · [Connect with me on LinkedIn](https://www.linkedin.com/in/brakede/) · [Read my writing on Substack](https://geekde.substack.com/)
 
+## CAFÉ BREW copyright notice
+
+© 2026 David F. Brake. All rights reserved in protectable human-authored material.
+
+CAFÉ BREW — A Human-Centered AI Evaluation Methodology.
+
+Public availability does not constitute a grant of additional licensing permissions.
+
+This notice applies only to qualifying material in which David F. Brake holds rights. It does not claim exclusive rights in underlying ideas, methods, procedures, purely AI-generated expression or third-party material, and does not override existing licenses, permissions, platform terms or statutory exceptions. No trademark clearance or registration is asserted. See the [Intellectual Property Stewardship Principle](docs/research/integrity/Intellectual_Property_Stewardship_Principle.md). Adopted December 19, 2026; historical research artifacts remain unchanged.
+
+
 <picture>
   <img src="docs/branding/portfolio-filigree.svg" alt="" width="1200" height="60">
 </picture>
