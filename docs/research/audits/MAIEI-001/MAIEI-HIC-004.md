@@ -1,3 +1,5 @@
+> **ERR-013 historical containment — 2026-12-19 (controlling):** HIC4-F01/F02 and all ten matrix rows: H/P/D historical identifiers cannot establish individual design attribution, including AI origin. Retain conceptual associations and broad collaborative formulation only. Earlier inconsistent assertions are withdrawn as authenticated evidence; original text retained. [ERR-013](MAIEI-ERR-013.md). No finding closed.
+
 > **ERR-01–04 controlling correction — 2026-12-19:** All ten F/C/E/H/R/A and B/R/E/W mappings: withdraw reliance on H01–07, P01–04 and D01–06/D09–12 as authenticated origin evidence. Retain documented framework structure and report-level conceptual associations only; no causal lineage or exclusive authorship established. Original record preserved below. [ERR-001](MAIEI-ERR-001.md). No original historical transcript recovered in this pass; no finding closed.
 
 # MAIEI-HIC-004 — Intellectual contribution traceability matrix
