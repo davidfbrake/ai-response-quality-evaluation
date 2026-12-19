@@ -7,7 +7,7 @@ Version 0.2 — December 18, 2026. Author-approved qualified portfolio release.
 
 ## Research and accessibility status
 
-CAFÉ and CAFÉ BREW remain pre-validation research. This conceptual paper is not peer reviewed. Live assistive-technology testing remains pending; no PDF/UA or WCAG conformance claim is made. The accessible text alternative still needs to be confirmed in this repository.
+CAFÉ and CAFÉ BREW remain pre-validation research. This conceptual paper is not peer reviewed. Live assistive-technology testing remains pending; no PDF/UA or WCAG conformance claim is made. The [full-text Markdown alternative](Human_Judgment_in_AI_Evaluation_v0.2.md) is published; live assistive-technology testing remains pending.
 
 ## Version history
 
@@ -23,4 +23,4 @@ Version 0.2 is retained as the controlled research baseline. The original PDF wa
 
 A prior comparison report stated that the original ten pages matched the local eleven-page LinkedIn edition after excluding its added cover, including extracted text and rendered images, and that document tags were retained. The underlying comparison artifacts have not been independently reverified for this record; these findings are recorded as reported, not as independently reproduced results. The published LinkedIn file has not been downloaded and compared byte-for-byte. No substantive revision is intended, and no version increment is warranted solely for the cover change.
 
-Outstanding checks: independently reproduce the file comparison, confirm or publish the accessible text alternative, and perform live screen-reader testing. No accessibility conformance certification is claimed.
+Outstanding checks: independently reproduce the file comparison, review the published Markdown alternative for fidelity, and perform live screen-reader testing. No accessibility conformance certification is claimed.
