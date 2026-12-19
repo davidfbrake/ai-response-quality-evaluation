@@ -1,3 +1,5 @@
+> **ERR-013 historical containment — 2026-12-19 (controlling):** HIC-001 summary claiming historical excerpts identify substantial AI-proposed design is superseded: no authenticated historical origin evidence. Broad AI assistance and report-level human reasoning retained; R05/R07/R10 open. Earlier inconsistent assertions are withdrawn as authenticated evidence; original text retained. [ERR-013](MAIEI-ERR-013.md). No finding closed.
+
 # MAIEI-001 — Editorial compliance and research integrity audit
 
 Initiated: 2026-12-19. Status: OPEN — evidence collection. Authority: David F. Brake. Governing standard: [RIP-001 v1.0](../../integrity/RIP-001.md). Internal AI-assisted self-assessment; not an official MAIEI audit, endorsement or peer review.
