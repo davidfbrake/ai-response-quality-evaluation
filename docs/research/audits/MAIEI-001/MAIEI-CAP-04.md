@@ -32,3 +32,14 @@ B: Proposed standalone applied case study, working title When the Auditor Requir
 04-AD-003 prepare questions about prior release, format, route, rights and editorial review for later author authorization; no contact now.
 04-AD-004 defer any license change pending rights inventory and author decision.
 CAP-04 remains open. No formal submission, contact, license change, or baseline edit.
+
+## Formal author decision — 2026-12-19
+
+David F. Brake explicitly approves 04-AD-001, 04-AD-002, 04-AD-003 and 04-AD-004 in the current conversation, preserving all limitations and expressly prohibiting contact with MAIEI.
+
+- 04-AD-001: Approved acceptance of the policy assessment within its evidentiary scope. CAP-03 integrity hold remains active. Approval does not authenticate source retrieval; the source assertions above were not independently reproduced in this recording step and must remain qualified pending inspectable evidence.
+- 04-AD-002: Approved two distinct prospective publication tracks: methodological white paper and applied audit case study. No manuscript revision or release authorized.
+- 04-AD-003: Approved preparation of editorial inquiry questions only. Do not send or contact MAIEI without separate explicit authorization.
+- 04-AD-004: Approved preservation of existing intellectual property arrangements; defer licensing changes pending rights inventory and author review.
+
+This dated approval supersedes pending author approval status only. CAP-03 and CAP-04 remain open. Prior-publication eligibility, current submission route, contributor terms and source authentication limitations remain unresolved. No acceptance, validation, closure, license change, submission or contact implied. Baseline v0.2 unchanged.
