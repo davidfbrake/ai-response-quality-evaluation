@@ -1,3 +1,5 @@
+> **ERR-01–04 controlling correction — 2026-12-19:** Withdraw fresh historical context retrieval assertions, including Nov 5 21:38:58/21:43:57 and Gmail availability claim, as authenticated evidence. PRE summary propositions may be retained only as documentary claims supported by published white paper. External claims remain under ERR-05–10. Original record preserved below. [ERR-001](MAIEI-ERR-001.md). No original historical transcript recovered in this pass; no finding closed.
+
 # CAP-03 — Audit evidence correction register
 
 2026-12-19 | RIP-001 | In progress; author review pending. AI-assisted internal correction, not independent validation.
