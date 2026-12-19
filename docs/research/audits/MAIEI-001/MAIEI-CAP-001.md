@@ -109,3 +109,8 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 
 
 [CAP-08 accessibility and manuscript fidelity](MAIEI-CAP-08.md): baseline hash matched; bounded structural and page-six visual inspection, Markdown hyperlink omission confirmed; full fidelity and live AT pending. Author review pending; baseline unchanged.
+
+
+## CAP-08 author decision update — 2026-12-19
+
+[08-AD-001 through 08-AD-005 approved](MAIEI-CAP-08.md#formal-author-decision--2026-12-19). Hyperlink restoration prioritized, corrective planning approved, live assistive technology testing required; CAP-09 progression authorized. CAP-08 remains open. Markdown inspection is directly supported; prior PDF structural and hash assertions remain reported pending inspectable reproducible outputs. CAP-03 integrity hold remains active. No baseline modification or external contact authorized.
