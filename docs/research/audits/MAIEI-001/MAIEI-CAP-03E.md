@@ -34,3 +34,15 @@ CAP-03D's four scholarly retrieval assertions not independently reproduced in th
 | Release governance | P3 | Original release authorization, version diff and author decision; CAP-10 |
 
 All five decisions pending explicit author approval. No parent action closed. Prior author decisions remain intact. No manuscript edit, private disclosure or external contact. Priorities are internal analyst judgments. Approval cannot replace evidence; missing evidence may be explicitly deferred or claims withdrawn, not silently treated as verified.
+
+## Formal author decision — 2026-12-19
+
+David F. Brake explicitly approved E-AD-001, E-AD-002, E-AD-003, E-AD-004 and E-AD-005 in the current conversation, with all stated limitations preserved.
+
+- E-AD-001: approved bounded arithmetic reconciliation of the recorded table only.
+- E-AD-002: approved provisional documentary findings; no independent re-performance or attribution certification.
+- E-AD-003: approved bounded institutional source authentication as proposed, subject to inspectable evidence. Approval is not evidence of retrieval; source-verification assertions not independently reproduced in this recording step remain subject to CAP-03 integrity hold. WP-011 detailed alignment remains pending; WP-043 remains a closure candidate, not closed.
+- E-AD-004: approved continued integrity hold on unsupported historical and source-verification assertions and dependent conclusions.
+- E-AD-005: approved transition to CAP-04 while CAP-03 remains open. No formal submission or external correspondence authorized.
+
+This dated decision supersedes the pending-approval status above, not the evidentiary limitations. No parent action or individual finding is closed by this record alone. Baseline v0.2 unchanged. RIP-001 remains governing.
