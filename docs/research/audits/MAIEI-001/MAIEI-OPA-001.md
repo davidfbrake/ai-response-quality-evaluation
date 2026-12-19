@@ -1,5 +1,7 @@
 # MAIEI-OPA-001 — Originality and prior-art assessment
 
+> **CAP-03 correction — 2026-12-19:** Withdraw claimed authenticated search/excerpt review; listed literature remains candidate leads pending fresh retrieval. Approved positioning intact. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text retained below, superseded where inconsistent.
+
 2026-12-19 | Preliminary, open | RIP-001 | AI-assisted internal review
 
 Baseline: white paper v0.2 and provisional CAFÉ/BREW design. No novelty, priority, plagiarism clearance or validation conclusion.
