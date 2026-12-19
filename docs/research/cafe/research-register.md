@@ -1,7 +1,7 @@
-# CAFÉ — Research register and roadmap
+# CAFÉ BREW — Research register and roadmap
 
 **Updated:** December 17, 2026  
-**Design:** CAFÉ v0.1 / BREW v0.1, provisional. This register organizes existing proposals; it does not record completed experiments.
+**Design:** CAFÉ BREW integrates the CAFÉ evaluation framework v0.1 and BREW procedure v0.1, both provisional. This register organizes existing proposals; it does not record completed experiments.
 
 ## Current status
 
