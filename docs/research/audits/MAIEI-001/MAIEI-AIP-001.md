@@ -1,3 +1,5 @@
+> **ERR-013 historical containment — 2026-12-19 (controlling):** A03/A04 and T02/T03: H03–05 do not establish design origin; model names are reported labels only, not authenticated metadata. Exact drafting model/session, passage lineage and generated proportion unknown. Earlier inconsistent assertions are withdrawn as authenticated evidence; original text retained. [ERR-013](MAIEI-ERR-013.md). No finding closed.
+
 > **ERR-01–04 controlling correction — 2026-12-19:** T02 GPT-6.1 Sol Extra High and T03 Gemini 3.8 Flash are labels reported in directly inspected TC-001/002, not authenticated system metadata. Withdraw correction notice's fresh context retrieval assertion. T01 broad ChatGPT assistance supported by case reports and white paper disclosure; T04 historical tool execution inventory incomplete. A03/A04 H03–05 attribution withdrawn as established origin. No exact historical model/session claims, percentages or reconstructed prompts as originals. Original record preserved below. [ERR-001](MAIEI-ERR-001.md). No original historical transcript recovered in this pass; no finding closed.
 
 # MAIEI-AIP-001 — AI-assistance provenance register
