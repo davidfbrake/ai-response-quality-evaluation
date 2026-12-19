@@ -1,3 +1,5 @@
+> **ERR-013 historical containment — 2026-12-19 (controlling):** HIC-F01 and HIC-F05: do not infer substantial AI-originated central design from H01–05. Broad AI-assisted formulation remains disclosed; individual origin and editorial eligibility unresolved. Earlier inconsistent assertions are withdrawn as authenticated evidence; original text retained. [ERR-013](MAIEI-ERR-013.md). No finding closed.
+
 > **ERR-01–04 controlling correction — 2026-12-19:** H01 14:43:45, H02 14:45:24, H03 16:08:10, H04 16:22:26 (Dec 11), H05 Dec 12 00:30:35, H06 Dec 15 02:59:43, H07 Dec 18 16:28:51: withdraw exact times and historical retrieval assertions. H01–H05 AI-origin assignments withdrawn as established attribution; H06–H07 historical events not authenticated here. H08 recorded governance decision retained. Original record preserved below. [ERR-001](MAIEI-ERR-001.md). No original historical transcript recovered in this pass; no finding closed.
 
 # MAIEI-HIC-001 — Human intellectual contribution assessment
