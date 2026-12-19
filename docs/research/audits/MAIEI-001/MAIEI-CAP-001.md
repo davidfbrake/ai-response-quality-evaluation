@@ -93,3 +93,8 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 
 
 [CAP-06 prior art and methodological differentiation](MAIEI-CAP-06.md): three directly retrieved primary publication abstracts, bounded comparison, proposed integration contribution and comparator design; author review pending, full-text and originality questions open.
+
+
+## CAP-06 author decision update — 2026-12-19
+
+[06-AD-001 through 06-AD-005 approved](MAIEI-CAP-06.md#formal-author-decision--2026-12-19). Integration-based positioning and further comparator protocol development approved; CAP-07 progression authorized. CAP-06 remains open. Earlier external abstract retrieval assertions are qualified pending inspectable evidence; PA-01–03 remain candidate references. CAP-03 integrity hold remains active. No baseline modification, experiment execution or external contact authorized.
