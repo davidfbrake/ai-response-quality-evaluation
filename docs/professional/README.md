@@ -21,6 +21,10 @@ Human services professional, disability advocate and technology evaluator applyi
 - Accessibility and disability advocacy
 - Evidence synthesis and regulatory research
 
+### AI-Assisted Technical Research & Publication
+
+Demonstrated experience directing AI-assisted white paper development, methodological design, critical evaluation, research governance and professional publication. [Published white paper](../research/white-paper/README.md) (pre-validation; integrity review ongoing).
+
 ## Credentials
 
 - A.A.S. in Human Services
@@ -43,7 +47,7 @@ Recognized contributor to Delaware Division of Libraries' adult literacy pilot r
 
 [LinkedIn](https://www.linkedin.com/in/brakede/) · [AI Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation) · [Human Judgment in the AI Workflow](https://geekde.substack.com/)
 
-The PDF is the tagged public reading edition of the living portfolio one-sheet. The December 18, 2026 accessibility revision adds semantic headings, lists, a logical reading order, labeled link annotations, document language, Unicode text mappings and a text alternative for the portfolio QR code; decorative rules and filigree are marked as artifacts. The wording, selectable text, maroon-and-gold design, three link destinations and QR artwork are preserved. Programmatic checks confirmed the tags, reading order and link associations, and rendered-page comparison found no visual change. Full assistive-technology testing and PDF/UA conformance have not been established. This Markdown page remains a text companion and alternative access route. The public PDF is a static reading edition, not the separate fillable master.
+The PDF is the tagged public reading edition of the living portfolio one-sheet. The December 18, 2026 accessibility revision adds semantic headings, lists, a logical reading order, labeled link annotations, document language, Unicode text mappings and a text alternative for the portfolio QR code; decorative rules and filigree are marked as artifacts. The wording, selectable text, maroon-and-gold design, three link destinations and QR artwork are preserved. Programmatic checks confirmed the tags, reading order and link associations, and rendered-page comparison found no visual change. Full assistive-technology testing and PDF/UA conformance have not been established. This Markdown page remains a text companion and alternative access route. The December 19 competency addition is currently text-only; the existing PDF does not yet include it. The public PDF is a static reading edition, not the separate fillable master.
 
 [Return to portfolio home](../../README.md) · [Return to project overview](../../README.md#project-overview)
 
