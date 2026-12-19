@@ -30,3 +30,6 @@ CAP-03 remains open: original transcripts, PRE records, remaining external sourc
 ## CAP-03A follow-up
 
 [Primary evidence recovery](MAIEI-CAP-03A.md) locates stored PRE and editorial artifacts. Earlier fresh external retrieval claims remain subject to authentication; this follow-up does not verify them. Historical attribution hold remains in force.
+
+
+[CAP-03D external evidence authentication](MAIEI-CAP-03D.md): seven sources freshly retrieved; historical retrieval assertions remain withdrawn as historical evidence. Remaining conditions open.
