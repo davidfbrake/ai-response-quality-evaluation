@@ -90,3 +90,6 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 ## CAP-05 author decision update — 2026-12-19
 
 [05-AD-001 through 05-AD-005 approved](MAIEI-CAP-05.md#formal-author-decision--2026-12-19). CAP-06 progression authorized. CAP-05 remains open; fresh external retrieval assertions are qualified pending inspectable evidence, with 12 pinned repository references supported rather than 14 direct retrievals. CAP-03 integrity hold remains active. No baseline modification or external contact authorized.
+
+
+[CAP-06 prior art and methodological differentiation](MAIEI-CAP-06.md): three directly retrieved primary publication abstracts, bounded comparison, proposed integration contribution and comparator design; author review pending, full-text and originality questions open.
