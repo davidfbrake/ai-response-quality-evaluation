@@ -46,3 +46,7 @@ See [actual source authentication record](MAIEI-ERR-001.md#err-013-actual-source
 
 ## ERR-013 academic evidence update — 2026-12-19
 [Primary academic authentication](MAIEI-ERR-001.md#err-013-primary-academic-authentication--2026-12-19) records five actually returned publication abstracts and metadata. Bounded comparisons and two academic acronym overlaps supported; full-text review, novelty and legal clearance remain unresolved. Earlier unsupported historical retrieval claims remain withdrawn. No closure.
+
+
+## Evidence qualification — 2026-12-19
+ERR-07/08 five primary abstracts actually returned in the present execution; see [academic authentication](MAIEI-ERR-001.md#err-013-primary-academic-authentication--2026-12-19). Separately, the immediately preceding ERR-05/06 record (commit 53cbace034df15c0ed0cf2b9675a85b426cddc78) asserts web retrieval without inspectable returned web evidence in that execution. Withdraw reliance on its claimed fresh MAIEI/NIST/W3C retrieval, line locators and Substack access error; retain only directly retrieved GitHub evidence, including pinned README reservation statement. This qualification controls dependent ERV/CEI/CAP04/05 notices. External propositions remain candidates pending actual retrieval. All findings open; CAP-03 hold active.
