@@ -43,3 +43,7 @@ David F. Brake explicitly approved 05-AD-001 through 05-AD-005, preserving all l
 
 ### Evidentiary correction
 The preceding CAP-05 assertions of fresh W3C/NIST retrieval, W3C update date, and attempted Substack retrieval lack inspectable web tool results in the available execution record. Treat these assertions as unverified, not authenticated. The supported current retrieval count is 12 pinned repository references, not 14; portions were truncated. WP-011 and WP-043 remain pending external authentication. This qualification supersedes inconsistent retrieval claims above and preserves the original record. The pinned README reservation statement was directly retrieved. CAP-05 and CAP-03 remain open. No baseline edit, private disclosure, licensing change or external contact authorized.
+
+
+## ERR-05/06 controlling update — 2026-12-19
+New returned evidence and precise locators are recorded in [ERR-001](MAIEI-ERR-001.md#err-0506-new-evidence--2026-12-19). Earlier unsupported retrieval assertions remain withdrawn; new results support only the propositions specified there. Substack retrieval failed, W3C update date unverified, no new reference coverage count or eligibility determination. Findings remain open.
