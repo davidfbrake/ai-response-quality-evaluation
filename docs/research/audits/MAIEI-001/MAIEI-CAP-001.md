@@ -58,3 +58,6 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 ## Author decision update — 2026-12-19
 
 [E-AD-001 through E-AD-005 approved](MAIEI-CAP-03E.md#formal-author-decision--2026-12-19). CAP-04 progression authorized; CAP-03 remains open with integrity hold and all evidence limitations retained. No closure or submission authorization.
+
+
+[CAP-04 editorial requirements and eligibility](MAIEI-CAP-04.md): official policy scope verified; prior publication, active submission route and contributor terms unresolved. Two candidate tracks proposed; no contact or closure.
