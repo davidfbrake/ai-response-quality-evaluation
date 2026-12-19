@@ -43,3 +43,15 @@ Internal assessment = author/AI self-review; independent external review = revie
 10-AD-004 approve separate Track B prospective study plan, not drafting or release.
 10-AD-005 prioritize CAP-03 remediation and require separate authorization for revision, experiments, external contact and release.
 All pending. CAP-10 open. No baseline, branding, license, scoring or external publication change.
+
+## Formal author decisions — 2026-12-19
+
+David F. Brake explicitly stated: “I formally approve 10-AD-001, 10-AD-002, 10-AD-003, 10-AD-004, 10-AD-005. Record these decisions in GitHub under RIP-001, preserving all limitations.”
+
+- 10-AD-001: Approved bounded consolidation and superseding evidence qualifications.
+- 10-AD-002: Adopted evidence-based closure criteria and five open release gates.
+- 10-AD-003: Approved Track A v0.3 revision roadmap for planning only, not manuscript edits.
+- 10-AD-004: Approved separate prospective Track B audit case study plan, not drafting or release.
+- 10-AD-005: Approved CAP-03 remediation as first priority and separate authorization requirements for revisions, experiments, external contact and release.
+
+All ten action groups remain open; zero of five release gates passed. Approval supersedes pending decision status only, not evidence deficiencies. CAP-03 integrity hold active. Consolidation examined terminal excerpts of ten directly retrieved repository records, not all underlying artifacts. No external verification, PDF inspection or empirical testing performed in CAP-10. No baseline, branding, licensing, scoring, manuscript drafting, external contact or publication change authorized.
