@@ -33,7 +33,7 @@ Human services professional, disability advocate and technology evaluator applyi
 - [AI Evaluation Portfolio](../../README.md): includes [two completed scored evaluations](../../README.md#completed-evaluations), quality incidents, workflows and developing research.
 - [AI Quality Incident Register](../quality-incidents/README.md): QI-001 records human-directed correction of unsupported demographic inference.
 - [Human–AI workflow engineering](../workflows/README.md): privacy-first employment-rights workflow design and exploratory browser-integrated publishing evaluation.
-- [CAFÉ and CAFÉ BREW](../research/cafe.md): proposed framework and operating procedure; research and validation in development.
+- [CAFÉ BREW](../research/cafe.md): proposed integrated methodology comprising the CAFÉ framework and BREW procedure; research and validation in development.
 
 ## Research and public writing
 
