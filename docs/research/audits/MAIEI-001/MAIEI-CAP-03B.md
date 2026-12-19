@@ -1,3 +1,5 @@
+> **ERR-013 historical containment — 2026-12-19 (controlling):** Historical D09–12 timestamps and original dialogue remain withdrawn; recorded PRE comparison is documentary, not newly reproduced here or independent evaluation. Earlier inconsistent assertions are withdrawn as authenticated evidence; original text retained. [ERR-013](MAIEI-ERR-013.md). No finding closed.
+
 # CAP-03B — Primary artifact reconciliation
 2026-12-19 | RIP-001 | In progress; author review pending.
 
