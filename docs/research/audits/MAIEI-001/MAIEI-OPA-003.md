@@ -24,3 +24,7 @@ Preserve v0.2 and OPA-AD-001. AI-assisted source selection and comparison. No in
 ## Author decision OPA3-AD-001 — 2026-12-19
 
 Author approved the [Methodological Integration Principle](../../integrity/Methodological_Integration_Principle.md). This does not close originality findings or modify v0.2.
+
+
+## ERR-07/08 controlling update — 2026-12-19
+[New primary-source evidence and precise locators](MAIEI-ERR-001.md#err-0708-implementation--2026-12-19): three methodological abstracts and two academic naming collisions authenticated within returned scope. USPTO returned generic interface only; trademark candidate details remain unverified. Earlier retrieval assertions remain withdrawn. No full-text comparison, novelty, validation or clearance conclusion. Provisional naming and all open findings preserved.
