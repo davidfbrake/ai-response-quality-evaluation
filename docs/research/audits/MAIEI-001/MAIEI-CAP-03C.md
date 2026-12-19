@@ -1,3 +1,5 @@
+> **ERR-013 historical containment — 2026-12-19 (controlling):** Editorial alignment is a prior documentary report, not fresh full-register verification or proof of origin, authorship or fulfillment. Earlier inconsistent assertions are withdrawn as authenticated evidence; original text retained. [ERR-013](MAIEI-ERR-013.md). No finding closed.
+
 # CAP-03C — Editorial decision traceability
 2026-12-19 | RIP-001 | Internal AI-assisted assessment | Author review pending
 
