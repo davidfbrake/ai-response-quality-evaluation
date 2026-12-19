@@ -45,3 +45,7 @@ CEI-F06: Ref 7 summary does not establish reservation condition; retrieve full a
 CEI-F07: Potential standalone editorial audit case study aligns thematically with MAIEI section 5; no acceptance, endorsement or submission inferred.
 
 All findings open. No manuscript edits, external submission or private disclosure. Next: original PRE records, complete anchor/claim checks, audit provenance correction, literature and prior-art review. Author review required before corrective revisions.
+
+
+## ERR-05/06 controlling update — 2026-12-19
+New returned evidence and precise locators are recorded in [ERR-001](MAIEI-ERR-001.md#err-0506-new-evidence--2026-12-19). Earlier unsupported retrieval assertions remain withdrawn; new results support only the propositions specified there. Substack retrieval failed, W3C update date unverified, no new reference coverage count or eligibility determination. Findings remain open.
