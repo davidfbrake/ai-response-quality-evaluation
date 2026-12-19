@@ -27,3 +27,11 @@ OPA-F04: Expand search to human-centered evaluation, accessibility, calibration 
 OPA-F05: Audit provenance and external policy verification remain separate open matters; repository presence does not authenticate historical claims.
 
 No manuscript revision, external submission or claim of originality clearance. Source selection and preliminary comparison AI-assisted; author review pending.
+
+## Author decision — OPA-AD-001 (2026-12-19)
+
+Author instruction: “The proposal has been seconded and needs to be added to GitHub”. Interpreted as approval of the immediately preceding proposed v0.3 positioning statement.
+
+> CAFÉ does not claim to originate multidimensional AI evaluation, contextual risk assessment, accessibility or human accountability. Rather, its proposed contribution lies in integrating these established concerns into a structured, response-level evaluation methodology that emphasizes practical human circumstances, evidentiary integrity, accessibility and accountable decisions regarding the suitability of AI-generated responses for their intended use.
+
+Status: approved candidate wording for v0.3; not yet incorporated into the manuscript. Originality and prior-art findings remain open. The v0.2 baseline is unchanged.
