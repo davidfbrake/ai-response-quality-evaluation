@@ -42,3 +42,7 @@ Directly retrieved pre-correction ref aee9fc2a71b3f938dc262182ff54f37ddd806386 (
 
 ## ERR-013 source authentication qualification — 2026-12-19
 See [actual source authentication record](MAIEI-ERR-001.md#err-013-actual-source-authentication--2026-12-19). Five official documents returned inspectable text in this pass; Substack returned an access error. Earlier unsupported historical retrieval claims remain withdrawn. Bounded MAIEI policy and NIST/W3C alignment supported; eligibility, terms, full claim inventory and independent coverage unresolved. No closure or baseline change.
+
+
+## ERR-013 academic evidence update — 2026-12-19
+[Primary academic authentication](MAIEI-ERR-001.md#err-013-primary-academic-authentication--2026-12-19) records five actually returned publication abstracts and metadata. Bounded comparisons and two academic acronym overlaps supported; full-text review, novelty and legal clearance remain unresolved. Earlier unsupported historical retrieval claims remain withdrawn. No closure.
