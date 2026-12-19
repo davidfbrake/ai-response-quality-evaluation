@@ -28,3 +28,10 @@ Maintain existing status pending full inventory (recommended; not a new license)
 09-AD-004 require publisher terms and qualified legal review before rights transfer or commercial trademark adoption.
 09-AD-005 authorize progression to CAP-10 release governance.
 All pending. CAP-09 open, CAP-03 hold active. No baseline, branding or license changes, filing, external contact or submission. Current external excerpts do not retroactively authenticate earlier claims.
+
+## Proposed stewardship principle — 2026-12-19
+
+[Proposed Intellectual Property Stewardship Principle](../../integrity/Intellectual_Property_Stewardship_Principle.md) preserved by explicit author instruction. Formal adoption remains pending. No license or rights transfer.
+
+### Evidence qualification under RIP-001
+The external-source retrieval assertions above lack inspectable web tool outputs in the available execution record. The listed official URLs remain candidate sources pending authentication. General legal and licensing explanations are provisional, not a verified source audit or legal opinion. Direct GitHub repository inspection is supported. CAP-03 and CAP-09 remain open.
