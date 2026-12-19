@@ -75,3 +75,7 @@ Collect original research prompts, author decisions, drafts and case records; co
 [MAIEI-HIC-003](MAIEI-HIC-003.md) initiated 2026-12-19. Records human research architecture, bounded-test constraints, methodological approvals and direct criticism of origin-only attribution. Specific rejected proposals and criterion-level revisions remain unverified; all findings open.
 
 [MAIEI-HIC-004](MAIEI-HIC-004.md) initiated 2026-12-19. Ten-component traceability matrix maps human foundations/application and AI formalization, retaining attribution uncertainty and HIC2-AD-001. All findings open.
+
+## AI-assistance provenance workstream
+
+[MAIEI-AIP-001](MAIEI-AIP-001.md) initiated 2026-12-19. Tool and material inventory, prompting limitations and human revisions recorded. R01–R04 and F01 remain open/partial. Historical provenance and external policy retrieval require authentication; prior source-check statements must not be treated as independently verified. No baseline changes.
