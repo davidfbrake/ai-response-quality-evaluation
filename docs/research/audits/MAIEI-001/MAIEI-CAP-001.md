@@ -117,3 +117,8 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 
 
 [CAP-09 intellectual property, rights and licensing](MAIEI-CAP-09.md): bounded repository inspection and official-source excerpts; asset-level rights and publisher terms pending; preserve existing licenses; author review pending.
+
+
+## CAP-09 author decision update — 2026-12-19
+
+[09-AD-001 through 09-AD-005 approved](MAIEI-CAP-09.md#formal-author-decisions--2026-12-19). Bounded repository inspection accepted; external source retrieval remains unauthenticated and earlier assertions are superseded by the evidence qualification. Existing rights and licenses preserved; asset-level inventory planning authorized; publisher terms and qualified legal review required before rights transfer or commercial trademark adoption. CAP-10 progression authorized. CAP-09 remains open and CAP-03 integrity hold active. No baseline, branding or licensing changes, filing, external contact or submission authorized.
