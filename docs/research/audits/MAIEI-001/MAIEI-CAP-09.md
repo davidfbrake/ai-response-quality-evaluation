@@ -35,3 +35,7 @@ All pending. CAP-09 open, CAP-03 hold active. No baseline, branding or license c
 
 ### Evidence qualification under RIP-001
 The external-source retrieval assertions above lack inspectable web tool outputs in the available execution record. The listed official URLs remain candidate sources pending authentication. General legal and licensing explanations are provisional, not a verified source audit or legal opinion. Direct GitHub repository inspection is supported. CAP-03 and CAP-09 remain open.
+
+## Stewardship principle adoption — 2026-12-19
+
+David F. Brake formally adopted the [Intellectual Property Stewardship Principle](../../integrity/Intellectual_Property_Stewardship_Principle.md) as a supporting research governance principle under RIP-001, preserving all legal and evidentiary limitations. This supersedes proposed status only; no license grant, rights transfer, legal clearance, baseline change or approval of 09-AD-001–005 is implied. CAP-09 and CAP-03 remain open.
