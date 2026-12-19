@@ -37,3 +37,7 @@ Author instruction: “The proposal has been seconded and needs to be added to G
 > CAFÉ does not claim to originate multidimensional AI evaluation, contextual risk assessment, accessibility or human accountability. Rather, its proposed contribution lies in integrating these established concerns into a structured, response-level evaluation methodology that emphasizes practical human circumstances, evidentiary integrity, accessibility and accountable decisions regarding the suitability of AI-generated responses for their intended use.
 
 Status: approved candidate wording for v0.3; not yet incorporated into the manuscript. Originality and prior-art findings remain open. The v0.2 baseline is unchanged.
+
+
+## ERR-07/08 controlling update — 2026-12-19
+[New primary-source evidence and precise locators](MAIEI-ERR-001.md#err-0708-implementation--2026-12-19): three methodological abstracts and two academic naming collisions authenticated within returned scope. USPTO returned generic interface only; trademark candidate details remain unverified. Earlier retrieval assertions remain withdrawn. No full-text comparison, novelty, validation or clearance conclusion. Provisional naming and all open findings preserved.
