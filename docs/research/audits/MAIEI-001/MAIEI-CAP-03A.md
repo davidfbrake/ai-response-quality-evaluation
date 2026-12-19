@@ -1,3 +1,5 @@
+> **ERR-013 historical containment — 2026-12-19 (controlling):** First evidence bullet: historical retrieval and model metadata claims withdrawn; TC-002 prompt described as recovered in its report, not established as reconstructed or independently authenticated. Library recovery claims remain documentary. Earlier inconsistent assertions are withdrawn as authenticated evidence; original text retained. [ERR-013](MAIEI-ERR-013.md). No finding closed.
+
 > **ERR-01–04 controlling correction — 2026-12-19:** Withdraw historical context retrieval assertions in first evidence bullet as authenticated evidence. Preserve prior recorded Library artifact recovery as documentary evidence; not re-performed here. Original record preserved. No finding closed.
 
 > **ERR-01–04 controlling correction — 2026-12-19:** Withdraw historical context retrieval assertions in first evidence bullet as authenticated evidence. Preserve prior recorded Library artifact recovery as documentary evidence; not re-performed here. Original record preserved below. [ERR-001](MAIEI-ERR-001.md). No original historical transcript recovered in this pass; no finding closed.
