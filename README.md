@@ -33,7 +33,7 @@ My professional direction integrates human services, disability advocacy, techno
 | [Formal AI evaluations](#completed-evaluations) | Two completed scored case studies; existing rubric and results retained |
 | [AI Quality Incident Register](docs/quality-incidents/README.md) | Observed defects, human corrective interventions and proposed preventive testing |
 | [Human–AI workflow engineering](docs/workflows/README.md) | Privacy-first documentation and browser-integrated publishing evaluation; design and exploratory work |
-| [Research and methodology: CAFÉ and CAFÉ BREW](docs/research/cafe.md) | Six-domain, 18-criterion v0.1 draft; documented BREW procedure, scoring anchors and test templates; validation pending |
+| [Research and methodology: CAFÉ BREW](docs/research/cafe.md) | Six-domain, 18-criterion v0.1 draft; documented BREW procedure, scoring anchors and test templates; validation pending |
 
 | [Research integrity protocol — RIP-001 v1.0](docs/research/integrity/RIP-001.md) | Adopted December 19, 2026; five governing safeguards for AI-assisted research and evaluation |
 
@@ -47,7 +47,7 @@ The expanded portfolio distinguishes completed evaluations from naturalistic obs
 
 **December 18, 2026 · Author-approved qualified portfolio release**
 
-A conceptual professional white paper proposing CAFÉ and CAFÉ BREW for human-centered AI evaluation. The methods remain pre-validation; this is not a peer-reviewed empirical study. Live assistive-technology testing remains pending.
+A conceptual professional white paper proposing CAFÉ BREW, integrating the CAFÉ evaluation framework with the BREW procedure. The methods remain pre-validation; this is not a peer-reviewed empirical study. Live assistive-technology testing remains pending.
 
 [Read the white paper (PDF)](David_F_Brake_Living_White_Paper_v0.2.pdf) · [Full-text Markdown alternative](docs/research/white-paper/Human_Judgment_in_AI_Evaluation_v0.2.md) · [Publication notes](docs/research/white-paper/README.md) · [LinkedIn document edition](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539985415252926464/)
 
