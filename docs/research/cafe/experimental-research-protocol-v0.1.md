@@ -24,8 +24,8 @@ Candidate sample: six separate calibration pairs and 40 test response-context pa
 
 | ID | Topic | Status |
 |---|---|---|
-| ERP-001 | Feasibility versus confirmatory objective | Awaiting author approval |
-| ERP-002 | Comparator definitions and fair information access | Pending |
+| ERP-001 | Feasibility versus confirmatory objective | Approved December 19, 2026 |
+| ERP-002 | Comparator definitions and fair information access | Awaiting author decision |
 | ERP-003 | Sampling and allocation | Pending |
 | ERP-004 | Independent reference judgments and evaluator recruitment | Pending |
 | ERP-005 | Calibration, blinding and contamination | Pending |
@@ -35,3 +35,18 @@ Candidate sample: six separate calibration pairs and 40 test response-context pa
 | ERP-009 | Protocol freeze and authorization | Pending |
 
 No empirical findings asserted. Historical records remain unchanged. Source authentication and integrity remediation proceed separately; no bypass of CAP-03.
+
+
+## ERP-001 — Author adjudication (December 19, 2026)
+
+Author decision: “Approve as proposed.”
+
+The initial CAFÉ BREW empirical investigation shall be designed as a feasibility and preliminary comparative study intended to assess the operational practicality, evaluator consistency, consequential deficiency detection, evidentiary integrity and accountable disposition associated with the methodology.
+
+The investigation shall estimate potential comparative benefits and limitations without asserting definitive superiority, generalizability or scientific validation.
+
+Findings shall inform methodological refinement and the design of subsequent adequately powered, independent empirical investigations.
+
+## ERP-002 — Proposed comparator design (awaiting approval)
+
+Use three initial component-comparison conditions: A, factual accuracy review; B, CAFÉ 18-criterion review without mandatory BREW sequence or disposition gates; C, integrated CAFÉ BREW. Provide identical frozen case materials, authorized evidence access and common outcome-reporting fields; permit condition-specific procedures, record actual effort and prevent cross-condition contamination. Use independent reference judgments, not CAFÉ scores as ground truth. Common disposition reporting is required across arms without imposing BREW rules on controls. These comparisons estimate component contributions, not superiority over established external methodologies. Select an appropriate stronger external comparator after authenticated literature review, before protocol freeze, or explicitly narrow the study claims. Allocation and blinding remain for later decisions. No testing authorized; CAP-03 hold active.
