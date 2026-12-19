@@ -47,3 +47,15 @@ Classify foundational reasoning, AI-assisted formulation, substantive refinement
 02-AD-005 preserve unresolved attribution and advance to CAP-05 claim/citation verification subject to author approval.
 
 All pending. No baseline edit, scoring change, private disclosure, licensing change or external contact. CAP-02 remains open.
+
+## Formal author decision — 2026-12-19
+
+David F. Brake explicitly stated: “I formally approve 02-AD-001, 02-AD-002, 02-AD-003, 02-AD-004, 02-AD-005. Record these decisions in GitHub under RIP-001, preserving all limitations.”
+
+- 02-AD-001: Approved bounded documentary evidence of foundational human evaluative reasoning.
+- 02-AD-002: Approved component matrix as analytical associations, not proven causal lineage or exclusive authorship.
+- 02-AD-003: Approved recognition of substantive human refinement without independent-rater or superior-accuracy claims.
+- 02-AD-004: Adopted separate prospective Track B contribution tracking, including unaided judgment evidence where feasible.
+- 02-AD-005: Approved preservation of unresolved attribution findings and progression to CAP-05 claim and citation verification.
+
+Approval supersedes pending decision status only. CAP-02 remains open; all HIC attribution limitations and CAP-03 integrity hold remain active. Original historical dialogue and private PRE-001 artifacts were not independently retrieved again during CAP-02. No independent validation, causal improvement in intellectual capacity, or external editorial eligibility established. No baseline or scoring change, private disclosure, licensing change, submission or external contact authorized.
