@@ -17,7 +17,7 @@ Assess editorial suitability, AI provenance, human contribution, factual support
 
 ## External requirements register
 
-Sources checked 2026-12-19:
+Sources directly retrieved 2026-12-19 during ERV-001 (supersedes earlier unsupported verification claims):
 - S1: [MAIEI editorial stance](https://montrealethics.ai/our-editorial-stance-on-ai-tools-in-submissions/), displayed revision 2025-03-02.
 - S2: [Open access policy](https://montrealethics.ai/our-open-access-policy/), displayed revision 2024-06-17.
 - S3: [Contributions policy](https://montrealethics.ai/our-contributions-policy/), displayed revision 2020-12-15; concerns funding, not manuscript submission eligibility.
@@ -79,3 +79,7 @@ Collect original research prompts, author decisions, drafts and case records; co
 ## AI-assistance provenance workstream
 
 [MAIEI-AIP-001](MAIEI-AIP-001.md) initiated 2026-12-19. Tool and material inventory, prompting limitations and human revisions recorded. R01–R04 and F01 remain open/partial. Historical provenance and external policy retrieval require authentication; prior source-check statements must not be treated as independently verified. No baseline changes.
+
+## External requirements verification
+
+[MAIEI-ERV-001](MAIEI-ERV-001.md) records direct official policy retrieval and all 15 requirement mappings. Its interpretations supersede earlier unsupported or overly broad interpretations. Exact model versions, numeric AI percentages and full prompt publication are not expressly mandated by S1. S2 licensing compatibility is due diligence; S3 concerns funding. R14/R15 remain unconfirmed. No manuscript compliance findings closed.
