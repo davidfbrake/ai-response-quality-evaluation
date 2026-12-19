@@ -1,5 +1,7 @@
 # MAIEI-ERV-001 — External requirements verification
 
+> **CAP-03 correction — 2026-12-19:** Withdraw assertion that earlier direct retrieval was authenticated. New direct retrieval on Dec 19 confirms official editorial policy displayed March 2 2025, sections 1–5: tools/functions/extent/prompt approach disclosure, substantive human contribution, appropriate use and editorial review. See CAP-03 record. Other policy pages and eligibility remain unverified in this pass; no retrospective verification. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text below is retained for traceability and superseded where inconsistent with this notice.
+
 2026-12-19. Initiated by author under RIP-001 v1.0. Official source retrieval completed; manuscript compliance and submission eligibility remain open. Internal AI-assisted review, not MAIEI endorsement.
 
 ## Source verification
