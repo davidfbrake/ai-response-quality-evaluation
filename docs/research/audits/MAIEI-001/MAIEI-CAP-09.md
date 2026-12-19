@@ -39,3 +39,16 @@ The external-source retrieval assertions above lack inspectable web tool outputs
 ## Stewardship principle adoption — 2026-12-19
 
 David F. Brake formally adopted the [Intellectual Property Stewardship Principle](../../integrity/Intellectual_Property_Stewardship_Principle.md) as a supporting research governance principle under RIP-001, preserving all legal and evidentiary limitations. This supersedes proposed status only; no license grant, rights transfer, legal clearance, baseline change or approval of 09-AD-001–005 is implied. CAP-09 and CAP-03 remain open.
+
+
+## Formal author decisions — 2026-12-19
+
+David F. Brake explicitly stated: “I formally approve 09-AD-001, 09-AD-002, 09-AD-003, 09-AD-004, 09-AD-005. Record these decisions in GitHub under RIP-001, preserving all limitations.”
+
+- 09-AD-001: Approved bounded repository and intellectual property assessment, subject to existing evidence qualification. External source retrieval remains unauthenticated.
+- 09-AD-002: Approved preservation of existing rights and licenses; no new grant or transfer.
+- 09-AD-003: Authorized planning of asset-level rights inventory and prospective licensing comparison.
+- 09-AD-004: Approved requirement for publisher terms and qualified legal review before rights transfer or commercial trademark adoption.
+- 09-AD-005: Authorized progression to CAP-10 publication and release governance.
+
+All prior limitations preserved. Author approval does not authenticate external sources, establish ownership, legal clearance, or close findings. The separately adopted Intellectual Property Stewardship Principle remains in effect. CAP-09 remains open; CAP-03 integrity hold active. No baseline, branding or license changes, filing, external contact or submission authorized.
