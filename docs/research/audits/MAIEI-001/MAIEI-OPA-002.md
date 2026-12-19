@@ -1,4 +1,6 @@
 # MAIEI-OPA-002 — Expanded literature and naming review
+
+> **CAP-03 correction — 2026-12-19:** Prior search results and bibliographic details remain unverified candidate leads except Dagstuhl acronym collision now confirmed by fresh publisher retrieval. No other collision or name clearance established. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text retained below, superseded where inconsistent.
 2026-12-19 | Open | RIP-001 | AI-assisted initial search
 
 Search queries: "LLM evaluation human annotator rubric calibration contextual evaluation accessibility evidence G-Eval human evaluation guidelines"; '"CAFÉ" AI evaluation framework "CAFE" benchmark "CAFÉ BREW" evaluation'. Returned abstracts and excerpts reviewed, not full papers.
