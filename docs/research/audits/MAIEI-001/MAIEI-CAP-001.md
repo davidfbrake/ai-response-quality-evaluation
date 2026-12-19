@@ -66,3 +66,6 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 ## CAP-04 author decision update — 2026-12-19
 
 [04-AD-001 through 04-AD-004 approved](MAIEI-CAP-04.md#formal-author-decision--2026-12-19). Two publication tracks approved; inquiry preparation only; existing rights preserved. No contact with MAIEI authorized. CAP-03 and CAP-04 remain open; all evidentiary limitations retained.
+
+
+[CAP-01 provenance and disclosure](MAIEI-CAP-01.md): evidence-bounded inventory and two proposed disclosures; author review pending, all provenance limitations retained.
