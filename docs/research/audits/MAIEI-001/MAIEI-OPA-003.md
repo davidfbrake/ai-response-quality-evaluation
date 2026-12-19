@@ -28,3 +28,7 @@ Author approved the [Methodological Integration Principle](../../integrity/Metho
 
 ## ERR-07/08 controlling update — 2026-12-19
 [New primary-source evidence and precise locators](MAIEI-ERR-001.md#err-0708-implementation--2026-12-19): three methodological abstracts and two academic naming collisions authenticated within returned scope. USPTO returned generic interface only; trademark candidate details remain unverified. Earlier retrieval assertions remain withdrawn. No full-text comparison, novelty, validation or clearance conclusion. Provisional naming and all open findings preserved.
+
+
+## ERR-013 academic evidence update — 2026-12-19
+[Primary academic authentication](MAIEI-ERR-001.md#err-013-primary-academic-authentication--2026-12-19) records five actually returned publication abstracts and metadata. Bounded comparisons and two academic acronym overlaps supported; full-text review, novelty and legal clearance remain unresolved. Earlier unsupported historical retrieval claims remain withdrawn. No closure.
