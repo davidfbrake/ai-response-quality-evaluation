@@ -1,3 +1,5 @@
+> **ERR-013 historical containment — 2026-12-19 (controlling):** Component matrix and 02-F01–06: no individual human or AI origin established by H/P/D entries. TC reports support recorded human reasoning; PRE refinement is documentary and guided; CAP-03B/C not freshly authenticated here. Earlier inconsistent assertions are withdrawn as authenticated evidence; original text retained. [ERR-013](MAIEI-ERR-013.md). No finding closed.
+
 # CAP-02 — Human intellectual contribution assessment
 2026-12-19 | RIP-001 | Internal AI-assisted assessment | Author review pending
 
