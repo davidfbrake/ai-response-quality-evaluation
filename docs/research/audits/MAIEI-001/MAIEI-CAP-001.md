@@ -106,3 +106,6 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 ## CAP-07 author decision update — 2026-12-19
 
 [07-AD-001 through 07-AD-005 approved](MAIEI-CAP-07.md#formal-author-decision--2026-12-19). Provisional scholarly identity and prospective naming standard approved; CAP-08 progression authorized. CAP-07 remains open. Earlier claims of confirmed academic and commercial collisions are superseded by the evidence qualification: external search results are not inspectable in the available record; candidate leads and trademark status remain unauthenticated. CAP-03 integrity hold remains active. No baseline or branding modification, trademark filing or external contact authorized.
+
+
+[CAP-08 accessibility and manuscript fidelity](MAIEI-CAP-08.md): baseline hash matched; bounded structural and page-six visual inspection, Markdown hyperlink omission confirmed; full fidelity and live AT pending. Author review pending; baseline unchanged.
