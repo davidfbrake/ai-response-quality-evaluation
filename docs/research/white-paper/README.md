@@ -24,3 +24,15 @@ Version 0.2 is retained as the controlled research baseline. The original PDF wa
 A prior comparison report stated that the original ten pages matched the local eleven-page LinkedIn edition after excluding its added cover, including extracted text and rendered images, and that document tags were retained. The underlying comparison artifacts have not been independently reverified for this record; these findings are recorded as reported, not as independently reproduced results. The published LinkedIn file has not been downloaded and compared byte-for-byte. No substantive revision is intended, and no version increment is warranted solely for the cover change.
 
 Outstanding checks: independently reproduce the file comparison, review the published Markdown alternative for fidelity, and perform live screen-reader testing. No accessibility conformance certification is claimed.
+
+
+## CAFÉ BREW copyright notice
+
+© 2026 David F. Brake. All rights reserved in protectable human-authored material.
+
+CAFÉ BREW — A Human-Centered AI Evaluation Methodology.
+
+Public availability does not constitute a grant of additional licensing permissions.
+
+This notice applies only to qualifying material in which David F. Brake holds rights. It does not claim exclusive rights in underlying ideas, methods, procedures, purely AI-generated expression or third-party material, and does not override existing licenses, permissions, platform terms or statutory exceptions. No trademark clearance or registration is asserted. See the [Intellectual Property Stewardship Principle](../integrity/Intellectual_Property_Stewardship_Principle.md). Adopted December 19, 2026; historical research artifacts remain unchanged.
+
