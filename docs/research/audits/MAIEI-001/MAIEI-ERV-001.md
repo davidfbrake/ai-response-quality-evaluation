@@ -42,3 +42,7 @@ ERV-F04: Core human intellectual contribution remains a material eligibility iss
 ERV-F05: Active route and prior-release eligibility remain unconfirmed; obtain editorial clarification before submission.
 
 Source mapping completed for R01–R15; no manuscript compliance findings closed. No external contact, licensing change or manuscript revision. Recheck policy before submission. Preserve earlier register history; this record supersedes unsupported source-verification claims. Author review of interpretations pending.
+
+
+## ERR-05/06 controlling update — 2026-12-19
+New returned evidence and precise locators are recorded in [ERR-001](MAIEI-ERR-001.md#err-0506-new-evidence--2026-12-19). Earlier unsupported retrieval assertions remain withdrawn; new results support only the propositions specified there. Substack retrieval failed, W3C update date unverified, no new reference coverage count or eligibility determination. Findings remain open.
