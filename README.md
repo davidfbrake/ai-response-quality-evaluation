@@ -47,7 +47,7 @@ The expanded portfolio distinguishes completed evaluations from naturalistic obs
 
 A conceptual professional white paper proposing CAFÉ and CAFÉ BREW for human-centered AI evaluation. The methods remain pre-validation; this is not a peer-reviewed empirical study. Live assistive-technology testing remains pending.
 
-[Read the white paper (PDF)](David_F_Brake_Living_White_Paper_v0.2.pdf) · [Publication notes](docs/research/white-paper/README.md) · [LinkedIn document edition](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539985415252926464/)
+[Read the white paper (PDF)](David_F_Brake_Living_White_Paper_v0.2.pdf) · [Full-text Markdown alternative](docs/research/white-paper/Human_Judgment_in_AI_Evaluation_v0.2.md) · [Publication notes](docs/research/white-paper/README.md) · [LinkedIn document edition](https://www.linkedin.com/feed/update/urn:li:ugcPost:7539985415252926464/)
 
 *Human Judgment in the AI Workflow* is my separate Substack publication, sharing practical research and commentary related to the portfolio.
 
