@@ -45,3 +45,18 @@ Suggested placements: repository, future white paper editions, research website,
 Reference locators for further verification: [Copyright Basics](https://www.copyright.gov/circs/circ01.pdf), [17 U.S.C. chapter 1](https://www.copyright.gov/title17/92chap1.html), [Copyright Office AI guidance](https://www.copyright.gov/newsnet/2025/1060.html). These links were not freshly retrieved in this recording pass.
 
 Scope of authorization: record the guidance and proposed notice; not blanket application of the notice to all artifacts, registration, licensing, or alteration of baseline materials. No fees incurred. CAP-03 integrity hold and CAP-09 findings remain open.
+
+
+## Formal copyright notice adoption — 2026-12-19
+
+David F. Brake explicitly authorized formal adoption and application to appropriate current GitHub research documentation, preserving historical artifacts, existing rights, third-party permissions and RIP-001 evidentiary limitations.
+
+© 2026 David F. Brake. All rights reserved in protectable human-authored material.
+
+CAFÉ BREW — A Human-Centered AI Evaluation Methodology.
+
+Public availability does not constitute a grant of additional licensing permissions.
+
+This notice applies only to qualifying material in which David F. Brake holds rights. It does not claim exclusive rights in underlying ideas, methods, procedures, purely AI-generated expression or third-party material, and does not override existing licenses, permissions, platform terms or statutory exceptions. No trademark clearance or registration is asserted.
+
+Implementation scope: current root portfolio README, CAFÉ research overview and white paper publication README. Versioned rubric, BREW procedure, baseline manuscript, PDF, datasets and historical audit records remain unchanged; notice is prospective governance documentation, not a new license or rights transfer. No registration or fee. CAP-03 hold and CAP-09 findings remain open. Prior proposed status of the notice is superseded by this adoption.
