@@ -1,0 +1,40 @@
+# MAIEI-HIC-001 — Human intellectual contribution assessment
+
+Initiated 2026-12-19 under RIP-001 v1.0. Status: OPEN, preliminary. Internal AI-assisted assessment, not independent review.
+
+## Evidence limitations
+
+Historical conversation retrieval returned dated excerpts and summaries, not complete authenticated transcripts or stable public source links. The identifiers below are local evidence labels, not archival identifiers. Earliest retrieved formulation does not prove absolute origin. No private conversation transcripts are published. Author approval is not proof of original intellectual contribution.
+
+## Preliminary evidence register
+
+| ID | Date/time UTC | Retrieved evidence | Attribution and limitation |
+|---|---|---|---|
+| H01 | 2026-12-11 14:43:45 | Assistant formulation of contextual appropriateness rather than human imitation | AI-articulated; underlying idea origin unresolved |
+| H02 | 2026-12-11 14:45:24 | Assistant naming proposal CAFÉ and definition | AI-proposed name and formulation |
+| H03 | 2026-12-11 16:08:10 | Assistant provisional six-domain formulation | AI-proposed structure; antecedents unresolved |
+| H04 | 2026-12-11 16:22:26 | Assistant introduced 18 criteria, scoring, critical failures and validation design | AI-proposed provisional operational design |
+| H05 | 2026-12-12 00:30:35 | Assistant defined BREW steps following favorable user response to name | AI-formulated procedure; name origin not established |
+| H06 | 2026-12-15 02:59:43 | User requested research workspace, rubrics, tests, evidence, versioning and human review | Human-directed project requirements; not proof of framework originality |
+| H07 | 2026-12-18 16:28:51 | User approved six domains as provisional structure | Human approval, not origin |
+| H08 | 2026-12-19 | Explicit RIP-AD-001 adoption and MAIEI-HIC-001 authorization in current conversation | Human governance decisions; [RIP-001](../../integrity/RIP-001.md) |
+
+## Findings
+
+- HIC-F01: Earliest retrieved records attribute substantial formal design proposals to AI. Do not characterize these as solely human-originated.
+- HIC-F02: Human direction and governance are evidenced; independent human origin of central scholarly contribution remains unresolved.
+- HIC-F03: Collaborative development is plausible but specific substantive human revisions must be traced through before/after evidence. No individual collaborative contribution is certified by this preliminary register.
+- HIC-F04: Historical excerpts lack full context and stable archival references. Obtain original messages and drafts before definitive attribution.
+- HIC-F05: MAIEI eligibility is unresolved and potentially materially affected by AI-originated central design. Disclosure alone cannot cure an originality restriction.
+
+All findings open. R05, R07 and R10 remain open in parent audit. No invented percentages, retrospective attestations or claims of independent validation.
+
+## Next actions
+
+Retrieve earliest user statements preceding H01, original portfolio evaluations and dated rubric revisions. Map each material claim to origin, substantive revisions, evidence and unresolved uncertainty. Compare original and revised drafts. Ask author to identify missing records, distinguishing present-day recollection from contemporaneous evidence. Preserve v0.2 unchanged. No external submission authorized.
+
+## Authorization
+
+Author requested initiation of MAIEI-HIC-001, retrieval of contemporaneous evidence, distinction among human-originated, AI-originated and collaboratively developed ideas, and recording under RIP-001 without fabricated retrospective evidence.
+
+2026-12-19 — Initial register prepared with AI assistance; evidence retrieval incomplete.
