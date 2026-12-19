@@ -132,3 +132,8 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 ## CAP-10 author decision update — 2026-12-19
 
 [10-AD-001 through 10-AD-005 approved](MAIEI-CAP-10.md#formal-author-decisions--2026-12-19). Bounded consolidation accepted; evidence-based closure criteria and five open release gates adopted; Track A revision roadmap and Track B separate prospective case study approved for planning only. CAP-03 remediation first; separate authorization required for manuscript revisions, experiments, external contact and release. All ten action groups open; zero of five gates passed. Assessment coverage is not closure or publication readiness. All evidence qualifications preserved. No baseline, branding, licensing or scoring changes authorized.
+
+
+## Controlling evidence qualification — ERR-001 (2026-12-19)
+
+[ERR-001 Evidence Remediation Register](MAIEI-ERR-001.md) supersedes reliance on unsupported historical and external verification assertions, including fresh-retrieval claims in CAP-03 and its follow-ups and subsequent assessments. Preserve original records; candidate propositions are not authenticated by repository presence or author approval. All remediation groups open; CAP-03 integrity hold active. No baseline changes or external release authorized.
