@@ -1,4 +1,6 @@
 # MAIEI-OPA-003 — Comparative methodology and compound-name assessment
+
+> **CAP-03 correction — 2026-12-19:** Fresh publisher retrieval confirms title Conversational Agents: A Framework for Evaluation (CAFE), publication Dec 19 2025, 49 pages, six evaluation design components. Withdraw earlier authenticated PDF/excerpt and compound-name search claims pending evidence. Detailed comparisons remain hypotheses beyond abstract. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text retained below, superseded where inconsistent.
 2026-12-19 | Preliminary, open | RIP-001
 
 ## Evidence retrieved
