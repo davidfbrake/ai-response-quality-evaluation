@@ -22,3 +22,13 @@ OPA2-F04: exact CAFÉ/BREW naming searches, accessibility-specific literature an
 OPA2-F05: preserve approved OPA-AD-001 positioning; no novelty claim or manuscript change.
 
 All findings open. Source selection and classifications AI-assisted. No independent review, legal clearance or external submission.
+
+## Proposed research positioning — OPA2-P01 (2026-12-19)
+
+Author proposed emphasizing CAFÉ BREW rather than CAFÉ alone going forward and instructed continuation. Record as provisional direction, not final naming approval.
+
+CAFÉ BREW — A Human-Centered AI Evaluation Methodology: a proposed human-directed methodology integrating CAFÉ (six domains and 18 provisional criteria: what to evaluate) with BREW (Bound the Context, Review the Response, Examine the Evidence, Weigh the Outcome: how to evaluate). RIP-001 and the Human Intellectual Engagement Principle remain supporting governance safeguards.
+
+The candidate contribution is the integration of criteria, procedure, evidence and accountable judgment, not the invention of all constituent principles. Preserve v0.2 unchanged. Before permanent adoption, verify compound-name collisions and compare relevant frameworks. No novelty, trademark clearance, validation or manuscript revision is established. Final positioning wording and public branding changes remain subject to author approval.
+
+Evidence qualification: the earlier literature and naming entries are candidate leads pending authenticated source retrieval and full-text comparison; repository presence alone does not verify them.
