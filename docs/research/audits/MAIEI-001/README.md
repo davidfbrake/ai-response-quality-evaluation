@@ -69,3 +69,5 @@ Collect original research prompts, author decisions, drafts and case records; co
 ## Human intellectual contribution workstream
 
 [MAIEI-HIC-001](MAIEI-HIC-001.md) initiated 2026-12-19. Preliminary historical excerpts identify substantial AI-proposed formal design; central intellectual origin remains unresolved. R05, R07 and R10 remain open. No eligibility determination or finding closure.
+
+[MAIEI-HIC-002](MAIEI-HIC-002.md) initiated 2026-12-19. Historical evidence supports substantive human evaluative reasoning predating CAFÉ; lifecycle attribution distinguishes ideation from development. Original transcripts and causal derivation remain unresolved; no findings closed.
