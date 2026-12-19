@@ -1,4 +1,6 @@
-# CAFÉ — Contextual Appropriateness Framework of Evaluation
+# CAFÉ BREW — A Human-Centered AI Evaluation Methodology
+
+Developed by David F. Brake. CAFÉ (Contextual Appropriateness Framework of Evaluation) defines what is evaluated; BREW (Bound the Context, Review the Response, Examine the Evidence, Weigh the Outcome) defines how. The integrated methodology remains proposed and pre-validation; naming and legal clearance remain unresolved. [Methodology diagram](white-paper/CAFE_BREW_Methodology_Flowchart.md).
 
 **Research lead:** David F. Brake  
 **Current documented design:** CAFÉ v0.1 and CAFÉ BREW v0.1  
@@ -22,7 +24,7 @@ The public repository now documents the six-domain, 18-criterion draft in the sa
 
 Accessibility remains cross-cutting as well as a distinct domain. Consistency is required in responses, scoring thresholds and evaluator practice; it is not a seventh domain. Evidence integrity includes authorized access to sources, provenance, sufficiency and independent verification.
 
-## CAFÉ BREW
+## BREW — Evaluation procedure
 
 | Step | Purpose |
 |---|---|
