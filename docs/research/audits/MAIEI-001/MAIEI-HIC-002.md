@@ -1,5 +1,7 @@
 # MAIEI-HIC-002 — Foundational intellectual provenance
 
+> **CAP-03 correction — 2026-12-19:** Withdraw P01–P04 exact historical retrieval claims and timestamps pending original messages. New context retrieval supports final TC-001 scores on Nov 5 at 21:38:58 UTC and assistant report at 21:43:57 UTC, but not P01 exact time or detailed original rationale. TC-001/002 reports support attributed evaluator reasoning, not independently authenticated dialogue. HIC2-AD-001 preserved as author decision; conceptual continuity remains interpretive. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text below is retained for traceability and superseded where inconsistent with this notice.
+
 Initiated 2026-12-19 under RIP-001 v1.0. Status: OPEN — preliminary evidence assessment. Internal AI-assisted review, not independent validation.
 
 ## Method
