@@ -83,3 +83,7 @@ Collect original research prompts, author decisions, drafts and case records; co
 ## External requirements verification
 
 [MAIEI-ERV-001](MAIEI-ERV-001.md) records direct official policy retrieval and all 15 requirement mappings. Its interpretations supersede earlier unsupported or overly broad interpretations. Exact model versions, numeric AI percentages and full prompt publication are not expressly mandated by S1. S2 licensing compatibility is due diligence; S3 concerns funding. R14/R15 remain unconfirmed. No manuscript compliance findings closed.
+
+## Human intellectual engagement
+
+[Human Intellectual Engagement Principle](../../integrity/Human_Intellectual_Engagement_Principle.md) adopted by author on 2026-12-19 as an internal interpretive principle. Includes prospective paper two research note; no causal or editorial eligibility claim.
