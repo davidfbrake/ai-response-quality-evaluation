@@ -87,3 +87,7 @@ Collect original research prompts, author decisions, drafts and case records; co
 ## Human intellectual engagement
 
 [Human Intellectual Engagement Principle](../../integrity/Human_Intellectual_Engagement_Principle.md) adopted by author on 2026-12-19 as an internal interpretive principle. Includes prospective paper two research note; no causal or editorial eligibility claim.
+
+## Citation and evidentiary integrity
+
+[MAIEI-CEI-001](MAIEI-CEI-001.md): first-pass reference matrix; 12 pinned repository sources and two external references retrieved, private PRE records outstanding. Official MAIEI editorial policy directly retrieved in this workstream; earlier retrieval assertions not retroactively authenticated. All findings open.
