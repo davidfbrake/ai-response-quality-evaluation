@@ -38,3 +38,7 @@ Individual closure recommendations (not author closure decisions): ERR-01 condit
 
 ## HIC-004 verification exception resolution — 2026-12-19
 Directly retrieved pre-correction ref aee9fc2a71b3f938dc262182ff54f37ddd806386 (blob 4ea87eb2c0ab5adb89d7c10bb691da4ed21ad9c7), post-correction ref 54f8b97b1b7392ca23c9c0f9cb6ce3e925827dcf (blob 278a2fd55a65cd3f5e82e9713fe44a5058225893) and main. JavaScript exact string comparison: pre 5137, prefix 420, post 5557; post minus prefix equals pre; main equals post. Preservation exception resolved; initial failure cause unknown and historical failure retained. No HIC-004 edit. [Bounded independent-review package](MAIEI-ERR-01-04-Review-Package.md), commit 1a78716dd36c02b684882ccfd58a9f426c20af91, prepared and exact-content verified. Internal AI-assisted preparation only; no independent reviewer engaged. All findings remain open, CAP-03 hold active.
+
+
+## ERR-013 source authentication qualification — 2026-12-19
+See [actual source authentication record](MAIEI-ERR-001.md#err-013-actual-source-authentication--2026-12-19). Five official documents returned inspectable text in this pass; Substack returned an access error. Earlier unsupported historical retrieval claims remain withdrawn. Bounded MAIEI policy and NIST/W3C alignment supported; eligibility, terms, full claim inventory and independent coverage unresolved. No closure or baseline change.
