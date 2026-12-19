@@ -53,3 +53,7 @@ David F. Brake explicitly stated: “I formally approve 07-AD-001, 07-AD-002, 07
 - 07-AD-005: Authorized progression to CAP-08 accessibility and manuscript fidelity assessment.
 
 Author approval does not authenticate external retrieval or establish name availability, exclusive rights or legal clearance. CAP-07 remains open and CAP-03 integrity hold remains active. No baseline, branding, licensing or trademark filing change or external contact authorized.
+
+
+## ERR-07/08 controlling update — 2026-12-19
+[New primary-source evidence and precise locators](MAIEI-ERR-001.md#err-0708-implementation--2026-12-19): three methodological abstracts and two academic naming collisions authenticated within returned scope. USPTO returned generic interface only; trademark candidate details remain unverified. Earlier retrieval assertions remain withdrawn. No full-text comparison, novelty, validation or clearance conclusion. Provisional naming and all open findings preserved.
