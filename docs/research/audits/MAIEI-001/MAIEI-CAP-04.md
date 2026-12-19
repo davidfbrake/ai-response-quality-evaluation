@@ -43,3 +43,7 @@ David F. Brake explicitly approves 04-AD-001, 04-AD-002, 04-AD-003 and 04-AD-004
 - 04-AD-004: Approved preservation of existing intellectual property arrangements; defer licensing changes pending rights inventory and author review.
 
 This dated approval supersedes pending author approval status only. CAP-03 and CAP-04 remain open. Prior-publication eligibility, current submission route, contributor terms and source authentication limitations remain unresolved. No acceptance, validation, closure, license change, submission or contact implied. Baseline v0.2 unchanged.
+
+
+## ERR-05/06 controlling update — 2026-12-19
+New returned evidence and precise locators are recorded in [ERR-001](MAIEI-ERR-001.md#err-0506-new-evidence--2026-12-19). Earlier unsupported retrieval assertions remain withdrawn; new results support only the propositions specified there. Substack retrieval failed, W3C update date unverified, no new reference coverage count or eligibility determination. Findings remain open.
