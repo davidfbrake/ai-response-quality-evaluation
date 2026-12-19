@@ -25,3 +25,7 @@ Withdrawal is a legitimate correction, not proof of underlying falsity or automa
 
 ## Sequence
 First verify withdrawal coverage ERR-01–04; then obtain actual retained primary evidence ERR-05–11; finally independent dependency coverage ERR-12 and author adjudication. Avoid repeating unsupported retrieval claims or creating new governance frameworks. Closure requires precise assertion/locator/version, correction, actual evidence or withdrawal, dependency check, verification method/result/date/reviewer/limitations, independent coverage and explicit author adjudication. No findings closed, 0/5 gates passed, CAP-03 hold active. No manuscript, score, license, branding or private record change; no external contact. All twelve proposed decisions await author approval.
+
+
+## ERR-013 formal author approval — 2026-12-19
+David F. Brake explicitly approved all twelve remediation decisions 013-AD-01 through 013-AD-12 under RIP-001. The proposed individual decisions above are adopted as remediation pathways, not closure decisions. Preserve all evidentiary limitations, including report-level qualifications and withdrawn assertions. All twelve findings remain open pending verification; independent coverage review and explicit author adjudication remain required. CAP-03 integrity hold remains active; zero of five publication gates passed. This approval does not authorize baseline changes, external submission, rights transfer or finding closure.
