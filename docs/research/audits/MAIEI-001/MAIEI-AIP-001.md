@@ -1,5 +1,7 @@
 # MAIEI-AIP-001 — AI-assistance provenance register
 
+> **CAP-03 correction — 2026-12-19:** Historical model labels, exact session dates and origin claims require original evidence. New context retrieval reports TC-001 model label GPT 6.1 Sol on Extra High, not independently verified system metadata. Broad published AI disclosure remains report-level evidence. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text below is retained for traceability and superseded where inconsistent with this notice.
+
 Initiated 2026-12-19 under RIP-001 v1.0 by explicit author instruction. OPEN — preliminary internal AI-assisted assessment. Baseline white paper v0.2, unchanged. No independent validation or editorial eligibility determination.
 
 ## Evidence basis and integrity limits
