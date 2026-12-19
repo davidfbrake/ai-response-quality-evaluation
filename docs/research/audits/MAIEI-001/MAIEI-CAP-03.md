@@ -36,3 +36,8 @@ CAP-03 remains open: original transcripts, PRE records, remaining external sourc
 
 
 [CAP-03E adjudication](MAIEI-CAP-03E.md): five proposed author decisions; fresh institutional source checks; scholarly retrieval and historical attribution remain qualified. CAP-03 open.
+
+
+## Controlling evidence qualification — ERR-001 (2026-12-19)
+
+[ERR-001 Evidence Remediation Register](MAIEI-ERR-001.md) supersedes reliance on unsupported historical and external verification assertions, including fresh-retrieval claims in CAP-03 and its follow-ups and subsequent assessments. Preserve original records; candidate propositions are not authenticated by repository presence or author approval. All remediation groups open; CAP-03 integrity hold active. No baseline changes or external release authorized.
