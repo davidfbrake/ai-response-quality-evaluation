@@ -41,6 +41,12 @@ The expanded portfolio distinguishes completed evaluations from naturalistic obs
 
 **CAFÉ documentation reconciled December 17, 2026:** [Six domains and 18 criteria](docs/research/cafe.md) · [BREW procedure](docs/research/cafe/brew-v0.1.md) · [Full operational rubric](docs/research/cafe/CAFE_Operational_Evaluation_Rubric_v0.1.md) · [Reconciliation record](docs/research/cafe/reconciliation.md). The existing six-criterion portfolio rubric and completed case scores remain separate.
 
+## Demonstrated Professional Competencies
+
+### AI-Assisted Technical Research and Publication
+
+Demonstrated experience directing, developing, critically evaluating and publishing a professional white paper through a human-directed, AI-assisted research and editorial workflow. Competencies exercised include technical writing, methodological development, AI quality assurance, evidence review, research governance, editorial judgment and version control. The methodology remains pre-validation and outstanding source-verification and integrity work remains open.
+
 ## Published Writing
 
 ### Human Judgment in AI Evaluation — Living White Paper v0.2
