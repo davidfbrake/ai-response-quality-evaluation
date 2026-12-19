@@ -82,3 +82,6 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 ## CAP-02 author decision update — 2026-12-19
 
 [02-AD-001 through 02-AD-005 approved](MAIEI-CAP-02.md#formal-author-decision--2026-12-19). Bounded contribution matrix and prospective Track B tracking approved; CAP-05 progression authorized. CAP-02 remains open and CAP-03 integrity hold remains active. All attribution limitations preserved; no baseline change or external contact authorized.
+
+
+[CAP-05 claim and citation integrity](MAIEI-CAP-05.md): fresh NIST/W3C retrieval, pinned reference review and README reservation corroboration; conditional findings remain open pending author review.
