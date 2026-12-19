@@ -101,3 +101,8 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 
 
 [CAP-07 naming and methodological identity](MAIEI-CAP-07.md): two confirmed academic acronym collisions and exact commercial wording overlap; provisional identity recommendation, trademark clearance pending, author review pending.
+
+
+## CAP-07 author decision update — 2026-12-19
+
+[07-AD-001 through 07-AD-005 approved](MAIEI-CAP-07.md#formal-author-decision--2026-12-19). Provisional scholarly identity and prospective naming standard approved; CAP-08 progression authorized. CAP-07 remains open. Earlier claims of confirmed academic and commercial collisions are superseded by the evidence qualification: external search results are not inspectable in the available record; candidate leads and trademark status remain unauthenticated. CAP-03 integrity hold remains active. No baseline or branding modification, trademark filing or external contact authorized.
