@@ -91,3 +91,7 @@ Collect original research prompts, author decisions, drafts and case records; co
 ## Citation and evidentiary integrity
 
 [MAIEI-CEI-001](MAIEI-CEI-001.md): first-pass reference matrix; 12 pinned repository sources and two external references retrieved, private PRE records outstanding. Official MAIEI editorial policy directly retrieved in this workstream; earlier retrieval assertions not retroactively authenticated. All findings open.
+
+## Originality and prior art
+
+[MAIEI-OPA-001](MAIEI-OPA-001.md): preliminary comparison with HELM, CheckList and NIST AI RMF; novelty and naming clearance remain open.
