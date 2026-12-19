@@ -52,3 +52,13 @@ David F. Brake explicitly stated: “I formally approve 09-AD-001, 09-AD-002, 09
 - 09-AD-005: Authorized progression to CAP-10 publication and release governance.
 
 All prior limitations preserved. Author approval does not authenticate external sources, establish ownership, legal clearance, or close findings. The separately adopted Intellectual Property Stewardship Principle remains in effect. CAP-09 remains open; CAP-03 integrity hold active. No baseline, branding or license changes, filing, external contact or submission authorized.
+
+
+## ERR-09/10 implementation — 2026-12-19
+Actual local read-only inspection of files/David_F_Brake_Living_White_Paper_v0.2.pdf: sha256sum c13384eee68175d08e1da15d1d3566cb704cb08887751669f23b7d161bb45932 matches recorded baseline. pdfinfo: 588773 bytes, 10 pages, PDF 1.7, tagged yes, encrypted no. PyMuPDF catalog Lang en-US, MarkInfo Marked true, StructTreeRoot 434 0 R; 31 bookmarks, 21 links; text lengths by page [1199,3457,3226,2583,3027,3127,3148,2398,2864,2642]. StructElem counts H1 10, H2 21, Table 1, TR 8, TH 3, TD 21, Formula 2, Figure 1. Standard metadata title/author/subject/keywords empty. No semantic reading order, alt text, table scope, visual rendering, live AT or full Markdown fidelity test performed in this pass. Local fingerprint match is not a fresh download of published GitHub bytes. No PDF edits.
+Actual official web results:
+- https://www.copyright.gov/title17/92chap1.html — turn833159view0 lines 177–201, 17 USC 102(a)/(b), 103: original fixed expression distinguished from methods and ideas; compilation rights limited to author contribution.
+- https://www.copyright.gov/newsnet/2025/1060.html — turn919390view1 lines 10–16, Jan 29 2025: sufficient human-determined expression required; creative modifications/arrangements may qualify; prompts alone insufficient; AI assistance not categorical bar.
+- https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository — turn919390view2 lines 38–49: default copyright absent license, public repository viewing/forking under platform terms; software-focused guidance, subject to statutory exceptions and existing rights.
+- https://creativecommons.org/licenses/by/4.0/ — turn919390view3 lines 44–71: sharing/adaptation including commercial use, attribution, nonrevocability while compliant, other rights may limit use; deed summary not legal code.
+No full CC legal code, alternative license deeds, publisher agreement or GitHub terms directly inspected in this pass. No ownership determination, legal advice, license grant or rights transfer. Earlier retrieval assertions remain withdrawn; new evidence supports bounded propositions only. ERR-09/10 open; CAP-03 hold active.
