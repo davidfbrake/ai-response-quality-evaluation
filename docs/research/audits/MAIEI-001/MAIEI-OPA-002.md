@@ -34,3 +34,7 @@ CAFÉ BREW — A Human-Centered AI Evaluation Methodology: a proposed human-dire
 The candidate contribution is the integration of criteria, procedure, evidence and accountable judgment, not the invention of all constituent principles. Preserve v0.2 unchanged. Before permanent adoption, verify compound-name collisions and compare relevant frameworks. No novelty, trademark clearance, validation or manuscript revision is established. Final positioning wording and public branding changes remain subject to author approval.
 
 Evidence qualification: the earlier literature and naming entries are candidate leads pending authenticated source retrieval and full-text comparison; repository presence alone does not verify them.
+
+
+## ERR-07/08 controlling update — 2026-12-19
+[New primary-source evidence and precise locators](MAIEI-ERR-001.md#err-0708-implementation--2026-12-19): three methodological abstracts and two academic naming collisions authenticated within returned scope. USPTO returned generic interface only; trademark candidate details remain unverified. Earlier retrieval assertions remain withdrawn. No full-text comparison, novelty, validation or clearance conclusion. Provisional naming and all open findings preserved.
