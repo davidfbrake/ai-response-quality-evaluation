@@ -65,3 +65,7 @@ Collect original research prompts, author decisions, drafts and case records; co
 ## Change history
 
 2026-12-19 — Initiation, baseline identifiers, source review and initial register established through AI-assisted workflow under author authorization.
+
+## Human intellectual contribution workstream
+
+[MAIEI-HIC-001](MAIEI-HIC-001.md) initiated 2026-12-19. Preliminary historical excerpts identify substantial AI-proposed formal design; central intellectual origin remains unresolved. R05, R07 and R10 remain open. No eligibility determination or finding closure.
