@@ -1,5 +1,7 @@
 # MAIEI-CEI-001 — Citation and evidentiary integrity assessment
 
+> **CAP-03 correction — 2026-12-19:** Withdraw earlier authenticated external retrieval claims for refs 8–9 and MAIEI, including W3C update date. Twelve pinned repository references remain report-level evidence; external references require fresh verification. MAIEI policy newly retrieved in CAP-03, not retroactive. Private PRE originals remain outstanding. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text below is retained for traceability and superseded where inconsistent with this notice.
+
 2026-12-19. Open, first-pass claim-group review under RIP-001. Baseline white paper v0.2 Markdown blob ad17fd8b79a1a0e770faf4516d2c0e04d477918f. PDF unchanged; PDF hyperlink fidelity not tested. Internal AI-assisted review.
 
 ## Reference-to-claim matrix
