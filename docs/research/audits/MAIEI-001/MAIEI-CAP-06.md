@@ -38,3 +38,19 @@ Use identical frozen cases and independent locked ratings. Compare accuracy-only
 06-AD-005 authorize progression to CAP-07 naming review.
 
 All pending. No baseline, rubric, scoring, licensing or branding change; no external contact. CAP-06 remains open.
+
+## Proposed research positioning — 2026-12-19
+
+CAFÉ BREW builds upon established research in multidimensional AI evaluation, behavioral testing, rubric-based assessment and evaluator calibration.
+
+Its proposed methodological contribution lies in integrating contextual assessment, evidentiary integrity, practical accessibility and accountable human disposition within a structured, response-level evaluation procedure.
+
+Rather than treating numerical performance as sufficient evidence of suitability, CAFÉ BREW proposes that responsible reliance requires consideration of the intended user's circumstances, the sufficiency of available evidence and unresolved consequential failures.
+
+The methodology remains pre-validation. Its originality, reliability, practical usefulness and comparative effectiveness require further literature review and independent empirical investigation.
+
+Author authorized committing this proposed positioning. This does not constitute approval of all CAP-06 decisions or authorization to revise the baseline manuscript.
+
+### Evidence qualification under RIP-001
+
+The earlier assertions of direct retrieval of three external abstracts are not supported by inspectable web results in the available execution record. PA-01–03 remain candidate references pending authentication; comparative claims are provisional. This qualification supersedes any assertion of verified external retrieval above. The three internal repository documents were directly retrieved. CAP-03 and CAP-06 remain open.
