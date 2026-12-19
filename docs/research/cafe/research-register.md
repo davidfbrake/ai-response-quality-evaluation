@@ -126,3 +126,12 @@ For each method change, record the date, changed criteria, rationale, evidence, 
 <picture>
   <img src="../../branding/portfolio-filigree.svg" alt="" width="1200" height="60">
 </picture>
+
+
+## Primary integrative research question — December 19, 2026
+
+Author-authorized recording under RIP-001:
+
+> Does CAFÉ BREW provide measurable value beyond existing AI evaluation methodologies by integrating contextual appropriateness, evidentiary integrity, practical accessibility and accountable human disposition?
+
+Status: open research question, not a finding or novelty claim. Proposed investigation: compare accuracy-only review, multidimensional CAFÉ criterion review without BREW, and integrated CAFÉ BREW using matched frozen response-context pairs, independent locked ratings and independent reference judgments. Prespecify consequential failure detection, false alarms, disposition appropriateness, evidence traceability, agreement and evaluator effort. Six separate calibration pairs and 40 test pairs across 20 scenarios remain proposed, not collected. Treat the pilot as feasibility evidence; broader comparative claims require justified comparator selection, adequate sample size and replication. Full protocol and release require separate approval. CAP-03 hold remains active; historical artifacts and scores unchanged.
