@@ -16,3 +16,11 @@ CAFÉ and CAFÉ BREW remain pre-validation research. This conceptual paper is no
 - LinkedIn presentation edition — December 19, 2026: standalone cover; no intended substantive research revision.
 
 Original PDF publication commit: [1f99c4b](https://github.com/davidfbrake/ai-response-quality-evaluation/commit/1f99c4b2c9300e31846a759593ea16c23d108f8a).
+
+## Publication verification — December 19, 2026
+
+Version 0.2 is retained as the controlled research baseline. The original PDF was retrieved from the default branch with Git blob SHA `8727855204bd102ba36f9a7a382f7dfca9a34c62`. The portfolio homepage and this publication record were also verified on the default branch. LinkedIn publication was confirmed by the upload service and the author verified its visual appearance.
+
+A prior comparison report stated that the original ten pages matched the local eleven-page LinkedIn edition after excluding its added cover, including extracted text and rendered images, and that document tags were retained. The underlying comparison artifacts have not been independently reverified for this record; these findings are recorded as reported, not as independently reproduced results. The published LinkedIn file has not been downloaded and compared byte-for-byte. No substantive revision is intended, and no version increment is warranted solely for the cover change.
+
+Outstanding checks: independently reproduce the file comparison, confirm or publish the accessible text alternative, and perform live screen-reader testing. No accessibility conformance certification is claimed.
