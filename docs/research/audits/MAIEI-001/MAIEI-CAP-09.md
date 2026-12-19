@@ -1,0 +1,30 @@
+# CAP-09 — Intellectual property, rights and licensing
+2026-12-19 | RIP-001 | Internal AI-assisted assessment; not legal advice | Author review pending
+
+## Evidence
+Direct GitHub connector results: repository metadata public, main, owner davidfbrake, admin permission; no license field returned. LICENSE and LICENSE.md fetches returned 404. Root README blob 3bb3c62aafe702bbefd4d4e11fb13ad785bd8a15 had no lines matching license/copyright/rights reserved. White-paper publication README blob 8df99a9456b9d2adc6b8e5d9e9c283b155d4a82f records qualified v0.2 release and LinkedIn edition, not a license grant. Human Intellectual Engagement Principle blob e84425754ce9d4197ebbdc462efb35e55c4b7a32 distinguishes intellectual engagement from prose quantity. No exhaustive repository or historical license inventory; absence of a license not conclusively established.
+
+External search results actually returned 2026-12-19 (official source excerpts, not full-document review):
+- US Copyright Office, 17 USC 102(a)-(b), https://www.copyright.gov/title17/92chap1.html : protects original fixed expression, not methods, ideas or systems.
+- US Copyright Office NewsNet 1060, January 29 2025, https://www.copyright.gov/newsnet/2025/1060.html : AI assistance does not preclude copyright; sufficient human expressive contribution required, prompts alone insufficient.
+- GitHub licensing guidance https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository and terms https://docs.github.com/en/site-policy/github-terms/github-terms-of-service section 5–6: public viewing/forking permitted within service; additional permissions depend on license; contributions to licensed repository subject to applicable terms.
+- Creative Commons https://creativecommons.org/licenses/by/4.0/ and https://creativecommons.org/licenses/by/4.0/legalcode.en : attribution, commercial adaptation allowed, irrevocable subject to terms, only rights licensor can grant.
+- https://creativecommons.org/licenses/by-sa/4.0/ ; https://creativecommons.org/licenses/by-nc-sa/4.0/ ; https://creativecommons.org/licenses/by-nc-nd/4.0/ : share-alike, noncommercial and no-distribution-of-adaptations alternatives respectively as specified by each license.
+
+## Rights matrix
+Manuscript/rubric/procedure: potentially protectable human expression; underlying method not protected by copyright; passage-level human expression and rights chain unresolved (CAP-01/02). Scholarly attribution separate from legal copyright. AI output contractual terms and applicable historical versions not examined; no blanket ownership assertion.
+Brand: provisional CAFÉ BREW identity; CAP-07 candidate collisions and trademark clearance unresolved; no exclusive rights asserted.
+Third-party sources, quoted AI outputs, screenshots, graphics, fonts and audio: inventory required, including source, creator, permission/license, scope, attribution and privacy. Citation alone not permission. No exhaustive inspection or infringement conclusion. Private PRE records and correspondence not authorized for release.
+Publication: public GitHub and LinkedIn editions documented; platform agreements, prior publication eligibility, publisher contract and MAIEI licensing requirements not authenticated here. Preserve rights and verify terms before submission. Translation not established; document rights and human review if undertaken.
+
+## Prospective options
+Maintain existing status pending full inventory (recommended; not a new license). CC BY 4.0 encourages reuse including commercial adaptation with credit; CC BY-SA adds reciprocal licensing for shared adaptations; CC BY-NC-SA limits licensed use to noncommercial and adds reciprocity; CC BY-NC-ND restricts licensed sharing to noncommercial unadapted material and may impede dissemination of accessible adaptations. All apply only to rights actually held and are irrevocable for compliant recipients. Consider separately scoped licenses for manuscript, rubric, code and data, excluding third-party material and branding as appropriate; no license selected. No promise of exclusive control of methodology. Seek qualified legal advice before registration, licensing or transfer.
+
+## Findings and proposed decisions
+09-F01 limited repository license inspection, full inventory pending. 09-F02 human expressive authorship and chain of rights pending. 09-F03 third-party permissions inventory pending. 09-F04 publisher/platform terms and prior publication pending. 09-F05 trademark clearance pending. 09-F06 translation applicability and rights pending.
+09-AD-001 accept bounded repository and official-source assessment.
+09-AD-002 preserve existing rights and licenses; no new grant.
+09-AD-003 authorize planning asset-level rights inventory and prospective licensing comparison.
+09-AD-004 require publisher terms and qualified legal review before rights transfer or commercial trademark adoption.
+09-AD-005 authorize progression to CAP-10 release governance.
+All pending. CAP-09 open, CAP-03 hold active. No baseline, branding or license changes, filing, external contact or submission. Current external excerpts do not retroactively authenticate earlier claims.
