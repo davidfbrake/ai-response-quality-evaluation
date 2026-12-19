@@ -73,3 +73,5 @@ Collect original research prompts, author decisions, drafts and case records; co
 [MAIEI-HIC-002](MAIEI-HIC-002.md) initiated 2026-12-19. Historical evidence supports substantive human evaluative reasoning predating CAFÉ; lifecycle attribution distinguishes ideation from development. Original transcripts and causal derivation remain unresolved; no findings closed.
 
 [MAIEI-HIC-003](MAIEI-HIC-003.md) initiated 2026-12-19. Records human research architecture, bounded-test constraints, methodological approvals and direct criticism of origin-only attribution. Specific rejected proposals and criterion-level revisions remain unverified; all findings open.
+
+[MAIEI-HIC-004](MAIEI-HIC-004.md) initiated 2026-12-19. Ten-component traceability matrix maps human foundations/application and AI formalization, retaining attribution uncertainty and HIC2-AD-001. All findings open.
