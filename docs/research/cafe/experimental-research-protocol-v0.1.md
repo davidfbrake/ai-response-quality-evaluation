@@ -25,8 +25,8 @@ Candidate sample: six separate calibration pairs and 40 test response-context pa
 | ID | Topic | Status |
 |---|---|---|
 | ERP-001 | Feasibility versus confirmatory objective | Approved December 19, 2026 |
-| ERP-002 | Comparator definitions and fair information access | Awaiting author decision |
-| ERP-003 | Sampling and allocation | Pending |
+| ERP-002 | Comparator definitions and fair information access | Approved December 19, 2026 |
+| ERP-003 | Sampling and allocation | Awaiting author decision |
 | ERP-004 | Independent reference judgments and evaluator recruitment | Pending |
 | ERP-005 | Calibration, blinding and contamination | Pending |
 | ERP-006 | Outcomes and success thresholds | Pending |
@@ -50,3 +50,20 @@ Findings shall inform methodological refinement and the design of subsequent ade
 ## ERP-002 — Proposed comparator design (awaiting approval)
 
 Use three initial component-comparison conditions: A, factual accuracy review; B, CAFÉ 18-criterion review without mandatory BREW sequence or disposition gates; C, integrated CAFÉ BREW. Provide identical frozen case materials, authorized evidence access and common outcome-reporting fields; permit condition-specific procedures, record actual effort and prevent cross-condition contamination. Use independent reference judgments, not CAFÉ scores as ground truth. Common disposition reporting is required across arms without imposing BREW rules on controls. These comparisons estimate component contributions, not superiority over established external methodologies. Select an appropriate stronger external comparator after authenticated literature review, before protocol freeze, or explicitly narrow the study claims. Allocation and blinding remain for later decisions. No testing authorized; CAP-03 hold active.
+
+
+## ERP-002 — Author adjudication (December 19, 2026)
+
+Author decision: “Approve as proposed.”
+
+The initial CAFÉ BREW feasibility study shall employ three proposed comparative evaluation conditions: factual accuracy assessment, CAFÉ criterion-based assessment and integrated CAFÉ BREW assessment.
+
+All conditions shall receive equivalent case materials and authorized evidence access. Comparative outcomes shall be assessed against independent reference judgments using common reporting measures.
+
+The research shall distinguish the contribution of multidimensional evaluation from the additional contribution of the BREW procedure.
+
+Selection of an appropriate external methodological comparator shall remain subject to authenticated literature review before protocol finalization. Claims shall remain proportionate to the comparison conditions actually tested.
+
+## ERP-003 — Proposed sampling and allocation (awaiting approval)
+
+Use six separate calibration response-context pairs and a purposive, stratified feasibility sample of 40 test response-context pairs across 20 parent scenarios (two responses per scenario). Include acceptable responses and varied consequential and nonconsequential defects, with coverage of stakes, accessibility, evidence and other domains; avoid presuming reference labels before independent adjudication. Freeze case materials and sampling rules before testing; exclude PRE-001 and previously reviewed portfolio cases from test set. Each test pair receives at least two independent ratings per condition, targeting 240 ratings across three conditions, excluding calibration and reference judgments. Prefer randomized assignment of evaluators to condition-specific arms with at least two evaluators per arm; more evaluators desirable to mitigate evaluator/condition confounding. Randomize case order and separate sibling responses where feasible. If recruitment requires an alternative balanced incomplete-block or crossover design, obtain separate approval and prevent any evaluator from rating the same parent scenario in multiple conditions. Treat scenario and evaluator clustering explicitly; 240 ratings are not 240 independent cases. No population representativeness or adequate confirmatory power asserted. Exact strata quotas, evaluator count, allocation schedule and external comparator remain pending feasibility and subsequent decisions. No testing authorized; CAP-03 hold active.
