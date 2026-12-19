@@ -49,3 +49,7 @@ All findings open. No manuscript edits, external submission or private disclosur
 
 ## ERR-05/06 controlling update — 2026-12-19
 New returned evidence and precise locators are recorded in [ERR-001](MAIEI-ERR-001.md#err-0506-new-evidence--2026-12-19). Earlier unsupported retrieval assertions remain withdrawn; new results support only the propositions specified there. Substack retrieval failed, W3C update date unverified, no new reference coverage count or eligibility determination. Findings remain open.
+
+
+## ERR-013 source authentication qualification — 2026-12-19
+See [actual source authentication record](MAIEI-ERR-001.md#err-013-actual-source-authentication--2026-12-19). Five official documents returned inspectable text in this pass; Substack returned an access error. Earlier unsupported historical retrieval claims remain withdrawn. Bounded MAIEI policy and NIST/W3C alignment supported; eligibility, terms, full claim inventory and independent coverage unresolved. No closure or baseline change.
