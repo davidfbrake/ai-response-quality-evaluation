@@ -95,3 +95,5 @@ Collect original research prompts, author decisions, drafts and case records; co
 ## Originality and prior art
 
 [MAIEI-OPA-001](MAIEI-OPA-001.md): preliminary comparison with HELM, CheckList and NIST AI RMF; novelty and naming clearance remain open.
+
+[MAIEI-OPA-002 — Expanded literature and naming review](MAIEI-OPA-002.md): three naming overlaps and three literature candidates; author naming decision pending.
