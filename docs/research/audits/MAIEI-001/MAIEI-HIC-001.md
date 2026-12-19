@@ -1,5 +1,7 @@
 # MAIEI-HIC-001 — Human intellectual contribution assessment
 
+> **CAP-03 correction — 2026-12-19:** Withdraw H01–H07 exact timestamps and claimed historical retrieval as authenticated evidence. H01–H05 origin assignments are unverified hypotheses, not findings of AI authorship. H06–H07 require original records. H08 governance authorization remains supported by current conversation and RIP record. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text below is retained for traceability and superseded where inconsistent with this notice.
+
 Initiated 2026-12-19 under RIP-001 v1.0. Status: OPEN, preliminary. Internal AI-assisted assessment, not independent review.
 
 ## Evidence limitations
