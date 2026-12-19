@@ -1,5 +1,7 @@
 # MAIEI-HIC-004 — Intellectual contribution traceability matrix
 
+> **CAP-03 correction — 2026-12-19:** Suspend reliance on historical H/P/D mappings affected by CAP-03. All ten component mappings remain hypotheses or report-level associations; no individual design origin established. Current author decisions and documented framework structure remain usable within their scope. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text below is retained for traceability and superseded where inconsistent with this notice.
+
 Initiated 2026-12-19 under RIP-001 v1.0. Status OPEN — preliminary synthesis. Baseline CAFÉ/BREW v0.1. Internal AI-assisted assessment, not independent validation.
 
 ## Evidence basis
