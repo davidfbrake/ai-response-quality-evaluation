@@ -26,3 +26,7 @@ Ten workstreams have dated prominent correction notices; original text retained.
 - [MAIEI-OPA-003](MAIEI-OPA-003.md)
 
 CAP-03 remains open: original transcripts, PRE records, remaining external sources, dependent claim review and author approval outstanding. No manuscript change, no external submission. Prior author decisions preserved. Do not infer that source retrieval today authenticates earlier tool use.
+
+## CAP-03A follow-up
+
+[Primary evidence recovery](MAIEI-CAP-03A.md) locates stored PRE and editorial artifacts. Earlier fresh external retrieval claims remain subject to authentication; this follow-up does not verify them. Historical attribution hold remains in force.
