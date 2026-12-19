@@ -54,3 +54,16 @@ Author authorized committing this proposed positioning. This does not constitute
 ### Evidence qualification under RIP-001
 
 The earlier assertions of direct retrieval of three external abstracts are not supported by inspectable web results in the available execution record. PA-01–03 remain candidate references pending authentication; comparative claims are provisional. This qualification supersedes any assertion of verified external retrieval above. The three internal repository documents were directly retrieved. CAP-03 and CAP-06 remain open.
+
+
+## Formal author decision — 2026-12-19
+
+David F. Brake explicitly stated: “I formally approve 06-AD-001, 06-AD-002, 06-AD-003, 06-AD-004, 06-AD-005. Record these decisions in GitHub under RIP-001, preserving all limitations.”
+
+- 06-AD-001: Approved bounded comparative assessment subject to the preceding evidence qualification. PA-01–03 remain candidate references; author approval does not authenticate external retrieval.
+- 06-AD-002: Approved integration-based research positioning as a proposed contribution, not established novelty.
+- 06-AD-003: Approved comparative design for further protocol development only, not experimental execution.
+- 06-AD-004: Approved preservation of outstanding full-text, broader literature, originality and empirical limitations.
+- 06-AD-005: Authorized progression to CAP-07 naming and methodological identity review.
+
+CAP-06 remains open; CAP-03 integrity hold remains active. No baseline, rubric, scoring, branding or licensing change, external submission or contact authorized. No originality, validation or endorsement established.
