@@ -141,3 +141,7 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 
 ## ERR-11/12 controlling qualification — 2026-12-19
 See [ERR-001 bounded implementation](MAIEI-ERR-001.md#err-1112-bounded-implementation--2026-12-19). Prior ERR-05–10 external/PDF retrieval assertions are report-level only pending inspectable underlying outputs; no authenticated retrieval claim may be inferred from them. Bounded PRE comparison supports recorded totals, not independent original-draft authentication or full editorial fulfillment. All groups open, hold active.
+
+
+## ERR-013 formal author approval — 2026-12-19
+David F. Brake explicitly approved all twelve remediation decisions 013-AD-01 through 013-AD-12 under RIP-001. See [ERR-013](MAIEI-ERR-013.md) for the approved individual remediation pathways. Preserve all evidentiary limitations, including report-level qualifications and withdrawn assertions. All twelve findings remain open pending verification; independent coverage review and explicit author adjudication remain required. CAP-03 integrity hold remains active; zero of five publication gates passed. This approval does not authorize baseline changes, external submission, rights transfer or finding closure.
