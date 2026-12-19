@@ -1,0 +1,51 @@
+# MAIEI-CAP-001 — Corrective action and publication readiness register
+
+Initiated 2026-12-19 | RIP-001 v1.0 | Author David F. Brake | Internal AI-assisted audit | All actions open
+
+Author authorization: “Initiate MAIEI-CAP-001. Consolidate all audit findings, approved author decisions, outstanding deficiencies and corrective actions into a publication readiness register. Establish priorities, evidence requirements and closure criteria, and commit the register to GitHub under RIP-001.”
+
+Baseline: Human Judgment in AI Evaluation v0.2, unchanged. Target v0.3, not authorized for release. Source inventory: parent README and HIC-001–004, AIP-001, ERV-001, CEI-001, OPA-001–003 retrieved from main on 2026-12-19. Repository retrieval verifies recorded content only. Finding ranges below are inclusive. Consolidation is not closure.
+
+## Corrective actions
+
+P1 critical; P2 high; P3 standard. Internal priority assignments, not publisher requirements. David F. Brake is decision authority; AI assists evidence collection and drafting, not independent verification. All actions open.
+
+| ID | Priority | Source findings/requirements | Issue | Action | Closure evidence |
+|---|---|---|---|---|---|
+| CAP-01 | P1 | F01; AIP-F01–05; R01–04 | AI assistance provenance | Retrieve prompts, drafts, tool metadata and author revisions; disclose unknown extent without invented percentages | Author-approved task/material inventory and disclosure, checked against available originals |
+| CAP-02 | P1 | F02; HIC-F01–05; HIC2-F01–05; HIC3-F01–05; HIC4-F01–05; R05–07,R10 | Human intellectual contribution | Trace lifecycle of reasoning, design, revisions and judgment; distinguish report attribution from original evidence | Evidence-linked attribution matrix; unsupported claims withdrawn or qualified; author review; eligibility separately determined |
+| CAP-03 | P1 | AIP-F06; CEI-F05; OPA-F05; ERV-F01 | Audit evidence integrity | Quarantine unsupported historical timestamps, quotations, source retrieval assertions and dependent mappings; preserve prior commits; authenticate or withdraw | Dated correction in affected registers with source evidence or explicit withdrawal; dependent claims rechecked |
+| CAP-04 | P1 | ERV-F02–05; F04; R12–15 | External requirements and eligibility | Retrieve official policies with inspectable text and dates; distinguish internal checks from actual requirements; seek editorial clarification of prior release, format, licensing and route | Verified requirement matrix; documented publisher response or explicit unresolved status; no formal submission until material eligibility resolved |
+| CAP-05 | P1 | F03; CEI-F01,F03,F06; R09 | Claim and citation integrity | Verify each material claim, PRE originals, EEOC email, article reservation detail; reconcile seven final differences vs H2 intra-author revision | Pinned claim-source matrix; originals or explicit qualifications/removals; arithmetic and references checked |
+| CAP-06 | P2 | CEI-F02; OPA-F01,F02,F04; OPA2-F02,F03,F04,F05; OPA3-F02,F03,F05; R08 | Prior art and methodological differentiation | Authenticate candidate literature; full-text comparisons with Dagstuhl, HELM, CheckList and calibration/accessibility research; apply approved positioning | Comparative matrix and author-approved citations; established concepts separated from candidate contribution; no unsupported novelty |
+| CAP-07 | P2 | OPA-F03; OPA2-F01,F04; OPA3-F01,F04 | Naming and branding | Verify CAFÉ and CAFÉ BREW variants in scholarly sources; investigate trademark risk separately; retain provisional name | Search log with scope and limitations; explicit author naming decision; no uniqueness claim from absence of results |
+| CAP-08 | P2 | F05; CEI-F04 | Accessibility and fidelity | Check PDF tags, reading order, live assistive technology, Markdown fidelity and links | Document actual tests and defects, corrections and retests; disclose remaining limitations; no blanket accessibility certification |
+| CAP-09 | P2 | R11,R13 | Translation and rights | Establish translation applicability and verify third-party rights and licensing compatibility | Author-reviewed applicability and rights inventory; publisher terms confirmed where necessary |
+| CAP-10 | P3 | CEI-F07; OPA2-F05 | Audit case study and release governance | Prepare separate case study only after evidence correction; track v0.3 changes and approved decisions; preserve baseline | Author approval, version diff, verification report, public limitations and release decision; no independent validation claim |
+
+## Author decisions and constraints
+
+- RIP-AD-001: adopted RIP-001 v1.0; preserve baseline, authenticity, transparent deficiencies, independence and evidence-based closure.
+- HIC2-AD-001: approved foundational human evaluative reasoning classification; original transcript remains unverified.
+- Human Intellectual Engagement Principle: adopted; distinguish intellectual substance from amount of prose and initial suggestion.
+- OPA-AD-001: approved candidate v0.3 positioning; integration of established concerns, not claim of inventing them.
+- OPA2-P01: provisional CAFÉ BREW emphasis, not permanent naming approval.
+- OPA3-AD-001: adopted Methodological Integration Principle.
+- WP-044 and qualified v0.2 release: recorded in published paper; underlying original decision records still require retrieval. Preserve both assessments and limitations.
+- Current introductory inquiry is draft only; no external correspondence authorized by this initiation.
+
+## Integrity hold
+
+Earlier registers contain historical timestamps, attribution and source-verification assertions whose underlying evidence is not established by this consolidation. In particular, HIC-001–004 historical entries and dependent claims, ERV direct-retrieval claims, CEI external retrieval claims and OPA literature/naming search assertions must be treated as unverified pending inspectable source evidence. Do not rely on them as authenticated evidence. Preserve original commits and add dated corrections; distinguish actual report evidence and current author decisions from historical transcript claims. CAP-03 is first priority. This qualification supersedes any implication of verification from repository presence. No claim of misconduct by the author.
+
+## Readiness gates
+
+G1 integrity correction and verified external requirements (CAP-03,04); G2 human/AI provenance and claim verification (CAP-01,02,05,09); G3 prior art and naming (CAP-06,07); G4 accessibility and manuscript revision (CAP-08,10); G5 author release decision and editorial eligibility. All gates open. Initial editorial inquiry may be separately authorized with accurate provisional disclosure; formal submission not ready. No empirical validation or peer review implied.
+
+## Closure workflow
+
+For each action record evidence locator/version, actual correction, verification method/result/date, residual limitations, reviewer identity and author decision. Use open, in progress, awaiting evidence, verified closed, or explicitly deferred with rationale; deferral is not closure. No fabricated evidence, no retroactive timestamps, no closure solely on author approval. Reopen if new evidence contradicts closure. No due dates imposed without author agreement.
+
+## Version history
+
+v0.1 — initial consolidated register; ten action groups, all open. No manuscript changes or external submission.
