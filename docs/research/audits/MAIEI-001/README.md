@@ -107,3 +107,8 @@ Collect original research prompts, author decisions, drafts and case records; co
 ## CAP-03 progress — 2026-12-19
 
 [Correction register](MAIEI-CAP-03.md): ten workstream correction notices issued; fresh MAIEI policy and Dagstuhl abstract retrieval confirmed; historical context summaries partially corroborate scores, not exact original dialogue. CAP-03 in progress, not closed. Earlier unsupported verification assertions superseded. Author review and further evidence outstanding.
+
+
+## Controlling evidence qualification — ERR-001 (2026-12-19)
+
+[ERR-001 Evidence Remediation Register](MAIEI-ERR-001.md) supersedes reliance on unsupported historical and external verification assertions, including fresh-retrieval claims in CAP-03 and its follow-ups and subsequent assessments. Preserve original records; candidate propositions are not authenticated by repository presence or author approval. All remediation groups open; CAP-03 integrity hold active. No baseline changes or external release authorized.
