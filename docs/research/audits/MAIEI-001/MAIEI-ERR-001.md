@@ -29,3 +29,7 @@ CAP-03 443093d6d06519ad30fd25c6a79ba9164bcd7f09; CAP-03A 948b7a2c0391d7969ab9b7c
 
 ## Closure requirements
 For each item record precise assertion and locator, original version, evidence class, correction, actual evidence output or explicit withdrawal, dependent-claim review, verification method/result/date/reviewer and residual limitations. No citation identifier without returned evidence. A new retrieval cannot authenticate an earlier retrieval event. Independent coverage review and explicit author adjudication required before CAP-03 hold release. All 12 groups open; no baseline or scoring change, external contact or publication authorization.
+
+## ERR-01–04 implementation — 2026-12-19
+
+Individual historical assertions inspected in HIC-001–004 and AIP-001; controlling notices added to those five records and CAP-03/03A. Original text retained. Directly inspected TC-001 blob 6efa94769ad25e0c170080d211b7f8b6576dfd58, TC-002 fa9c6a507a4d6bbda4e223bbdf4b662974f16fd8 and white paper Markdown ad17fd8b79a1a0e770faf4516d2c0e04d477918f. These support report-level human scoring, accessibility reasoning, attributed consistency principle, reported model labels, broad AI assistance and guided PRE review; not original dialogue, exact historical times or causal criterion lineage. No original transcript recovery attempted in this pass; withdrawal reflects absence of inspectable evidence, not proof records cannot be recovered. ERR-01–04 remain open pending recovery/coverage review and author adjudication. CAP-03 hold active.
