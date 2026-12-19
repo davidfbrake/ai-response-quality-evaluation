@@ -30,3 +30,16 @@ WP-011: bounded NIST alignment supported; full subsection review pending. WP-012
 05-F01: Fresh external retrieval supports refs 8–9 within bounded scope. 05-F02: Newly identified pinned README evidence supports reservation condition; correct earlier implication that no repository evidence exists. Add precise ref 1 cross-reference in future revision. 05-F03: Original EEOC email and historical dialogue outstanding. 05-F04: PRE arithmetic consistent with CAP-03B; no fresh private artifact verification. 05-F05: Restore direct pinned reference hyperlinks in future accessible manuscript; PDF fidelity and live AT pending. 05-F06: Literature, complete codebook alignment and statistical review pending. 05-F07: Earlier unsupported retrieval claims remain qualified; current verification does not retroactively authenticate them.
 
 No baseline edit, private disclosure, external contact or formal finding closure. Author review required. CAP-05 open.
+
+## Formal author decision — 2026-12-19
+
+David F. Brake explicitly approved 05-AD-001 through 05-AD-005, preserving all limitations.
+
+- 05-AD-001: Approved bounded external-source assessment, subject to authentication of retrieval evidence. Approval does not authenticate retrieval.
+- 05-AD-002: Approved pinned README reservation-condition corroboration and prospective citation correction.
+- 05-AD-003: Approved bounded mathematical reconciliation; calibration and detailed codebook review remain pending.
+- 05-AD-004: Approved preservation of outstanding evidence deficiencies.
+- 05-AD-005: Authorized progression to CAP-06 prior art and methodological differentiation.
+
+### Evidentiary correction
+The preceding CAP-05 assertions of fresh W3C/NIST retrieval, W3C update date, and attempted Substack retrieval lack inspectable web tool results in the available execution record. Treat these assertions as unverified, not authenticated. The supported current retrieval count is 12 pinned repository references, not 14; portions were truncated. WP-011 and WP-043 remain pending external authentication. This qualification supersedes inconsistent retrieval claims above and preserves the original record. The pinned README reservation statement was directly retrieved. CAP-05 and CAP-03 remain open. No baseline edit, private disclosure, licensing change or external contact authorized.
