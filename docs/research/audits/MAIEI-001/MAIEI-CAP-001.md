@@ -122,3 +122,8 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 ## CAP-09 author decision update — 2026-12-19
 
 [09-AD-001 through 09-AD-005 approved](MAIEI-CAP-09.md#formal-author-decisions--2026-12-19). Bounded repository inspection accepted; external source retrieval remains unauthenticated and earlier assertions are superseded by the evidence qualification. Existing rights and licenses preserved; asset-level inventory planning authorized; publisher terms and qualified legal review required before rights transfer or commercial trademark adoption. CAP-10 progression authorized. CAP-09 remains open and CAP-03 integrity hold active. No baseline, branding or licensing changes, filing, external contact or submission authorized.
+
+
+## CAP-10 consolidation — 2026-12-19
+
+[Publication and release governance assessment](MAIEI-CAP-10.md) consolidates bounded repository evidence. All ten action groups and five release gates remain open. Earlier unsupported external retrieval and PDF verification assertions remain qualified, including CAP-03 follow-ups; repository presence does not authenticate them. CAP-03 remediation first. Track A v0.3 and Track B exploratory audit case study are prospective plans only; author review pending. No baseline modification or external publication authorized.
