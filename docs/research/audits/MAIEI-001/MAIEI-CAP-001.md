@@ -49,3 +49,7 @@ For each action record evidence locator/version, actual correction, verification
 ## Version history
 
 v0.1 — initial consolidated register; ten action groups, all open. No manuscript changes or external submission.
+
+## CAP-03 progress — 2026-12-19
+
+[Correction register](MAIEI-CAP-03.md): ten workstream correction notices issued; fresh MAIEI policy and Dagstuhl abstract retrieval confirmed; historical context summaries partially corroborate scores, not exact original dialogue. CAP-03 in progress, not closed. Earlier unsupported verification assertions superseded. Author review and further evidence outstanding.
