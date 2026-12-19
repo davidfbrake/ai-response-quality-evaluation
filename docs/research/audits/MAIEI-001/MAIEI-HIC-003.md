@@ -1,5 +1,7 @@
 # MAIEI-HIC-003 — Substantive intellectual development assessment
 
+> **CAP-03 correction — 2026-12-19:** Withdraw D01 quoted wording and D01–D06 claimed historical retrieval as authenticated evidence; retain report-supported reconciliation and published release descriptions as report-level only. D07–D08 current author statements remain supported. Withdraw D09–D12 exact timestamps and claimed direct file retrieval. New context retrieval returns summaries of PRE records supporting final 24/36, H1 N/A to 2, escalate/revise, not original timestamps or complete E3/A3 rationale. Published white paper supports reported rating differences, not independent validation. See [CAP-03 correction register](MAIEI-CAP-03.md). Original text below is retained for traceability and superseded where inconsistent with this notice.
+
 Initiated 2026-12-19 under RIP-001 v1.0. Open; preliminary internal AI-assisted assessment. No independent validation or publication eligibility determination.
 
 ## Method and evidence limits
