@@ -74,3 +74,6 @@ v0.1 — initial consolidated register; ten action groups, all open. No manuscri
 ## CAP-01 author decision update — 2026-12-19
 
 [01-AD-001 through 01-AD-005 approved](MAIEI-CAP-01.md#formal-author-decision--2026-12-19). Both prospective disclosures approved within stated limits; prospective provenance documentation adopted. CAP-01 remains open/partial and CAP-03 integrity hold remains active. No baseline change or external contact authorized.
+
+
+[CAP-02 human intellectual contribution](MAIEI-CAP-02.md): consolidated HIC registers and two-track matrix; author decisions pending, attribution limitations and CAP-03 hold preserved.
