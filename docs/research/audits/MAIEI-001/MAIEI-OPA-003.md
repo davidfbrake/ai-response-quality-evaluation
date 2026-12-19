@@ -18,3 +18,7 @@ OPA3-F04: Compound name remains provisional; limited search only.
 OPA3-F05: Full-text comparative review and author approval pending.
 
 Preserve v0.2 and OPA-AD-001. AI-assisted source selection and comparison. No independent validation, manuscript revision, external submission or permanent renaming.
+
+## Author decision OPA3-AD-001 — 2026-12-19
+
+Author approved the [Methodological Integration Principle](../../integrity/Methodological_Integration_Principle.md). This does not close originality findings or modify v0.2.
