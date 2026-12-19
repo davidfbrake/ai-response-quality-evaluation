@@ -103,3 +103,7 @@ Collect original research prompts, author decisions, drafts and case records; co
 ## Corrective action and readiness
 
 [MAIEI-CAP-001](MAIEI-CAP-001.md) consolidates all workstreams into ten open corrective actions. CAP-03 integrity hold: historical attribution/timestamps and external source retrieval claims require authentication or explicit withdrawal before reliance; see register for scope. Formal submission not ready; baseline unchanged.
+
+## CAP-03 progress — 2026-12-19
+
+[Correction register](MAIEI-CAP-03.md): ten workstream correction notices issued; fresh MAIEI policy and Dagstuhl abstract retrieval confirmed; historical context summaries partially corroborate scores, not exact original dialogue. CAP-03 in progress, not closed. Earlier unsupported verification assertions superseded. Author review and further evidence outstanding.
