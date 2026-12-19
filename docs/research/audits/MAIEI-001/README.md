@@ -99,3 +99,7 @@ Collect original research prompts, author decisions, drafts and case records; co
 [MAIEI-OPA-002 — Expanded literature and naming review](MAIEI-OPA-002.md): three naming overlaps and three literature candidates; author naming decision pending.
 
 [MAIEI-OPA-003 — Comparative methodology and compound-name assessment](MAIEI-OPA-003.md): official Dagstuhl collision confirmed; candidate operational differentiation and compound name remain provisional.
+
+## Corrective action and readiness
+
+[MAIEI-CAP-001](MAIEI-CAP-001.md) consolidates all workstreams into ten open corrective actions. CAP-03 integrity hold: historical attribution/timestamps and external source retrieval claims require authentication or explicit withdrawal before reliance; see register for scope. Formal submission not ready; baseline unchanged.
