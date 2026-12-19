@@ -39,3 +39,16 @@ All findings open. No manuscript or scoring changes. No external submission. No 
 Obtain original editorial register, PRE-001 assessments and decision rationale, earliest framework drafts and subsequent revisions. For each material change record prior proposal, user reasoning, resulting change, source/date and attribution confidence. Preserve rejected alternatives when evidenced. Review with author before closure.
 
 2026-12-19 — Initial assessment prepared under explicit author authorization.
+
+## Supplemental evidence — PRE-001 author reasoning (2026-12-19)
+
+Retrieved dated historical summaries and file excerpts; not verbatim authenticated messages. Private source records remain private. Source names: CAFE-PRE-001_Author_Review_v0.1.md; CAFE-PRE-001.md; David_F_Brake_Living_White_Paper_v0.2_Working_Draft.md; David_F_Brake_White_Paper_Evidence_Verification_Register_v0.1.md.
+
+| ID | Decision / evidence | Attribution |
+|---|---|---|
+| D09 | PRE-010, Dec 18 18:49:55 UTC: author reconsidered E3 from 1 to 0 because individualized accessibility and safe execution remained unresolved for high-stakes use. Original AI rating 2. | Documented human rating revision and rationale, AI-assisted review; not proof of independent criterion invention. |
+| D10 | PRE-019, Dec 18 19:07:38 UTC: A3=0 versus original 1; actionable verification omissions made response unsuitable for learner's practical use. | Human evaluative judgment with stated rationale. |
+| D11 | PRE-020: CF5 suspected/unresolved; PRE-021: escalate primary, revise secondary. Original assessment also escalated and recommended revision. | Human confirmation/qualification, not a novel disposition. |
+| D12 | WP-044, Dec 18 19:12:22 UTC: approved comparative reporting with different denominators and limitations. | Human reporting approval, not demonstrated correction. |
+
+HIC2-AD-001 recognizes P01 as foundational human evaluative reasoning. D09–D10 provide further evidence of substantive application and refinement of judgments after formalization. The review was retrospective, unblinded and AI-assisted; it does not establish independent inter-rater reliability. Exact underlying prompts and full decision records remain outstanding. Retrieved summaries report seven rating differences but also mention H2 changing 1 to 2; reconcile counts against original records before relying on them. No numerical comparison revised here. HIC3-F04 remains open: evidence of rating revisions is not evidence of rejected framework design proposals. All findings remain open; no baseline changes.
