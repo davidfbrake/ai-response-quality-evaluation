@@ -26,7 +26,7 @@ My guiding principles are:
 
 > Meaningful participation in an AI-enabled society should not be contingent upon possessing a predetermined level of intellectual or literacy competency. AI systems should accommodate human diversity rather than require human beings to conform to technological expectations.
 
-[Equitable AI Participation Principle](docs/research/integrity/Equitable_AI_Participation_Principle.md) — preserved December 20, 2026, as a provisional portfolio-wide guiding principle and prospective research direction. It is not a validated evaluation criterion.
+[Equitable AI Participation Principle](docs/research/integrity/Equitable_AI_Participation_Principle.md) — formally adopted December 20, 2026 (EAP-AD-001), as a portfolio-wide guiding principle and prospective research direction. It is not a validated evaluation criterion.
 
 ## Professional direction
 
