@@ -11,6 +11,7 @@ This section preserves independent research proposals and invitations for explor
 The proposal invites the University of Delaware Center for Disabilities Studies to explore collaboration with the First State AI Institute and potential community partners on cognitive accessibility, supported decision-making, and human agency.
 
 - [Original three-page Word proposal (maroon-and-gold edition)](university-of-delaware/David_F_Brake_Equitable_AI_Participation_Research_Proposal_v0.1.docx)
+- [Tagged PDF proposal (maroon-and-gold edition)](university-of-delaware/David_F_Brake_Equitable_AI_Participation_Research_Proposal_v0.1.pdf) — structural and reading-order checks completed; live screen-reader testing and independent PDF/UA validation pending.
 - [Full-text Markdown alternative](university-of-delaware/David_F_Brake_Equitable_AI_Participation_Research_Proposal_v0.1.md)
 - [Equitable AI Participation Principle (EAP-AD-001)](../integrity/Equitable_AI_Participation_Principle.md)
 
