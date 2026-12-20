@@ -22,6 +22,12 @@ My guiding principles are:
 - **Accountability:** Document limitations, uncertainty and the respective contributions of humans and AI.
 - **Privacy and safety:** Respect confidentiality and consider risks alongside benefits.
 
+### Equitable AI participation
+
+> Meaningful participation in an AI-enabled society should not be contingent upon possessing a predetermined level of intellectual or literacy competency. AI systems should accommodate human diversity rather than require human beings to conform to technological expectations.
+
+[Equitable AI Participation Principle](docs/research/integrity/Equitable_AI_Participation_Principle.md) — preserved December 20, 2026, as a provisional portfolio-wide guiding principle and prospective research direction. It is not a validated evaluation criterion.
+
 ## Professional direction
 
 My background in human services, digital literacy, disability advocacy and technology evaluation informs my interest in AI quality assurance and responsible innovation. I want to help evaluate systems not merely according to what they produce, but according to what they enable people to accomplish.
