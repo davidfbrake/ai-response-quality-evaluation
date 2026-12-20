@@ -83,6 +83,8 @@ My approach to human-centered AI extends beyond response accuracy and productivi
 
 [Equitable AI Participation Principle](docs/research/integrity/Equitable_AI_Participation_Principle.md) — formally adopted December 20, 2026 (EAP-AD-001), as a portfolio-wide guiding principle for cognitively accessible, inclusive human–AI collaboration.
 
+[Proposed research partnerships](docs/research/proposed-partnerships/README.md) — exploratory collaboration proposals; no institutional commitments or research approvals are implied.
+
 ## Research Background & External Recognition
 
 ### Delaware Division of Libraries — Adult Literacy Research (2023–2024)
