@@ -81,7 +81,7 @@ My approach to human-centered AI extends beyond response accuracy and productivi
 
 [Read my professional philosophy: Beyond Productivity](PROFESSIONAL_PHILOSOPHY.md)
 
-[Equitable AI Participation Principle](docs/research/integrity/Equitable_AI_Participation_Principle.md) — provisional guiding principle for cognitively accessible, inclusive human–AI collaboration.
+[Equitable AI Participation Principle](docs/research/integrity/Equitable_AI_Participation_Principle.md) — formally adopted December 20, 2026 (EAP-AD-001), as a portfolio-wide guiding principle for cognitively accessible, inclusive human–AI collaboration.
 
 ## Research Background & External Recognition
 
