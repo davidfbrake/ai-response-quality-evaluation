@@ -2,7 +2,8 @@
 
 **Research lead:** David F. Brake  
 **Date recorded:** December 20, 2026  
-**Status:** Author-authorized preservation of a provisional, portfolio-wide guiding principle; not an empirical finding, a validated evaluation criterion, or a formal amendment to RIP-001.
+**Status:** Formally adopted portfolio-wide guiding principle, effective December 20, 2026; not an empirical finding, a validated evaluation criterion, or a formal amendment to RIP-001.  
+**Author decision:** EAP-AD-001
 
 ## Guiding principle — preserved wording
 
@@ -33,8 +34,13 @@ This preservation does not modify existing CAFÉ scoring, the experimental resea
 
 ## Provenance and stewardship
 
-The principle arose from David F. Brake's December 20, 2026, human-led discussion about equitable access to AI for persons with intellectual disabilities and was articulated with AI drafting assistance. The research lead explicitly requested that the guiding principle be preserved in GitHub. Formal incorporation into research governance or evaluation criteria requires a separate decision.
+The principle arose from David F. Brake's December 20, 2026, human-led discussion about equitable access to AI for persons with intellectual disabilities and was articulated with AI drafting assistance. The research lead explicitly requested that the guiding principle be preserved in GitHub. The subsequent formal adoption is recorded below. Any change to evaluation criteria or RIP-001 requires separate authorization.
 
 Dated version history preserves the record of this formulation and its provenance. The [Intellectual Property Stewardship Principle](Intellectual_Property_Stewardship_Principle.md) applies with its existing limitations; no exclusive rights in an underlying idea or purely AI-generated expression are asserted.
+## Formal adoption — December 20, 2026
+
+**Decision EAP-AD-001:** Following the recommendation to formally adopt this principle portfolio-wide, David F. Brake explicitly stated: “I agree and formally authorize it”.
+
+The principle is formally adopted as a supporting portfolio-wide ethical and design principle, effective December 20, 2026. Its original wording, provenance, research question, and evidentiary limitations remain intact. The original provisional preservation record remains available in Git history. This decision does not amend RIP-001, CAFÉ scoring, CAFÉ BREW, the experimental research protocol, historical publications, or existing audit findings and integrity holds. Empirical validation remains separate from ethical adoption.
 
 [Return to portfolio home](../../../README.md)
