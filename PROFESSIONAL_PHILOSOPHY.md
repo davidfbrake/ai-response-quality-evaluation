@@ -22,6 +22,16 @@ My guiding principles are:
 - **Accountability:** Document limitations, uncertainty and the respective contributions of humans and AI.
 - **Privacy and safety:** Respect confidentiality and consider risks alongside benefits.
 
+### Professional guiding principle: accountability and innovation
+
+> Accountability is not the antithesis of innovation. Apathy is.
+>
+> — David F. Brake, December 22, 2026
+
+Enthusiasm for AI and a commitment to meaningful oversight are compatible. Critical inquiry, accessibility, evidence-based evaluation and proportionate safeguards help make innovation worthy of trust. This is an overarching professional commitment, not an additional CAFÉ scoring criterion or a claim of empirical validation.
+
+The statement was articulated in response to a graphic credited to [AI Governance Lead](https://aigovernancelead.substack.com/) about the compatibility of enthusiasm for AI and regulation.
+
 ### Equitable AI participation
 
 > Meaningful participation in an AI-enabled society should not be contingent upon possessing a predetermined level of intellectual or literacy competency. AI systems should accommodate human diversity rather than require human beings to conform to technological expectations.
