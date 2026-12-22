@@ -11,6 +11,14 @@ CAFÉ examines whether an AI-generated response is appropriate to its human cont
 
 The public repository now documents the six-domain, 18-criterion draft in the saved framework, operational codebook and BREW guide. The [reconciliation record](cafe/reconciliation.md) explains how these replace the earlier four-item overview and preliminary procedure.
 
+## Guiding philosophy
+
+> **Accountability is not the antithesis of innovation. Apathy is.**
+>
+> — David F. Brake
+
+The [professional guiding principle](../../PROFESSIONAL_PHILOSOPHY.md#professional-guiding-principle-accountability-and-innovation) informs the rationale for responsible, human-centered evaluation. It does not change CAFÉ's domains, criteria, scoring rules or validation status.
+
 ## Six domains and 18 criteria
 
 | ID | Domain | Criteria |
