@@ -77,6 +77,10 @@ The [integrated framework for literacy, AI evaluation and human agency](docs/mis
 
 ## Professional Philosophy
 
+> **Accountability is not the antithesis of innovation. Apathy is.**
+>
+> — David F. Brake, [professional guiding principle](PROFESSIONAL_PHILOSOPHY.md#professional-guiding-principle-accountability-and-innovation)
+
 My approach to human-centered AI extends beyond response accuracy and productivity to intellectual accessibility, critical inquiry, creative autonomy and human agency. I consider both the benefits of AI-assisted reasoning and the risks of excessive agreement, misinformation and dependence.
 
 [Read my professional philosophy: Beyond Productivity](PROFESSIONAL_PHILOSOPHY.md)
