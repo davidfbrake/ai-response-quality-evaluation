@@ -59,6 +59,12 @@ A conceptual professional white paper proposing CAFÉ BREW, integrating the CAF�
 
 *Human Judgment in the AI Workflow* is my separate Substack publication, sharing practical research and commentary related to the portfolio.
 
+[Beyond the Search Bar](docs/writing/beyond-the-search-bar.md) · December 24, 2026
+
+An exploration of whether responsible human–AI collaboration can strengthen independent intellectual judgment, with attention to productive intellectual friction, accessibility and potential intellectual dependency. The central research question remains an open hypothesis.
+
+[Read or listen on Substack (14:27)](https://geekde.substack.com/p/beyond-the-search-bar)
+
 [A Polished Answer Still Needs Checking](docs/writing/a-polished-answer-still-needs-checking.md) · December 16, 2026
 
 A fictional workshop offers loaner laptops, but participants must reserve one during registration. I show how checking that condition changes the answer to a participant’s question about attending without a laptop.
