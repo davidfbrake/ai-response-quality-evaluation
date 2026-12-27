@@ -1,6 +1,6 @@
 # Independent Reviewer Recruitment Plan — v0.1
 
-**Status:** Planned; recruitment and independent scoring have not begun.  
+**Status:** Reviewer packet and invitation drafted; recruitment and independent scoring have not begun.  
 **Scope:** Case Study 001 (bank phishing email and low-vision accessibility), using the original six-criterion portfolio rubric. This is distinct from CAFÉ research and is not a validation study.
 
 ## Recruitment
@@ -17,6 +17,6 @@
 3. Preserve each submitted assessment unchanged. Compare criterion scores and reasoning only after independent submission; document exact agreement and differences, including unresolved disagreements. Do not deduct or alter historical scores retrospectively to force consensus.
 4. Prepare a separate, versioned comparison record; disclose sample size, reviewer expertise, potential bias, and limitations. One or two independent reviews are preliminary inter-rater comparisons, not evidence of model-wide reliability, a validated benchmark, or institutional peer review.
 
-**Next action:** Prepare the score-free reviewer packet and invitation, then obtain David F. Brake's approval before outreach. No invitations have been sent and no reviewer is confirmed.
+**Next action:** Obtain David F. Brake's approval of the privately held, editable score-free reviewer packet (TC-001 v0.1) and draft invitation before any outreach. The packet uses the archived v1.0 rubric, preserves the original prompt and response, and excludes previous scores and conclusions. No invitations have been sent and no reviewer is confirmed.
 
 [Return to portfolio](../../README.md) · [Current separate portfolio rubric (v1.1)](../../evaluation-rubric.md)
