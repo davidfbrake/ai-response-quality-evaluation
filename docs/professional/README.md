@@ -12,6 +12,12 @@ Wilmington, Delaware · Seeking remote opportunities
 
 Human services professional, disability advocate and technology evaluator applying qualitative assessment, regulatory literacy and human oversight to AI response quality and workflow reliability. Seeking remote opportunities in AI evaluation, LLM quality assurance and responsible AI.
 
+## Interview preparation and portfolio discussion
+
+[Download the standalone interview preparation guide (PDF)](David_F_Brake_Interview_Preparation_Guide_v1.0.pdf) · [Text version](interview-preparation.md)
+
+Public reading edition, v1.0 (December 26, 2026): approved professional journey, suggested introduction, evidence-linked examples, evaluation methodology, and questions for hiring teams. The guide distinguishes completed portfolio evaluations from proposed CAFÉ research, discloses AI assistance, and does not claim independent external validation. The PDF includes tagged headings and paragraphs, logical reading order, document language, and seven labeled links; the Markdown version provides alternative access. Programmatic and visual checks were completed; full assistive-technology testing and PDF/UA conformance have not been established.
+
 ## Core competencies
 
 - AI response evaluation and rubric design

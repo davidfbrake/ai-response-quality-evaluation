@@ -19,6 +19,7 @@ I am pursuing remote opportunities in AI evaluation, quality assurance, accessib
 **Recommended starting points:**
 
 - [Professional overview](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/README.md)
+- [Interview preparation & portfolio discussion guide (PDF)](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/David_F_Brake_Interview_Preparation_Guide_v1.0.pdf) · [Text version](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/interview-preparation.md)
 - [Case Study 001 — AI response quality and low-vision accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-001-bank-phishing-low-vision.md)
 - [Case Study 002 — AI-assisted hiring and disability accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-002-ai-hiring-accessibility.md)
 - [Evaluation rubric and scoring methodology](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/evaluation-rubric.md)
