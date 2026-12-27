@@ -130,6 +130,8 @@ The evaluation process also documents identified weaknesses, supporting evidence
 
 [View the Complete Evaluation Rubric](evaluation-rubric.md)
 
+[Independent reviewer recruitment plan (v0.1)](docs/research/reviewer-recruitment-plan.md) — proposed score-free external reassessment of Case Study 001; no reviewer recruited and independent scoring is pending.
+
 ## Completed Evaluations
 
 ### Case Study 001: Bank Phishing Email — Low-Vision Adult Learner
