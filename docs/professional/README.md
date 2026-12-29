@@ -1,5 +1,7 @@
 # David F. Brake — Professional one-sheet
 
+[Professional website](https://davidbrake.me/) · [Download current résumé (PDF)](https://davidbrake.me/assets/David_F_Brake_AI_Quality_Resume.pdf)
+
 [Download the tagged professional introduction (PDF)](David_F_Brake_Professional_One_Sheet.pdf)
 
 **Human-Centered AI Evaluation | LLM Quality Assurance | Responsible AI**
@@ -12,11 +14,13 @@ Wilmington, Delaware · Seeking remote opportunities
 
 Human services professional, disability advocate and technology evaluator applying qualitative assessment, regulatory literacy and human oversight to AI response quality and workflow reliability. Seeking remote opportunities in AI evaluation, LLM quality assurance and responsible AI.
 
-## Interview preparation and portfolio discussion
+## Selected professional work
 
-[Download the standalone interview preparation guide (PDF)](David_F_Brake_Interview_Preparation_Guide_v1.0.pdf) · [Text version](interview-preparation.md)
-
-Public reading edition, v1.0 (December 26, 2026): approved professional journey, suggested introduction, evidence-linked examples, evaluation methodology, and questions for hiring teams. The guide distinguishes completed portfolio evaluations from proposed CAFÉ research, discloses AI assistance, and does not claim independent external validation. The PDF includes tagged headings and paragraphs, logical reading order, document language, and seven labeled links; the Markdown version provides alternative access. Programmatic and visual checks were completed; full assistive-technology testing and PDF/UA conformance have not been established.
+- [AI Evaluation Portfolio](../../README.md): includes [two completed scored evaluations](../../README.md#completed-evaluations), quality incidents, workflows and developing research.
+- [AI-assisted development and accessibility case study](https://davidbrake.me/development.html): human-directed defect identification, AI-assisted implementation and documented targeted regression checks.
+- [AI Quality Incident Register](../quality-incidents/README.md): QI-001 records human-directed correction of unsupported demographic inference.
+- [Human–AI workflow engineering](../workflows/README.md): privacy-first employment-rights workflow design and exploratory browser-integrated publishing evaluation.
+- [CAFÉ BREW](../research/cafe.md): proposed integrated methodology comprising the CAFÉ framework and BREW procedure; research and validation in development.
 
 ## Core competencies
 
@@ -38,16 +42,15 @@ Demonstrated experience directing AI-assisted white paper development, methodolo
 - Google AI Essentials
 - Partners in Policymaking — Delaware
 
-## Selected professional work
-
-- [AI Evaluation Portfolio](../../README.md): includes [two completed scored evaluations](../../README.md#completed-evaluations), quality incidents, workflows and developing research.
-- [AI Quality Incident Register](../quality-incidents/README.md): QI-001 records human-directed correction of unsupported demographic inference.
-- [Human–AI workflow engineering](../workflows/README.md): privacy-first employment-rights workflow design and exploratory browser-integrated publishing evaluation.
-- [CAFÉ BREW](../research/cafe.md): proposed integrated methodology comprising the CAFÉ framework and BREW procedure; research and validation in development.
-
 ## Research and public writing
 
 Recognized contributor to Delaware Division of Libraries' adult literacy pilot research (2025 final report). Publishes practical analysis of human judgment and AI quality in the separate Substack publication *Human Judgment in the AI Workflow*.
+
+## Interview preparation and portfolio discussion
+
+[Download the standalone interview preparation guide (PDF)](David_F_Brake_Interview_Preparation_Guide_v1.0.pdf) · [Text version](interview-preparation.md)
+
+Public reading edition, v1.0 (December 26, 2026): approved professional journey, suggested introduction, evidence-linked examples, evaluation methodology, and questions for hiring teams. The guide distinguishes completed portfolio evaluations from proposed CAFÉ research, discloses AI assistance, and does not claim independent external validation. The PDF includes tagged headings and paragraphs, logical reading order, document language, and seven labeled links; the Markdown version provides alternative access. Programmatic and visual checks were completed; full assistive-technology testing and PDF/UA conformance have not been established.
 
 ## Connect
 
