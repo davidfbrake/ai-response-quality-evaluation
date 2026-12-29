@@ -14,16 +14,21 @@
 
 ## For Hiring Teams
 
+**[DavidBrake.me — Professional website](https://davidbrake.me/) · [Download résumé (PDF)](https://davidbrake.me/assets/David_F_Brake_AI_Quality_Resume.pdf)**
+
 I am pursuing remote opportunities in AI evaluation, quality assurance, accessibility, and responsible AI.
 
-**Recommended starting points:**
+**Selected work and evidence:**
 
-- [Professional overview](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/README.md)
-- [Interview preparation & portfolio discussion guide (PDF)](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/David_F_Brake_Interview_Preparation_Guide_v1.0.pdf) · [Text version](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/interview-preparation.md)
 - [Case Study 001 — AI response quality and low-vision accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-001-bank-phishing-low-vision.md)
 - [Case Study 002 — AI-assisted hiring and disability accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-002-ai-hiring-accessibility.md)
+- [AI-assisted development and accessibility case study](https://davidbrake.me/development.html) — human-directed defect identification, AI-assisted implementation and documented regression checks.
 - [Evaluation rubric and scoring methodology](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/evaluation-rubric.md)
-- [CAFÉ — Proposed human-centered evaluation framework](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/research/cafe.md)
+- [CAFÉ — Proposed human-centered evaluation framework](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/research/cafe.md) — pre-validation.
+
+[Independent reviewer recruitment plan](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/research/reviewer-recruitment-plan.md) — independent scoring is pending.
+
+Additional resources: [Professional overview](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/README.md) · [Interview preparation and portfolio discussion guide (PDF)](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/David_F_Brake_Interview_Preparation_Guide_v1.0.pdf) · [Guide text version](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/interview-preparation.md)
 
 My portfolio distinguishes completed evaluations from proposed research and documents methodological limitations, human judgment, and AI assistance.
 
@@ -59,6 +64,10 @@ The expanded portfolio distinguishes completed evaluations from naturalistic obs
 **CAFÉ documentation reconciled December 17, 2026:** [Six domains and 18 criteria](docs/research/cafe.md) · [BREW procedure](docs/research/cafe/brew-v0.1.md) · [Full operational rubric](docs/research/cafe/CAFE_Operational_Evaluation_Rubric_v0.1.md) · [Reconciliation record](docs/research/cafe/reconciliation.md). The existing six-criterion portfolio rubric and completed case scores remain separate.
 
 ## Demonstrated Professional Competencies
+
+### Human-Directed AI-Assisted Development
+
+[Website accessibility case study](https://davidbrake.me/development.html) · [Versioned website source](https://github.com/davidfbrake/davidfbrake.github.io). I identified a navigation defect at enlarged text sizes, described expected behavior, reviewed an AI-assisted implementation and connected the resulting correction to the underlying layout principle. The case documents targeted regression checks, not independent software engineering expertise or comprehensive accessibility conformance.
 
 ### AI-Assisted Technical Research and Publication
 
