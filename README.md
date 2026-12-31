@@ -20,8 +20,8 @@ I am pursuing remote opportunities in AI evaluation, quality assurance, accessib
 
 **Selected work and evidence:**
 
-- [Case Study 001 — AI response quality and low-vision accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-001-bank-phishing-low-vision.md)
-- [Case Study 002 — AI-assisted hiring and disability accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-002-ai-hiring-accessibility.md)
+- [Case Study 001 — AI response quality and low-vision accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-001-bank-phishing-low-vision.md) · [Read case study 001 on DavidBrake.me](https://davidbrake.me/case-study-bank-phishing-low-vision.html)
+- [Case Study 002 — AI-assisted hiring and disability accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-002-ai-hiring-accessibility.md) · [Read case study 002 on DavidBrake.me](https://davidbrake.me/case-study-ai-hiring-accessibility.html)
 - [AI-assisted development and accessibility case study](https://davidbrake.me/development.html) — human-directed defect identification, AI-assisted implementation and documented regression checks.
 - [Evaluation rubric and scoring methodology](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/evaluation-rubric.md)
 - [CAFÉ — Proposed human-centered evaluation framework](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/research/cafe.md) — pre-validation.
